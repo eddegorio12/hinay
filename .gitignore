@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dev-dist/
+coverage/
+test-results/
+playwright-report/
+blob-report/
+.lighthouseci/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example

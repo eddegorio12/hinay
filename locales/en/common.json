@@ -1,0 +1,177 @@
+{
+  "app": {
+    "name": "Forma",
+    "tagline": "Plan your workouts and meals, all on your device."
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "notification": "Notification",
+    "notificationsRegion": "Notifications ({hotkey})"
+  },
+  "actions": {
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "back": "Back",
+    "tryAgain": "Try again"
+  },
+  "languages": {
+    "en": "English",
+    "fil": "Filipino"
+  },
+  "nav": {
+    "label": "Main",
+    "today": "Today",
+    "train": "Train",
+    "meals": "Meals",
+    "plan": "Plan",
+    "progress": "Progress",
+    "settings": "Settings"
+  },
+  "welcome": {
+    "title": "Welcome to Forma",
+    "intro": "Plan workouts and meals that fit your goals, your budget and your schedule.",
+    "languageLabel": "Language",
+    "notice": "Forma is for adults aged 18 and over and does not replace professional medical advice.",
+    "continue": "Continue"
+  },
+  "sections": {
+    "today": {
+      "title": "Today",
+      "empty": "Your workouts and meals for the day will appear here once you have a plan."
+    },
+    "train": {
+      "title": "Train",
+      "empty": "Your workout plan and training sessions will appear here."
+    },
+    "meals": {
+      "title": "Meals",
+      "empty": "Your meals, recipes and grocery list will appear here."
+    },
+    "plan": {
+      "title": "Plan",
+      "empty": "Your weekly schedule for workouts and meals will appear here."
+    },
+    "progress": {
+      "title": "Progress",
+      "empty": "Your weight, body measurements and workout history will appear here."
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "language": {
+      "label": "Language"
+    },
+    "theme": {
+      "label": "Theme",
+      "system": "Match device",
+      "dark": "Dark",
+      "light": "Light"
+    },
+    "accent": {
+      "label": "Accent color",
+      "lime": "Lime",
+      "mint": "Mint",
+      "apricot": "Apricot",
+      "lavender": "Lavender"
+    },
+    "units": {
+      "label": "Units",
+      "metric": "Metric (kg, cm)",
+      "imperial": "Imperial (lb, ft)"
+    },
+    "storage": {
+      "label": "Storage",
+      "granted": "Your data is protected from automatic clearing on this device.",
+      "notGranted": "Your browser may clear Forma's data when the device runs low on space. Install Forma and make regular backups to keep your data safe."
+    },
+    "install": {
+      "label": "Install Forma"
+    },
+    "backup": {
+      "label": "Backup and restore"
+    },
+    "deleteData": {
+      "label": "Delete all data"
+    }
+  },
+  "backup": {
+    "title": "Backup and restore",
+    "lastBackup": "Last backup: {{date}}",
+    "noBackup": "You haven't made a backup yet.",
+    "create": "Create backup",
+    "restore": "Restore from backup",
+    "creating": "Creating backup…",
+    "created": "Backup saved.",
+    "passphrase": {
+      "label": "Passphrase",
+      "confirmLabel": "Enter the passphrase again",
+      "rules_one": "Use at least {{count}} character. You'll need it to restore this backup.",
+      "rules_other": "Use at least {{count}} characters. You'll need it to restore this backup.",
+      "tooShort_one": "The passphrase must be at least {{count}} character long.",
+      "tooShort_other": "The passphrase must be at least {{count}} characters long.",
+      "mismatch": "The two passphrases don't match.",
+      "warning": "Forma can't recover this passphrase. If you forget it, this backup can't be opened."
+    },
+    "restoreFlow": {
+      "chooseFile": "Choose a backup file",
+      "replaceTitle": "Replace your data?",
+      "replaceBody": "Restoring replaces all Forma data on this device with the data in this backup from {{date}}. This can't be undone.",
+      "replaceConfirm": "Replace my data",
+      "enterPassphrase": "Enter the passphrase for this backup",
+      "restoring": "Restoring…",
+      "restored": "Your data has been restored."
+    },
+    "errors": {
+      "wrongPassphrase": "The passphrase is incorrect or the file is damaged. Your current data hasn't changed.",
+      "notFormaBackup": "This file isn't a Forma backup. Nothing was changed.",
+      "incomplete": "The restore didn't complete. Your current data hasn't changed.",
+      "newerVersion": "This backup was made by a newer version of Forma. Update Forma to restore it."
+    }
+  },
+  "deleteData": {
+    "title": "Delete all data?",
+    "body": "This permanently deletes all your Forma data on this device, including your settings, plans and progress. It can't be undone.",
+    "offerBackup": "Back up first",
+    "confirm": "Delete everything"
+  },
+  "notices": {
+    "storageUnavailable": "Forma can't save data in this browser mode, so your changes won't be kept. Use a normal browser window to save your data.",
+    "dataNeedsUpdate": {
+      "title": "Update Forma",
+      "body": "Your data was saved by a newer version of Forma. Update the app to keep using it. Your data hasn't been changed.",
+      "action": "Reload"
+    },
+    "upgradeFailed": {
+      "title": "Your data couldn't be upgraded",
+      "body": "Forma couldn't update your saved data to work with this version. Your data hasn't been changed. Export a backup to keep a copy.",
+      "action": "Export backup"
+    }
+  },
+  "pwa": {
+    "offline": "You're offline. Forma still works, and your changes are saved on this device.",
+    "updateAvailable": "An update is available.",
+    "updateNow": "Update now",
+    "later": "Later",
+    "install": {
+      "title": "Install Forma",
+      "why": "Installing Forma helps protect your data on this device and lets you open it like any other app.",
+      "action": "Install",
+      "notNow": "Not now",
+      "android": "Tap Install to add Forma to your home screen or desktop.",
+      "ios": "In Safari, tap Share, then Add to Home Screen.",
+      "snoozed_one": "We won't suggest this again for {{count}} day. You can install Forma anytime from Settings.",
+      "snoozed_other": "We won't suggest this again for {{count}} days. You can install Forma anytime from Settings."
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "There's nothing at this address.",
+    "action": "Back to Today"
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "body": "This screen couldn't load. Your data is safe."
+  }
+}

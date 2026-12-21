@@ -1,0 +1,5 @@
+# Keep LF everywhere: the CSP hash of the inline theme script in index.html
+# depends on exact bytes, and Prettier checks for LF.
+* text=auto eol=lf
+*.png binary
+*.woff2 binary
