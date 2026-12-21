@@ -1,0 +1,431 @@
+{
+  "prices": [
+    {
+      "unit": "rice-kg",
+      "php": 49.01,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, local commercial well-milled rice, PHP 49.01/kg x 1 kg"
+    },
+    {
+      "unit": "glutinous-rice-half-kg",
+      "php": 37.87,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, local glutinous rice, PHP 75.74/kg x 0.5 kg"
+    },
+    {
+      "unit": "glutinous-rice-kg",
+      "php": 75.74,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, local glutinous rice, PHP 75.74/kg x 1 kg"
+    },
+    {
+      "unit": "mung-beans-quarter-kg",
+      "php": 36.6,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 146.39/kg x 0.25 kg"
+    },
+    {
+      "unit": "mung-beans-half-kg",
+      "php": 73.2,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 146.39/kg x 0.5 kg"
+    },
+    {
+      "unit": "mung-beans-kg",
+      "php": 146.39,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 146.39/kg x 1 kg"
+    },
+    {
+      "unit": "egg-piece",
+      "php": 8.17,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, medium white egg, per piece"
+    },
+    {
+      "unit": "egg-tray-30",
+      "php": 245.1,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average per piece x 30"
+    },
+    {
+      "unit": "chicken-half-kg",
+      "php": 101.91,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, whole chicken, PHP 203.82/kg x 0.5 kg; about 70% edible (estimate)"
+    },
+    {
+      "unit": "chicken-kg",
+      "php": 203.82,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, whole chicken, PHP 203.82/kg x 1 kg; about 70% edible (estimate)"
+    },
+    {
+      "unit": "pork-quarter-kg",
+      "php": 79.23,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, local kasim, PHP 316.90/kg x 0.25 kg"
+    },
+    {
+      "unit": "pork-half-kg",
+      "php": 158.45,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, local kasim, PHP 316.90/kg x 0.5 kg"
+    },
+    {
+      "unit": "pork-kg",
+      "php": 316.9,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, local kasim, PHP 316.90/kg x 1 kg"
+    },
+    {
+      "unit": "beef-brisket-half-kg",
+      "php": 225.08,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, local brisket with bones, PHP 450.16/kg x 0.5 kg; about 75% edible (estimate)"
+    },
+    {
+      "unit": "beef-brisket-kg",
+      "php": 450.16,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, local brisket with bones, PHP 450.16/kg x 1 kg; about 75% edible (estimate)"
+    },
+    {
+      "unit": "beef-rump-quarter-kg",
+      "php": 107.72,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, imported frozen rump, PHP 430.87/kg x 0.25 kg"
+    },
+    {
+      "unit": "beef-rump-half-kg",
+      "php": 215.44,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, imported frozen rump, PHP 430.87/kg x 0.5 kg"
+    },
+    {
+      "unit": "beef-rump-kg",
+      "php": 430.87,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, imported frozen rump, PHP 430.87/kg x 1 kg"
+    },
+    {
+      "unit": "milkfish-half-kg",
+      "php": 120.81,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, medium milkfish, PHP 241.62/kg x 0.5 kg; about 60% edible (estimate)"
+    },
+    {
+      "unit": "milkfish-kg",
+      "php": 241.62,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, medium milkfish, PHP 241.62/kg x 1 kg; about 60% edible (estimate)"
+    },
+    {
+      "unit": "galunggong-quarter-kg",
+      "php": 75.33,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, local medium galunggong, PHP 301.33/kg x 0.25 kg; about 55% edible (estimate)"
+    },
+    {
+      "unit": "galunggong-half-kg",
+      "php": 150.67,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, local medium galunggong, PHP 301.33/kg x 0.5 kg; about 55% edible (estimate)"
+    },
+    {
+      "unit": "galunggong-kg",
+      "php": 301.33,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, local medium galunggong, PHP 301.33/kg x 1 kg; about 55% edible (estimate)"
+    },
+    {
+      "unit": "tilapia-half-kg",
+      "php": 78.5,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, medium tilapia, PHP 156.99/kg x 0.5 kg; about 50% edible (estimate)"
+    },
+    {
+      "unit": "tilapia-kg",
+      "php": 156.99,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, medium tilapia, PHP 156.99/kg x 1 kg; about 50% edible (estimate)"
+    },
+    {
+      "unit": "sardines-can",
+      "php": 22.5,
+      "observed": "2026-05-11",
+      "source": "dti-srp",
+      "note": "DTI SRP, median of the 11 listed 155 g brands"
+    },
+    {
+      "unit": "pandesal-pack-10",
+      "php": 27.25,
+      "observed": "2026-05-11",
+      "source": "dti-srp",
+      "note": "DTI SRP, Pinoy Pandesal 10 pcs/250 g"
+    },
+    {
+      "unit": "eggplant-quarter-kg",
+      "php": 22.16,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 88.63/kg x 0.25 kg; about 90% edible (estimate)"
+    },
+    {
+      "unit": "eggplant-kg",
+      "php": 88.63,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 88.63/kg x 1 kg; about 90% edible (estimate)"
+    },
+    {
+      "unit": "squash-half-kg",
+      "php": 30.77,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 61.54/kg x 0.5 kg; about 80% edible (estimate)"
+    },
+    {
+      "unit": "squash-kg",
+      "php": 61.54,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 61.54/kg x 1 kg; about 80% edible (estimate)"
+    },
+    {
+      "unit": "sitaw-quarter-kg",
+      "php": 33.19,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 132.77/kg x 0.25 kg; about 95% edible (estimate)"
+    },
+    {
+      "unit": "sitaw-half-kg",
+      "php": 66.39,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 132.77/kg x 0.5 kg; about 95% edible (estimate)"
+    },
+    {
+      "unit": "ampalaya-quarter-kg",
+      "php": 23.75,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 94.99/kg x 0.25 kg; about 85% edible (estimate)"
+    },
+    {
+      "unit": "ampalaya-half-kg",
+      "php": 47.5,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 94.99/kg x 0.5 kg; about 85% edible (estimate)"
+    },
+    {
+      "unit": "pechay-quarter-kg",
+      "php": 24.34,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, native pechay, PHP 97.34/kg x 0.25 kg; about 85% edible (estimate)"
+    },
+    {
+      "unit": "pechay-half-kg",
+      "php": 48.67,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, native pechay, PHP 97.34/kg x 0.5 kg; about 85% edible (estimate)"
+    },
+    {
+      "unit": "cabbage-head",
+      "php": 52.69,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 60.22/kg x 0.875 kg; about 80% edible (estimate)"
+    },
+    {
+      "unit": "cabbage-half-head",
+      "php": 26.35,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 60.22/kg x 0.4375 kg; about 80% edible (estimate)"
+    },
+    {
+      "unit": "carrot-quarter-kg",
+      "php": 30.29,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 121.16/kg x 0.25 kg; about 89% edible (estimate)"
+    },
+    {
+      "unit": "carrot-half-kg",
+      "php": 60.58,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 121.16/kg x 0.5 kg; about 89% edible (estimate)"
+    },
+    {
+      "unit": "chayote-piece",
+      "php": 18.8,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 53.72/kg x 0.35 kg; about 80% edible (estimate)"
+    },
+    {
+      "unit": "potato-quarter-kg",
+      "php": 34.68,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 138.73/kg x 0.25 kg; about 90% edible (estimate)"
+    },
+    {
+      "unit": "potato-half-kg",
+      "php": 69.37,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 138.73/kg x 0.5 kg; about 90% edible (estimate)"
+    },
+    {
+      "unit": "potato-kg",
+      "php": 138.73,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 138.73/kg x 1 kg; about 90% edible (estimate)"
+    },
+    {
+      "unit": "tomato-quarter-kg",
+      "php": 19.61,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 78.43/kg x 0.25 kg; about 95% edible (estimate)"
+    },
+    {
+      "unit": "tomato-half-kg",
+      "php": 39.22,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 78.43/kg x 0.5 kg; about 95% edible (estimate)"
+    },
+    {
+      "unit": "tomato-kg",
+      "php": 78.43,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 78.43/kg x 1 kg; about 95% edible (estimate)"
+    },
+    {
+      "unit": "onion-quarter-kg",
+      "php": 38.62,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, local red onion, PHP 154.49/kg x 0.25 kg; about 90% edible (estimate)"
+    },
+    {
+      "unit": "onion-half-kg",
+      "php": 77.25,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, local red onion, PHP 154.49/kg x 0.5 kg; about 90% edible (estimate)"
+    },
+    {
+      "unit": "garlic-100g",
+      "php": 15.08,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, imported garlic, PHP 150.75/kg x 0.1 kg; about 87% edible (estimate)"
+    },
+    {
+      "unit": "garlic-quarter-kg",
+      "php": 37.69,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, imported garlic, PHP 150.75/kg x 0.25 kg; about 87% edible (estimate)"
+    },
+    {
+      "unit": "ginger-100g",
+      "php": 17.87,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 178.69/kg x 0.1 kg; about 90% edible (estimate)"
+    },
+    {
+      "unit": "calamansi-quarter-kg",
+      "php": 40.47,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average PHP 161.86/kg x 0.25 kg"
+    },
+    {
+      "unit": "soy-sauce-pouch-200ml",
+      "php": 12.0,
+      "observed": "2026-05-11",
+      "source": "dti-srp",
+      "note": "DTI SRP, 200 ml doy pack; about 230 g"
+    },
+    {
+      "unit": "soy-sauce-bottle-350ml",
+      "php": 21.25,
+      "observed": "2026-05-11",
+      "source": "dti-srp",
+      "note": "DTI SRP, 350 ml bottle; about 403 g"
+    },
+    {
+      "unit": "vinegar-pouch-200ml",
+      "php": 8.75,
+      "observed": "2026-05-11",
+      "source": "dti-srp",
+      "note": "DTI SRP, 200 ml doy pack"
+    },
+    {
+      "unit": "vinegar-bottle-350ml",
+      "php": 19.25,
+      "observed": "2026-05-11",
+      "source": "dti-srp",
+      "note": "DTI SRP, 350 ml bottle"
+    },
+    {
+      "unit": "sugar-quarter-kg",
+      "php": 20.43,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, refined sugar, PHP 81.72/kg x 0.25 kg"
+    },
+    {
+      "unit": "sugar-kg",
+      "php": 81.72,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, refined sugar, PHP 81.72/kg x 1 kg"
+    },
+    {
+      "unit": "cooking-oil-bottle-1l",
+      "php": 102.76,
+      "observed": "2026-12-20",
+      "source": "da-weekly-ncr",
+      "note": "DA weekly average, palm oil, 1 liter bottle; about 910 g"
+    }
+  ]
+}

@@ -12,9 +12,9 @@ Group 1 comes first. Groups 2, 3 and 4 depend only on group 1 and can be built i
 ## 2. Philippines collection and catalog module
 
 - [x] 2.1 Add the `virtual:catalog` Vite plugin: it validates the content files, derives per-serving nutrition and rolled-up diet tags, computes `contentVersion` from a hash of the normalized files, and emits one module. Verify with unit tests that changing any content byte changes the version and that invalid content fails the build.
-- [ ] 2.2 Write `content/ph/ingredients.json`: about 60 ingredients with English and Filipino names, nutrition from the 1.2 source, categories, diet tags and purchasable units. Verify `pnpm validate:content` passes.
-- [ ] 2.3 Write `content/ph/recipes.json`: at least 8 breakfasts and 22 main dishes with English and Filipino names and steps, servings and credits. Verify that `pnpm validate:content` passes, including the coverage rule for each single exclusion.
-- [ ] 2.4 Write `content/ph/prices.json` from the 1.1 source, with observed dates and source ids, and update `manifest.json` sources and `lastUpdated`. Verify every unit has a price and validation passes.
+- [x] 2.2 Write `content/ph/ingredients.json`: about 60 ingredients with English and Filipino names, nutrition from the 1.2 source, categories, diet tags and purchasable units. Verify `pnpm validate:content` passes.
+- [x] 2.3 Write `content/ph/recipes.json`: at least 8 breakfasts and 22 main dishes with English and Filipino names and steps, servings and credits. Verify that `pnpm validate:content` passes, including the coverage rule for each single exclusion.
+- [x] 2.4 Write `content/ph/prices.json` from the 1.1 source, with observed dates and source ids, and update `manifest.json` sources and `lastUpdated`. Verify every unit has a price and validation passes.
 - [ ] 2.5 Load the catalog as a lazy import from the Meals, Plan and onboarding routes and make sure it's precached. Verify `pnpm build` keeps the catalog chunk under the 60 KB gzip budget, and that a Playwright test loads it offline after one online visit.
 - [ ] 2.6 Get a native-speaker review of the Filipino recipe and ingredient text, using `docs/translation.md`. Verify review notes are recorded in the pull request and the fixes are applied.
 

@@ -1,0 +1,1406 @@
+{
+  "recipes": [
+    {
+      "id": "tortang-talong",
+      "name": {
+        "en": "Eggplant omelette",
+        "fil": "Tortang talong"
+      },
+      "slot": "breakfast",
+      "servings": 2,
+      "ingredients": [
+        {
+          "ingredient": "eggplant",
+          "grams": 300
+        },
+        {
+          "ingredient": "egg",
+          "grams": 102
+        },
+        {
+          "ingredient": "onion",
+          "grams": 30
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 15
+        }
+      ],
+      "steps": {
+        "en": [
+          "Grill or broil the eggplants until the skin is charred and the flesh is soft, then peel.",
+          "Beat the eggs with the chopped onion and a pinch of salt.",
+          "Flatten each eggplant with a fork, dip it in the egg and fry in hot oil until golden on both sides."
+        ],
+        "fil": [
+          "Ihawin ang talong hanggang masunog ang balat at lumambot ang laman, saka balatan.",
+          "Batihin ang itlog kasama ang tinadtad na sibuyas at kaunting asin.",
+          "Pitpitin ang bawat talong gamit ang tinidor, isawsaw sa itlog at iprito sa mainit na mantika hanggang pumula ang magkabilang panig."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "ginisang-sardinas-itlog",
+      "name": {
+        "en": "Sautéed sardines with egg",
+        "fil": "Ginisang sardinas na may itlog"
+      },
+      "slot": "breakfast",
+      "servings": 2,
+      "ingredients": [
+        {
+          "ingredient": "sardines",
+          "grams": 155
+        },
+        {
+          "ingredient": "egg",
+          "grams": 102
+        },
+        {
+          "ingredient": "onion",
+          "grams": 40
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 10
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 10
+        }
+      ],
+      "steps": {
+        "en": [
+          "Sauté the garlic and onion in oil until soft.",
+          "Add the sardines with their sauce and simmer for 2 minutes.",
+          "Pour in the beaten eggs and stir gently until just set."
+        ],
+        "fil": [
+          "Igisa ang bawang at sibuyas sa mantika hanggang lumambot.",
+          "Idagdag ang sardinas kasama ang sarsa at pakuluan nang 2 minuto.",
+          "Ibuhos ang binating itlog at haluin nang dahan-dahan hanggang maluto."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "tocino-at-itlog",
+      "name": {
+        "en": "Sweet cured pork with egg",
+        "fil": "Tocino at itlog"
+      },
+      "slot": "breakfast",
+      "servings": 2,
+      "ingredients": [
+        {
+          "ingredient": "pork",
+          "grams": 200
+        },
+        {
+          "ingredient": "sugar",
+          "grams": 30
+        },
+        {
+          "ingredient": "soy-sauce",
+          "grams": 15
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 10
+        },
+        {
+          "ingredient": "egg",
+          "grams": 102
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 10
+        }
+      ],
+      "steps": {
+        "en": [
+          "Slice the pork thinly and mix it with the sugar, soy sauce and crushed garlic. Marinate for at least 1 hour, or overnight in the fridge.",
+          "Cook the pork in a pan with a little water until the water evaporates, then fry in its own fat until caramelized.",
+          "Fry the eggs and serve with the tocino."
+        ],
+        "fil": [
+          "Hiwain nang manipis ang baboy at haluan ng asukal, toyo at dinikdik na bawang. Ibabad nang kahit 1 oras, o magdamag sa ref.",
+          "Lutuin ang baboy sa kawali na may kaunting tubig hanggang matuyo ang tubig, saka iprito sa sariling taba hanggang mag-karamelo.",
+          "Magprito ng itlog at ihain kasama ng tocino."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "tapsilog",
+      "name": {
+        "en": "Beef tapa with egg",
+        "fil": "Tapsilog"
+      },
+      "slot": "breakfast",
+      "servings": 2,
+      "ingredients": [
+        {
+          "ingredient": "beef-rump",
+          "grams": 200
+        },
+        {
+          "ingredient": "soy-sauce",
+          "grams": 30
+        },
+        {
+          "ingredient": "calamansi",
+          "grams": 15
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "egg",
+          "grams": 102
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 10
+        }
+      ],
+      "steps": {
+        "en": [
+          "Slice the beef thinly and marinate it in soy sauce, calamansi juice and half of the garlic for at least 1 hour.",
+          "Fry the beef in a little oil until browned and tender.",
+          "Fry the remaining garlic until golden, then fry the eggs. Serve together."
+        ],
+        "fil": [
+          "Hiwain nang manipis ang baka at ibabad sa toyo, katas ng kalamansi at kalahati ng bawang nang kahit 1 oras.",
+          "Iprito ang baka sa kaunting mantika hanggang pumula at lumambot.",
+          "Iprito ang natitirang bawang hanggang pumula, saka magprito ng itlog. Ihain nang sabay."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "tortang-kalabasa",
+      "name": {
+        "en": "Squash fritters",
+        "fil": "Tortang kalabasa"
+      },
+      "slot": "breakfast",
+      "servings": 2,
+      "ingredients": [
+        {
+          "ingredient": "squash",
+          "grams": 250
+        },
+        {
+          "ingredient": "egg",
+          "grams": 102
+        },
+        {
+          "ingredient": "onion",
+          "grams": 30
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 15
+        }
+      ],
+      "steps": {
+        "en": [
+          "Grate the squash and squeeze out the excess water.",
+          "Mix the squash with the beaten eggs, chopped onion and a pinch of salt.",
+          "Spoon small patties into hot oil and fry until golden on both sides."
+        ],
+        "fil": [
+          "Kudkurin ang kalabasa at pigain ang sobrang tubig.",
+          "Haluin ang kalabasa sa binating itlog, tinadtad na sibuyas at kaunting asin.",
+          "Maglagay ng maliliit na torta sa mainit na mantika at iprito hanggang pumula ang magkabilang panig."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "pandesal-itlog-kamatis",
+      "name": {
+        "en": "Pandesal with egg and tomato",
+        "fil": "Pandesal na may itlog at kamatis"
+      },
+      "slot": "breakfast",
+      "servings": 2,
+      "ingredients": [
+        {
+          "ingredient": "pandesal",
+          "grams": 100
+        },
+        {
+          "ingredient": "egg",
+          "grams": 153
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 100
+        },
+        {
+          "ingredient": "onion",
+          "grams": 30
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 10
+        }
+      ],
+      "steps": {
+        "en": [
+          "Sauté the onion and tomato in oil until soft.",
+          "Add the beaten eggs and scramble until just set. Season with salt.",
+          "Fill the split pandesal with the eggs."
+        ],
+        "fil": [
+          "Igisa ang sibuyas at kamatis sa mantika hanggang lumambot.",
+          "Idagdag ang binating itlog at haluin hanggang maluto. Timplahan ng asin.",
+          "Hatiin ang pandesal at palamanan ng itlog."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "arroz-caldo",
+      "name": {
+        "en": "Chicken rice porridge",
+        "fil": "Arroz caldo"
+      },
+      "slot": "breakfast",
+      "servings": 2,
+      "ingredients": [
+        {
+          "ingredient": "chicken",
+          "grams": 250
+        },
+        {
+          "ingredient": "glutinous-rice",
+          "grams": 80
+        },
+        {
+          "ingredient": "ginger",
+          "grams": 20
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "onion",
+          "grams": 40
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 10
+        },
+        {
+          "ingredient": "calamansi",
+          "grams": 10
+        }
+      ],
+      "steps": {
+        "en": [
+          "Sauté the ginger, garlic and onion in oil, then add the chicken and cook until it changes color.",
+          "Add the rice and about 1 liter of water. Simmer, stirring often, for 30 to 40 minutes until thick.",
+          "Season with salt or fish sauce and serve with calamansi."
+        ],
+        "fil": [
+          "Igisa ang luya, bawang at sibuyas sa mantika, saka idagdag ang manok at lutuin hanggang magbago ang kulay.",
+          "Idagdag ang bigas at mga 1 litrong tubig. Pakuluan nang 30 hanggang 40 minuto, haluin nang madalas, hanggang lumapot.",
+          "Timplahan ng asin o patis at ihain na may kalamansi."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "daing-na-bangus",
+      "name": {
+        "en": "Vinegar-marinated fried milkfish",
+        "fil": "Daing na bangus"
+      },
+      "slot": "breakfast",
+      "servings": 2,
+      "ingredients": [
+        {
+          "ingredient": "milkfish",
+          "grams": 300
+        },
+        {
+          "ingredient": "vinegar",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 20
+        }
+      ],
+      "steps": {
+        "en": [
+          "Butterfly the milkfish and marinate it in vinegar, crushed garlic, salt and pepper for at least 2 hours.",
+          "Drain and pat dry.",
+          "Fry skin side down in hot oil until crisp, then turn and fry until cooked through."
+        ],
+        "fil": [
+          "Biyakin ang bangus at ibabad sa suka, dinikdik na bawang, asin at paminta nang kahit 2 oras.",
+          "Patuluin at patuyuin.",
+          "Iprito sa mainit na mantika nang nakababa ang balat hanggang lumutong, saka baligtarin at lutuin hanggang maluto."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "adobong-manok",
+      "name": {
+        "en": "Chicken adobo",
+        "fil": "Adobong manok"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "chicken",
+          "grams": 700
+        },
+        {
+          "ingredient": "soy-sauce",
+          "grams": 60
+        },
+        {
+          "ingredient": "vinegar",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 25
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 15
+        }
+      ],
+      "steps": {
+        "en": [
+          "Combine the chicken, soy sauce, vinegar and crushed garlic in a pot. Marinate for 30 minutes if you have time.",
+          "Bring to a boil without stirring, then simmer covered for 30 minutes until tender.",
+          "Remove the chicken, brown it in oil, then return it to the sauce and reduce until slightly thick."
+        ],
+        "fil": [
+          "Pagsamahin ang manok, toyo, suka at dinikdik na bawang sa kaldero. Ibabad nang 30 minuto kung may oras.",
+          "Pakuluan nang hindi hinahalo, saka hinaan ang apoy at takpan nang 30 minuto hanggang lumambot.",
+          "Hanguin ang manok at iprito sa mantika hanggang pumula, saka ibalik sa sarsa at pakuluan hanggang lumapot nang kaunti."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "tinolang-manok",
+      "name": {
+        "en": "Chicken soup with ginger and chayote",
+        "fil": "Tinolang manok"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "chicken",
+          "grams": 700
+        },
+        {
+          "ingredient": "chayote",
+          "grams": 280
+        },
+        {
+          "ingredient": "pechay",
+          "grams": 150
+        },
+        {
+          "ingredient": "ginger",
+          "grams": 25
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 10
+        }
+      ],
+      "steps": {
+        "en": [
+          "Sauté the ginger, garlic and onion in oil, then add the chicken and cook until it changes color.",
+          "Add about 1 liter of water and simmer for 25 minutes.",
+          "Add the chayote and cook for 5 minutes, then add the pechay and cook for 1 minute more. Season with salt or fish sauce."
+        ],
+        "fil": [
+          "Igisa ang luya, bawang at sibuyas sa mantika, saka idagdag ang manok at lutuin hanggang magbago ang kulay.",
+          "Lagyan ng mga 1 litrong tubig at pakuluan nang 25 minuto.",
+          "Idagdag ang sayote at lutuin nang 5 minuto, saka ang pechay at lutuin pa nang 1 minuto. Timplahan ng asin o patis."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "afritadang-manok",
+      "name": {
+        "en": "Chicken stew with potatoes and carrots",
+        "fil": "Afritadang manok"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "chicken",
+          "grams": 600
+        },
+        {
+          "ingredient": "potato",
+          "grams": 225
+        },
+        {
+          "ingredient": "carrot",
+          "grams": 120
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 200
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 15
+        }
+      ],
+      "steps": {
+        "en": [
+          "Brown the chicken in oil, then set it aside.",
+          "Sauté the garlic, onion and chopped tomatoes until the tomatoes break down.",
+          "Return the chicken, add 1 cup of water and simmer for 20 minutes.",
+          "Add the potatoes and carrots and cook until tender. Season with salt and pepper."
+        ],
+        "fil": [
+          "Iprito ang manok sa mantika hanggang pumula, saka itabi.",
+          "Igisa ang bawang, sibuyas at tinadtad na kamatis hanggang lumambot ang kamatis.",
+          "Ibalik ang manok, lagyan ng 1 tasang tubig at pakuluan nang 20 minuto.",
+          "Idagdag ang patatas at karot at lutuin hanggang lumambot. Timplahan ng asin at paminta."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "ginisang-repolyo-manok",
+      "name": {
+        "en": "Sautéed cabbage with chicken",
+        "fil": "Ginisang repolyo na may manok"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "chicken",
+          "grams": 300
+        },
+        {
+          "ingredient": "cabbage",
+          "grams": 500
+        },
+        {
+          "ingredient": "carrot",
+          "grams": 100
+        },
+        {
+          "ingredient": "onion",
+          "grams": 50
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 15
+        }
+      ],
+      "steps": {
+        "en": [
+          "Sauté the garlic and onion in oil, then add the sliced chicken and cook through.",
+          "Add the carrots and a splash of water and cook for 3 minutes.",
+          "Add the shredded cabbage and cook until just wilted. Season with salt and pepper."
+        ],
+        "fil": [
+          "Igisa ang bawang at sibuyas sa mantika, saka idagdag ang hiniwang manok at lutuin.",
+          "Idagdag ang karot at kaunting tubig at lutuin nang 3 minuto.",
+          "Idagdag ang hiniwang repolyo at lutuin hanggang lumanta. Timplahan ng asin at paminta."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "adobong-baboy",
+      "name": {
+        "en": "Pork adobo",
+        "fil": "Adobong baboy"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "pork",
+          "grams": 600
+        },
+        {
+          "ingredient": "soy-sauce",
+          "grams": 60
+        },
+        {
+          "ingredient": "vinegar",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 25
+        }
+      ],
+      "steps": {
+        "en": [
+          "Combine the pork, soy sauce, vinegar and crushed garlic in a pot.",
+          "Bring to a boil without stirring, then simmer covered for 40 minutes until tender.",
+          "Uncover and cook until the sauce reduces and the pork browns in its own fat."
+        ],
+        "fil": [
+          "Pagsamahin ang baboy, toyo, suka at dinikdik na bawang sa kaldero.",
+          "Pakuluan nang hindi hinahalo, saka hinaan ang apoy at takpan nang 40 minuto hanggang lumambot.",
+          "Alisin ang takip at lutuin hanggang lumapot ang sarsa at pumula ang baboy sa sariling taba."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "sinigang-na-baboy",
+      "name": {
+        "en": "Sour pork soup with tomato and calamansi",
+        "fil": "Sinigang na baboy sa kamatis"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "pork",
+          "grams": 500
+        },
+        {
+          "ingredient": "sitaw",
+          "grams": 150
+        },
+        {
+          "ingredient": "eggplant",
+          "grams": 150
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 200
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "pechay",
+          "grams": 150
+        },
+        {
+          "ingredient": "calamansi",
+          "grams": 40
+        }
+      ],
+      "steps": {
+        "en": [
+          "Boil the pork with the tomatoes and onion in about 1.5 liters of water. Simmer for 45 minutes until tender.",
+          "Add the string beans and eggplant and cook for 5 minutes.",
+          "Add the pechay, then the calamansi juice to taste. Season with salt or fish sauce."
+        ],
+        "fil": [
+          "Pakuluan ang baboy kasama ang kamatis at sibuyas sa mga 1.5 litrong tubig. Hinaan ang apoy nang 45 minuto hanggang lumambot.",
+          "Idagdag ang sitaw at talong at lutuin nang 5 minuto.",
+          "Idagdag ang pechay, saka ang katas ng kalamansi ayon sa panlasa. Timplahan ng asin o patis."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "giniling-na-baboy",
+      "name": {
+        "en": "Ground pork with potatoes and carrots",
+        "fil": "Giniling na baboy"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "pork",
+          "grams": 400
+        },
+        {
+          "ingredient": "potato",
+          "grams": 225
+        },
+        {
+          "ingredient": "carrot",
+          "grams": 120
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 200
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 10
+        }
+      ],
+      "steps": {
+        "en": [
+          "Sauté the garlic, onion and tomatoes in oil.",
+          "Add the ground pork and cook until no longer pink.",
+          "Add the diced potatoes, carrots and 1/2 cup of water. Simmer until tender. Season with salt and pepper."
+        ],
+        "fil": [
+          "Igisa ang bawang, sibuyas at kamatis sa mantika.",
+          "Idagdag ang giniling na baboy at lutuin hanggang mawala ang pagkapula.",
+          "Idagdag ang hiniwang patatas, karot at 1/2 tasang tubig. Pakuluan hanggang lumambot. Timplahan ng asin at paminta."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "nilagang-baka",
+      "name": {
+        "en": "Boiled beef soup with vegetables",
+        "fil": "Nilagang baka"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "beef-brisket",
+          "grams": 600
+        },
+        {
+          "ingredient": "cabbage",
+          "grams": 350
+        },
+        {
+          "ingredient": "potato",
+          "grams": 300
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "pechay",
+          "grams": 150
+        }
+      ],
+      "steps": {
+        "en": [
+          "Boil the beef with the onion in about 2 liters of water. Skim, then simmer for 1.5 to 2 hours until tender.",
+          "Add the potatoes and cook for 10 minutes.",
+          "Add the cabbage and pechay and cook for 2 minutes. Season with salt or fish sauce."
+        ],
+        "fil": [
+          "Pakuluan ang baka kasama ang sibuyas sa mga 2 litrong tubig. Alisin ang bula, saka hinaan ang apoy nang 1.5 hanggang 2 oras hanggang lumambot.",
+          "Idagdag ang patatas at lutuin nang 10 minuto.",
+          "Idagdag ang repolyo at pechay at lutuin nang 2 minuto. Timplahan ng asin o patis."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "bistek-tagalog",
+      "name": {
+        "en": "Beef steak with onions and calamansi",
+        "fil": "Bistek Tagalog"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "beef-rump",
+          "grams": 500
+        },
+        {
+          "ingredient": "soy-sauce",
+          "grams": 60
+        },
+        {
+          "ingredient": "calamansi",
+          "grams": 40
+        },
+        {
+          "ingredient": "onion",
+          "grams": 150
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 15
+        }
+      ],
+      "steps": {
+        "en": [
+          "Slice the beef thinly and marinate it in soy sauce and calamansi juice for at least 30 minutes.",
+          "Fry the onion rings in oil until just soft, then set aside.",
+          "Sear the beef in the same pan, add the marinade and 1/2 cup of water, and simmer until tender. Top with the onions."
+        ],
+        "fil": [
+          "Hiwain nang manipis ang baka at ibabad sa toyo at katas ng kalamansi nang kahit 30 minuto.",
+          "Iprito ang hiniwang sibuyas sa mantika hanggang lumambot nang kaunti, saka itabi.",
+          "Iprito ang baka sa parehong kawali, ibuhos ang pinagbabaran at 1/2 tasang tubig, at pakuluan hanggang lumambot. Ibabaw ang sibuyas."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "giniling-na-baka-kalabasa",
+      "name": {
+        "en": "Ground beef with squash",
+        "fil": "Giniling na baka na may kalabasa"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "beef-rump",
+          "grams": 400
+        },
+        {
+          "ingredient": "squash",
+          "grams": 300
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 150
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 10
+        }
+      ],
+      "steps": {
+        "en": [
+          "Sauté the garlic, onion and tomatoes in oil.",
+          "Add the ground beef and cook until browned.",
+          "Add the diced squash and 1/2 cup of water. Simmer until the squash is tender. Season with salt and pepper."
+        ],
+        "fil": [
+          "Igisa ang bawang, sibuyas at kamatis sa mantika.",
+          "Idagdag ang giniling na baka at lutuin hanggang pumula.",
+          "Idagdag ang hiniwang kalabasa at 1/2 tasang tubig. Pakuluan hanggang lumambot ang kalabasa. Timplahan ng asin at paminta."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "paksiw-na-galunggong",
+      "name": {
+        "en": "Round scad stewed in vinegar",
+        "fil": "Paksiw na galunggong"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "galunggong",
+          "grams": 550
+        },
+        {
+          "ingredient": "vinegar",
+          "grams": 80
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "ginger",
+          "grams": 20
+        },
+        {
+          "ingredient": "eggplant",
+          "grams": 150
+        },
+        {
+          "ingredient": "ampalaya",
+          "grams": 100
+        }
+      ],
+      "steps": {
+        "en": [
+          "Arrange the fish in a pan with the sliced ginger, crushed garlic, eggplant and bitter gourd.",
+          "Pour in the vinegar and 1/2 cup of water. Season with salt and pepper.",
+          "Bring to a boil without stirring, then simmer covered for 15 minutes."
+        ],
+        "fil": [
+          "Ihanay ang isda sa kawali kasama ang hiniwang luya, dinikdik na bawang, talong at ampalaya.",
+          "Ibuhos ang suka at 1/2 tasang tubig. Timplahan ng asin at paminta.",
+          "Pakuluan nang hindi hinahalo, saka hinaan ang apoy at takpan nang 15 minuto."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "pritong-tilapia",
+      "name": {
+        "en": "Fried tilapia with tomato and onion",
+        "fil": "Pritong tilapya na may kamatis at sibuyas"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "tilapia",
+          "grams": 500
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 40
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 200
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        }
+      ],
+      "steps": {
+        "en": [
+          "Clean the tilapia, score both sides and rub with salt.",
+          "Fry in hot oil until crisp and cooked through, about 5 minutes per side.",
+          "Serve with chopped tomatoes and onion."
+        ],
+        "fil": [
+          "Linisin ang tilapya, hiwaan ang magkabilang panig at kuskusin ng asin.",
+          "Iprito sa mainit na mantika hanggang lumutong at maluto, mga 5 minuto bawat panig.",
+          "Ihain kasama ang tinadtad na kamatis at sibuyas."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "sinigang-na-bangus",
+      "name": {
+        "en": "Sour milkfish soup with tomato and calamansi",
+        "fil": "Sinigang na bangus sa kamatis"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "milkfish",
+          "grams": 600
+        },
+        {
+          "ingredient": "sitaw",
+          "grams": 150
+        },
+        {
+          "ingredient": "eggplant",
+          "grams": 150
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 200
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "pechay",
+          "grams": 150
+        },
+        {
+          "ingredient": "calamansi",
+          "grams": 40
+        }
+      ],
+      "steps": {
+        "en": [
+          "Boil the tomatoes and onion in about 1.5 liters of water for 5 minutes.",
+          "Add the milkfish slices, string beans and eggplant and simmer for 8 minutes.",
+          "Add the pechay, then the calamansi juice to taste. Season with salt or fish sauce."
+        ],
+        "fil": [
+          "Pakuluan ang kamatis at sibuyas sa mga 1.5 litrong tubig nang 5 minuto.",
+          "Idagdag ang hiniwang bangus, sitaw at talong at pakuluan nang 8 minuto.",
+          "Idagdag ang pechay, saka ang katas ng kalamansi ayon sa panlasa. Timplahan ng asin o patis."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "inihaw-na-bangus",
+      "name": {
+        "en": "Grilled milkfish stuffed with tomato and onion",
+        "fil": "Inihaw na bangus"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "milkfish",
+          "grams": 600
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 150
+        },
+        {
+          "ingredient": "onion",
+          "grams": 80
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "calamansi",
+          "grams": 30
+        }
+      ],
+      "steps": {
+        "en": [
+          "Mix the chopped tomatoes, onion and garlic with salt and pepper.",
+          "Stuff the milkfish with the mixture and wrap it in foil or banana leaves.",
+          "Grill over medium heat for 15 to 20 minutes per side. Serve with calamansi."
+        ],
+        "fil": [
+          "Haluin ang tinadtad na kamatis, sibuyas at bawang, at timplahan ng asin at paminta.",
+          "Palamanan ang bangus at balutin sa foil o dahon ng saging.",
+          "Ihawin sa katamtamang apoy nang 15 hanggang 20 minuto bawat panig. Ihain na may kalamansi."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "ginisang-sardinas-pechay",
+      "name": {
+        "en": "Sautéed sardines with pechay",
+        "fil": "Ginisang sardinas na may pechay"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "sardines",
+          "grams": 310
+        },
+        {
+          "ingredient": "pechay",
+          "grams": 300
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 10
+        }
+      ],
+      "steps": {
+        "en": [
+          "Sauté the garlic and onion in oil.",
+          "Add the sardines with their sauce and 1/2 cup of water. Simmer for 3 minutes.",
+          "Add the pechay and cook until just wilted."
+        ],
+        "fil": [
+          "Igisa ang bawang at sibuyas sa mantika.",
+          "Idagdag ang sardinas kasama ang sarsa at 1/2 tasang tubig. Pakuluan nang 3 minuto.",
+          "Idagdag ang pechay at lutuin hanggang lumanta."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "ginisang-monggo",
+      "name": {
+        "en": "Sautéed mung beans with pechay",
+        "fil": "Ginisang monggo"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "mung-beans",
+          "grams": 250
+        },
+        {
+          "ingredient": "pechay",
+          "grams": 200
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 150
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 15
+        }
+      ],
+      "steps": {
+        "en": [
+          "Boil the mung beans in about 1.5 liters of water for 40 minutes until soft.",
+          "In another pot, sauté the garlic, onion and tomatoes in oil.",
+          "Add the mung beans with their liquid and simmer for 5 minutes. Add the pechay and cook for 1 minute. Season with salt."
+        ],
+        "fil": [
+          "Pakuluan ang monggo sa mga 1.5 litrong tubig nang 40 minuto hanggang lumambot.",
+          "Sa ibang kaldero, igisa ang bawang, sibuyas at kamatis sa mantika.",
+          "Idagdag ang monggo kasama ang sabaw at pakuluan nang 5 minuto. Idagdag ang pechay at lutuin nang 1 minuto. Timplahan ng asin."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "pinakbet",
+      "name": {
+        "en": "Mixed vegetable stew",
+        "fil": "Pinakbet (gulay)"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "squash",
+          "grams": 250
+        },
+        {
+          "ingredient": "eggplant",
+          "grams": 200
+        },
+        {
+          "ingredient": "ampalaya",
+          "grams": 150
+        },
+        {
+          "ingredient": "sitaw",
+          "grams": 150
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 150
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "soy-sauce",
+          "grams": 20
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 15
+        }
+      ],
+      "steps": {
+        "en": [
+          "Sauté the garlic, onion and tomatoes in oil.",
+          "Add the squash and 1/2 cup of water and cook for 5 minutes.",
+          "Add the string beans, eggplant and bitter gourd. Season with soy sauce, cover and cook for 5 to 7 minutes without stirring too much."
+        ],
+        "fil": [
+          "Igisa ang bawang, sibuyas at kamatis sa mantika.",
+          "Idagdag ang kalabasa at 1/2 tasang tubig at lutuin nang 5 minuto.",
+          "Idagdag ang sitaw, talong at ampalaya. Timplahan ng toyo, takpan at lutuin nang 5 hanggang 7 minuto nang hindi masyadong hinahalo."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "ginisang-kalabasa-at-sitaw",
+      "name": {
+        "en": "Sautéed squash and string beans with egg",
+        "fil": "Ginisang kalabasa at sitaw na may itlog"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "squash",
+          "grams": 400
+        },
+        {
+          "ingredient": "sitaw",
+          "grams": 200
+        },
+        {
+          "ingredient": "egg",
+          "grams": 102
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 15
+        }
+      ],
+      "steps": {
+        "en": [
+          "Sauté the garlic and onion in oil.",
+          "Add the squash and 1/2 cup of water and cook for 5 minutes.",
+          "Add the string beans and cook for 3 minutes, then stir in the beaten eggs until set. Season with salt."
+        ],
+        "fil": [
+          "Igisa ang bawang at sibuyas sa mantika.",
+          "Idagdag ang kalabasa at 1/2 tasang tubig at lutuin nang 5 minuto.",
+          "Idagdag ang sitaw at lutuin nang 3 minuto, saka ihalo ang binating itlog hanggang maluto. Timplahan ng asin."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "sarciadong-itlog",
+      "name": {
+        "en": "Eggs in tomato sauce",
+        "fil": "Sarciadong itlog"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "egg",
+          "grams": 408
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 300
+        },
+        {
+          "ingredient": "onion",
+          "grams": 80
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 15
+        }
+      ],
+      "steps": {
+        "en": [
+          "Hard-boil the eggs, then peel and halve them.",
+          "Sauté the garlic, onion and tomatoes in oil until saucy. Add 1/2 cup of water and season with salt and pepper.",
+          "Add the eggs and simmer for 3 minutes."
+        ],
+        "fil": [
+          "Ilaga ang itlog, saka balatan at hatiin.",
+          "Igisa ang bawang, sibuyas at kamatis sa mantika hanggang magkasarsa. Lagyan ng 1/2 tasang tubig at timplahan ng asin at paminta.",
+          "Idagdag ang itlog at pakuluan nang 3 minuto."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "ginisang-sayote-itlog",
+      "name": {
+        "en": "Sautéed chayote with egg",
+        "fil": "Ginisang sayote na may itlog"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "chayote",
+          "grams": 560
+        },
+        {
+          "ingredient": "egg",
+          "grams": 204
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 150
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 15
+        }
+      ],
+      "steps": {
+        "en": [
+          "Sauté the garlic, onion and tomatoes in oil.",
+          "Add the sliced chayote and 1/4 cup of water. Cook until tender, about 7 minutes.",
+          "Stir in the beaten eggs until set. Season with salt and pepper."
+        ],
+        "fil": [
+          "Igisa ang bawang, sibuyas at kamatis sa mantika.",
+          "Idagdag ang hiniwang sayote at 1/4 tasang tubig. Lutuin hanggang lumambot, mga 7 minuto.",
+          "Ihalo ang binating itlog hanggang maluto. Timplahan ng asin at paminta."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "adobong-sitaw",
+      "name": {
+        "en": "String bean adobo",
+        "fil": "Adobong sitaw"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "sitaw",
+          "grams": 475
+        },
+        {
+          "ingredient": "soy-sauce",
+          "grams": 45
+        },
+        {
+          "ingredient": "vinegar",
+          "grams": 45
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 25
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 15
+        }
+      ],
+      "steps": {
+        "en": [
+          "Sauté the garlic in oil until golden.",
+          "Add the cut string beans and stir-fry for 2 minutes.",
+          "Add the soy sauce, vinegar and 1/4 cup of water. Simmer without stirring for 2 minutes, then cook until the beans are tender."
+        ],
+        "fil": [
+          "Igisa ang bawang sa mantika hanggang pumula.",
+          "Idagdag ang hiniwang sitaw at igisa nang 2 minuto.",
+          "Idagdag ang toyo, suka at 1/4 tasang tubig. Pakuluan nang hindi hinahalo nang 2 minuto, saka lutuin hanggang lumambot ang sitaw."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    },
+    {
+      "id": "ampalaya-con-huevo",
+      "name": {
+        "en": "Bitter gourd with egg",
+        "fil": "Ampalaya con huevo"
+      },
+      "slot": "main",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredient": "ampalaya",
+          "grams": 425
+        },
+        {
+          "ingredient": "egg",
+          "grams": 204
+        },
+        {
+          "ingredient": "tomato",
+          "grams": 150
+        },
+        {
+          "ingredient": "onion",
+          "grams": 60
+        },
+        {
+          "ingredient": "garlic",
+          "grams": 15
+        },
+        {
+          "ingredient": "cooking-oil",
+          "grams": 15
+        }
+      ],
+      "steps": {
+        "en": [
+          "Slice the bitter gourd thinly, rub with salt, rest for 10 minutes, then rinse and squeeze.",
+          "Sauté the garlic, onion and tomatoes in oil, then add the bitter gourd and cook for 3 minutes.",
+          "Pour in the beaten eggs and stir gently until set."
+        ],
+        "fil": [
+          "Hiwain nang manipis ang ampalaya, kuskusin ng asin, hayaan nang 10 minuto, saka banlawan at pigain.",
+          "Igisa ang bawang, sibuyas at kamatis sa mantika, saka idagdag ang ampalaya at lutuin nang 3 minuto.",
+          "Ibuhos ang binating itlog at haluin nang dahan-dahan hanggang maluto."
+        ]
+      },
+      "credit": "Hinay contributors (traditional Filipino dish)"
+    }
+  ]
+}

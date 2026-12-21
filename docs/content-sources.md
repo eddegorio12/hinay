@@ -24,6 +24,14 @@ Status: **source chosen; one manual check and one legal follow-up open** (see "O
 3. **Cross-check only (not shipped): PSA OpenSTAT regional retail prices.** Used to sanity-check NCR prices and to plan regional collections later. Not used as a shipped source until its reuse terms are confirmed (see Open items).
 4. **Fallback for gaps: community observation.** A contributor records a price they observed themselves, with the market or store type, city and date, and source `community-observation`. Allowed only for units no official source covers.
 
+### What the first collection uses (2026-12-21)
+
+- **DA weekly average, December 14-20, 2026** (`da-weekly-ncr`): rice, glutinous rice, mung beans, eggs, chicken, pork kasim, beef brisket and rump, milkfish, galunggong, tilapia, eggplant, squash, string beans, bitter gourd, pechay, cabbage, carrots, chayote, potatoes, tomatoes, red onion, garlic, ginger, calamansi, sugar and palm cooking oil.
+- **DTI SRP bulletin effective 11 May 2026** (`dti-srp`): canned sardines (median of the 11 listed 155 g brands), soy sauce, vinegar and pandesal.
+- **Not covered by either source:** tofu, malunggay, kangkong, labanos, tamarind, coconut milk, misua, okra, longganisa and cocoa. No prices were invented: the first recipes avoid these ingredients (for example sinigang is soured with tomato and calamansi, and pechay replaces kangkong and malunggay). Add them back once a source or a community observation with a date and place exists.
+- **Edible share:** a unit's `grams` is the edible part of what is bought, estimated where the source gives whole-item prices (for example about 50-60% for whole fish and 70% for whole chicken). Each estimate is stated in the price's `note`.
+- The DTI bulletin is older than 180 days, so lists that use these items show the stale-price notice until a newer bulletin is used.
+
 ### Conversion rules
 
 - Official prices are mostly per kilogram (or per piece for eggs). `prices.json` stores a price per purchasable unit, so a contributor converts: for example, a bundle of kangkong at about 250 g is priced from the per-kg figure times 0.25 unless the source lists bundles. The conversion and its assumptions go in the entry's `note`.
@@ -74,7 +82,7 @@ Status: **source chosen**. Spike date: 2026-12-21.
 
 ## Open items
 
-- [ ] Open one current DA Weekly Average Retail Prices PDF and record here its column headers, units (per kg, per piece) and whether it gives a prevailing price or a range. The spike could not extract text from the PDF automatically.
+- [x] Record the DA weekly file's format: columns are commodity, specification, unit and weekly average price; units are kg, piece (eggs) and liter (cooking oil); each row is a single weekly average across the NCR markets covered (36 markets in the December 14-20, 2026 file), with "-" where an item was not sold.
 - [ ] Read the official text of RA 8293 Section 176 (IPOPHL or the Official Gazette) and quote it here verbatim.
 - [ ] Ask DA-AMAS, by email, for written acknowledgment that Hinay may reproduce weekly average price figures, with attribution, in an openly licensed (CC BY-SA 4.0) collection. Record the reply here. Until a reply arrives, add a notice to `content/ph/` that price figures are derived from DA data and that commercial reusers may need the agency's approval.
 - [ ] Find PSA's terms of use for OpenSTAT before using it as a shipped source.

@@ -7,10 +7,26 @@
   "sources": [
     {
       "id": "usda-fdc",
-      "name": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central (SR Legacy)",
+      "name": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central (SR Legacy, April 2018)",
       "url": "https://fdc.nal.usda.gov/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "id": "da-weekly-ncr",
+      "name": "Department of Agriculture (DA-AMAS), Bantay Presyo: Weekly Average Retail Prices of Selected Agri-Fishery Commodities in NCR Markets, December 14-20, 2026",
+      "url": "https://www.da.gov.ph/wp-content/uploads/2026/12/Weekly-Average-Prices-December-14-20-2026.pdf",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "id": "dti-srp",
+      "name": "Department of Trade and Industry, Suggested Retail Prices of Basic Necessities and Prime Commodities, effective 11 May 2026",
+      "url": "https://dtiwebfiles.s3.ap-southeast-1.amazonaws.com/e-Presyo/SRP+Basic+Necessities+and+Prime+Commodities/2026/BNPC+SRP+BULLETIN.11+MAY+2026.0010.PSU+%5BCLEAN+A3-final%5D.pdf",
       "retrieved": "2026-12-21"
     }
   ],
-  "lastUpdated": "2026-12-21"
+  "lastUpdated": "2026-12-21",
+  "rice": {
+    "ingredient": "rice",
+    "dryGramsPerCup": 56
+  }
 }

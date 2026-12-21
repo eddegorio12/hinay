@@ -1,0 +1,1191 @@
+{
+  "ingredients": [
+    {
+      "id": "rice",
+      "name": {
+        "en": "Rice (well-milled)",
+        "fil": "Bigas (well-milled)"
+      },
+      "per100g": {
+        "kcal": 365,
+        "protein": 7.13,
+        "carbs": 79.95,
+        "fat": 0.66
+      },
+      "category": "rice-grains",
+      "tags": [],
+      "units": [
+        {
+          "id": "rice-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 1000
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 169756,
+        "retrieved": "2026-12-21"
+      },
+      "note": "Served with every meal. One cup of cooked rice is about 158 g, made from about 56 g of dry rice (FoodData Central cooked rice, 130 kcal/100 g)."
+    },
+    {
+      "id": "glutinous-rice",
+      "name": {
+        "en": "Glutinous rice",
+        "fil": "Malagkit na bigas"
+      },
+      "per100g": {
+        "kcal": 370,
+        "protein": 6.81,
+        "carbs": 81.68,
+        "fat": 0.55
+      },
+      "category": "rice-grains",
+      "tags": [],
+      "units": [
+        {
+          "id": "glutinous-rice-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 500
+        },
+        {
+          "id": "glutinous-rice-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 1000
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 168883,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "mung-beans",
+      "name": {
+        "en": "Mung beans",
+        "fil": "Monggo"
+      },
+      "per100g": {
+        "kcal": 347,
+        "protein": 23.86,
+        "carbs": 62.62,
+        "fat": 1.15
+      },
+      "category": "rice-grains",
+      "tags": [],
+      "units": [
+        {
+          "id": "mung-beans-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 250
+        },
+        {
+          "id": "mung-beans-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 500
+        },
+        {
+          "id": "mung-beans-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 1000
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 174256,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "egg",
+      "name": {
+        "en": "Egg",
+        "fil": "Itlog"
+      },
+      "per100g": {
+        "kcal": 143,
+        "protein": 12.56,
+        "carbs": 0.72,
+        "fat": 9.51
+      },
+      "category": "eggs-dairy",
+      "tags": [],
+      "units": [
+        {
+          "id": "egg-piece",
+          "name": {
+            "en": "piece",
+            "fil": "piraso"
+          },
+          "grams": 51,
+          "pieces": 1
+        },
+        {
+          "id": "egg-tray-30",
+          "name": {
+            "en": "tray of 30",
+            "fil": "isang tray (30 piraso)"
+          },
+          "grams": 1530,
+          "pieces": 30
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 171287,
+        "retrieved": "2026-12-21"
+      },
+      "note": "Medium eggs (56-60 g); about 51 g edible each (estimate)."
+    },
+    {
+      "id": "chicken",
+      "name": {
+        "en": "Chicken",
+        "fil": "Manok"
+      },
+      "per100g": {
+        "kcal": 215,
+        "protein": 18.6,
+        "carbs": 0.0,
+        "fat": 15.06
+      },
+      "category": "meat-seafood",
+      "tags": ["meat"],
+      "units": [
+        {
+          "id": "chicken-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 350
+        },
+        {
+          "id": "chicken-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 700
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 171447,
+        "retrieved": "2026-12-21"
+      },
+      "note": "Whole chicken, cut up."
+    },
+    {
+      "id": "pork",
+      "name": {
+        "en": "Pork shoulder (kasim)",
+        "fil": "Baboy (kasim)"
+      },
+      "per100g": {
+        "kcal": 236,
+        "protein": 17.18,
+        "carbs": 0.0,
+        "fat": 17.99
+      },
+      "category": "meat-seafood",
+      "tags": ["pork"],
+      "units": [
+        {
+          "id": "pork-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 250
+        },
+        {
+          "id": "pork-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 500
+        },
+        {
+          "id": "pork-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 1000
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 167843,
+        "retrieved": "2026-12-21"
+      },
+      "note": "Also used ground (giniling): ask the vendor to grind kasim."
+    },
+    {
+      "id": "beef-brisket",
+      "name": {
+        "en": "Beef brisket with bones (punta y pecho)",
+        "fil": "Baka (punta y pecho)"
+      },
+      "per100g": {
+        "kcal": 253,
+        "protein": 18.42,
+        "carbs": 0.56,
+        "fat": 19.06
+      },
+      "category": "meat-seafood",
+      "tags": ["beef"],
+      "units": [
+        {
+          "id": "beef-brisket-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 375
+        },
+        {
+          "id": "beef-brisket-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 750
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 168664,
+        "retrieved": "2026-12-21"
+      },
+      "note": "Nutrition of brisket meat; bought with bones."
+    },
+    {
+      "id": "beef-rump",
+      "name": {
+        "en": "Beef rump (tapadera)",
+        "fil": "Baka (tapadera)"
+      },
+      "per100g": {
+        "kcal": 192,
+        "protein": 20.7,
+        "carbs": 0.0,
+        "fat": 11.54
+      },
+      "category": "meat-seafood",
+      "tags": ["beef"],
+      "units": [
+        {
+          "id": "beef-rump-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 250
+        },
+        {
+          "id": "beef-rump-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 500
+        },
+        {
+          "id": "beef-rump-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 1000
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 169519,
+        "retrieved": "2026-12-21"
+      },
+      "note": "Nutrition of bottom round, the closest FoodData Central cut. Also used ground."
+    },
+    {
+      "id": "milkfish",
+      "name": {
+        "en": "Milkfish",
+        "fil": "Bangus"
+      },
+      "per100g": {
+        "kcal": 148,
+        "protein": 20.53,
+        "carbs": 0.0,
+        "fat": 6.73
+      },
+      "category": "meat-seafood",
+      "tags": ["seafood"],
+      "units": [
+        {
+          "id": "milkfish-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 300
+        },
+        {
+          "id": "milkfish-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 600
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 173675,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "galunggong",
+      "name": {
+        "en": "Round scad",
+        "fil": "Galunggong"
+      },
+      "per100g": {
+        "kcal": 158,
+        "protein": 20.07,
+        "carbs": 0.0,
+        "fat": 7.89
+      },
+      "category": "meat-seafood",
+      "tags": ["seafood"],
+      "units": [
+        {
+          "id": "galunggong-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 138
+        },
+        {
+          "id": "galunggong-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 275
+        },
+        {
+          "id": "galunggong-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 550
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 173672,
+        "retrieved": "2026-12-21"
+      },
+      "note": "FoodData Central has no round scad; values for Pacific and jack mackerel, the same family, are used."
+    },
+    {
+      "id": "tilapia",
+      "name": {
+        "en": "Tilapia",
+        "fil": "Tilapya"
+      },
+      "per100g": {
+        "kcal": 96,
+        "protein": 20.08,
+        "carbs": 0.0,
+        "fat": 1.7
+      },
+      "category": "meat-seafood",
+      "tags": ["seafood"],
+      "units": [
+        {
+          "id": "tilapia-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 250
+        },
+        {
+          "id": "tilapia-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 500
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 175176,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "sardines",
+      "name": {
+        "en": "Canned sardines in tomato sauce",
+        "fil": "Sardinas sa kamatis (de lata)"
+      },
+      "per100g": {
+        "kcal": 185,
+        "protein": 20.86,
+        "carbs": 0.54,
+        "fat": 10.45
+      },
+      "category": "pantry",
+      "tags": ["seafood"],
+      "units": [
+        {
+          "id": "sardines-can",
+          "name": {
+            "en": "155 g can",
+            "fil": "isang lata (155 g)"
+          },
+          "grams": 155
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 175140,
+        "retrieved": "2026-12-21"
+      },
+      "note": "Values for drained solids applied to the whole can (estimate)."
+    },
+    {
+      "id": "pandesal",
+      "name": {
+        "en": "Pandesal",
+        "fil": "Pandesal"
+      },
+      "per100g": {
+        "kcal": 310,
+        "protein": 10.86,
+        "carbs": 52.04,
+        "fat": 6.47
+      },
+      "category": "pantry",
+      "tags": [],
+      "units": [
+        {
+          "id": "pandesal-pack-10",
+          "name": {
+            "en": "pack of 10 (250 g)",
+            "fil": "isang supot (10 piraso)"
+          },
+          "grams": 250,
+          "pieces": 10
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 172793,
+        "retrieved": "2026-12-21"
+      },
+      "note": "FoodData Central has no pandesal; values for plain dinner rolls are used."
+    },
+    {
+      "id": "eggplant",
+      "name": {
+        "en": "Eggplant",
+        "fil": "Talong"
+      },
+      "per100g": {
+        "kcal": 25,
+        "protein": 0.98,
+        "carbs": 5.88,
+        "fat": 0.18
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "eggplant-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 225
+        },
+        {
+          "id": "eggplant-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 900
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 169228,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "squash",
+      "name": {
+        "en": "Squash",
+        "fil": "Kalabasa"
+      },
+      "per100g": {
+        "kcal": 26,
+        "protein": 1.0,
+        "carbs": 6.5,
+        "fat": 0.1
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "squash-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 400
+        },
+        {
+          "id": "squash-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 800
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 168448,
+        "retrieved": "2026-12-21"
+      },
+      "note": "Values for raw pumpkin."
+    },
+    {
+      "id": "sitaw",
+      "name": {
+        "en": "String beans",
+        "fil": "Sitaw"
+      },
+      "per100g": {
+        "kcal": 47,
+        "protein": 2.8,
+        "carbs": 8.35,
+        "fat": 0.4
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "sitaw-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 238
+        },
+        {
+          "id": "sitaw-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 475
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 169222,
+        "retrieved": "2026-12-21"
+      },
+      "note": "Values for yardlong beans."
+    },
+    {
+      "id": "ampalaya",
+      "name": {
+        "en": "Bitter gourd",
+        "fil": "Ampalaya"
+      },
+      "per100g": {
+        "kcal": 17,
+        "protein": 1.0,
+        "carbs": 3.7,
+        "fat": 0.17
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "ampalaya-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 212
+        },
+        {
+          "id": "ampalaya-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 425
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 168393,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "pechay",
+      "name": {
+        "en": "Pechay",
+        "fil": "Pechay"
+      },
+      "per100g": {
+        "kcal": 13,
+        "protein": 1.5,
+        "carbs": 2.18,
+        "fat": 0.2
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "pechay-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 212
+        },
+        {
+          "id": "pechay-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 425
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 170390,
+        "retrieved": "2026-12-21"
+      },
+      "note": "Values for pak-choi."
+    },
+    {
+      "id": "cabbage",
+      "name": {
+        "en": "Cabbage",
+        "fil": "Repolyo"
+      },
+      "per100g": {
+        "kcal": 25,
+        "protein": 1.28,
+        "carbs": 5.8,
+        "fat": 0.1
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "cabbage-head",
+          "name": {
+            "en": "whole head (about 875 g)",
+            "fil": "isang buong repolyo (mga 875 g)"
+          },
+          "grams": 700
+        },
+        {
+          "id": "cabbage-half-head",
+          "name": {
+            "en": "half head",
+            "fil": "kalahating repolyo"
+          },
+          "grams": 350
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 169975,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "carrot",
+      "name": {
+        "en": "Carrot",
+        "fil": "Karot"
+      },
+      "per100g": {
+        "kcal": 41,
+        "protein": 0.93,
+        "carbs": 9.58,
+        "fat": 0.24
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "carrot-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 222
+        },
+        {
+          "id": "carrot-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 445
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 170393,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "chayote",
+      "name": {
+        "en": "Chayote",
+        "fil": "Sayote"
+      },
+      "per100g": {
+        "kcal": 19,
+        "protein": 0.82,
+        "carbs": 4.51,
+        "fat": 0.13
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "chayote-piece",
+          "name": {
+            "en": "piece (about 350 g)",
+            "fil": "isang piraso (mga 350 g)"
+          },
+          "grams": 280,
+          "pieces": 1
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 170402,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "potato",
+      "name": {
+        "en": "Potato",
+        "fil": "Patatas"
+      },
+      "per100g": {
+        "kcal": 77,
+        "protein": 2.05,
+        "carbs": 17.49,
+        "fat": 0.09
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "potato-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 225
+        },
+        {
+          "id": "potato-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 450
+        },
+        {
+          "id": "potato-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 900
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 170026,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "tomato",
+      "name": {
+        "en": "Tomato",
+        "fil": "Kamatis"
+      },
+      "per100g": {
+        "kcal": 18,
+        "protein": 0.88,
+        "carbs": 3.89,
+        "fat": 0.2
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "tomato-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 238
+        },
+        {
+          "id": "tomato-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 475
+        },
+        {
+          "id": "tomato-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 950
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 170457,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "onion",
+      "name": {
+        "en": "Red onion",
+        "fil": "Pulang sibuyas"
+      },
+      "per100g": {
+        "kcal": 40,
+        "protein": 1.1,
+        "carbs": 9.34,
+        "fat": 0.1
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "onion-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 225
+        },
+        {
+          "id": "onion-half-kg",
+          "name": {
+            "en": "1/2 kilo",
+            "fil": "1/2 kilo"
+          },
+          "grams": 450
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 170000,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "garlic",
+      "name": {
+        "en": "Garlic",
+        "fil": "Bawang"
+      },
+      "per100g": {
+        "kcal": 149,
+        "protein": 6.36,
+        "carbs": 33.06,
+        "fat": 0.5
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "garlic-100g",
+          "name": {
+            "en": "100 g",
+            "fil": "100 gramo"
+          },
+          "grams": 87
+        },
+        {
+          "id": "garlic-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 218
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 169230,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "ginger",
+      "name": {
+        "en": "Ginger",
+        "fil": "Luya"
+      },
+      "per100g": {
+        "kcal": 80,
+        "protein": 1.82,
+        "carbs": 17.77,
+        "fat": 0.75
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "ginger-100g",
+          "name": {
+            "en": "100 g",
+            "fil": "100 gramo"
+          },
+          "grams": 90
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 169231,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "calamansi",
+      "name": {
+        "en": "Calamansi juice",
+        "fil": "Katas ng kalamansi"
+      },
+      "per100g": {
+        "kcal": 22,
+        "protein": 0.35,
+        "carbs": 6.9,
+        "fat": 0.24
+      },
+      "category": "produce",
+      "tags": [],
+      "units": [
+        {
+          "id": "calamansi-quarter-kg",
+          "name": {
+            "en": "1/4 kilo of calamansi",
+            "fil": "1/4 kilo na kalamansi"
+          },
+          "grams": 100
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 167747,
+        "retrieved": "2026-12-21"
+      },
+      "note": "Values for lemon juice, the closest FoodData Central entry. Bought as fruit; about 100 g of juice per 1/4 kilo (estimate)."
+    },
+    {
+      "id": "soy-sauce",
+      "name": {
+        "en": "Soy sauce",
+        "fil": "Toyo"
+      },
+      "per100g": {
+        "kcal": 53,
+        "protein": 8.14,
+        "carbs": 4.93,
+        "fat": 0.57
+      },
+      "category": "condiments",
+      "tags": [],
+      "units": [
+        {
+          "id": "soy-sauce-pouch-200ml",
+          "name": {
+            "en": "200 ml refill pack",
+            "fil": "200 ml na doy pack"
+          },
+          "grams": 230
+        },
+        {
+          "id": "soy-sauce-bottle-350ml",
+          "name": {
+            "en": "350 ml bottle",
+            "fil": "350 ml na bote"
+          },
+          "grams": 403
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 174277,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "vinegar",
+      "name": {
+        "en": "Cane or white vinegar",
+        "fil": "Suka"
+      },
+      "per100g": {
+        "kcal": 18,
+        "protein": 0.0,
+        "carbs": 0.04,
+        "fat": 0.0
+      },
+      "category": "condiments",
+      "tags": [],
+      "units": [
+        {
+          "id": "vinegar-pouch-200ml",
+          "name": {
+            "en": "200 ml refill pack",
+            "fil": "200 ml na doy pack"
+          },
+          "grams": 200
+        },
+        {
+          "id": "vinegar-bottle-350ml",
+          "name": {
+            "en": "350 ml bottle",
+            "fil": "350 ml na bote"
+          },
+          "grams": 350
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 172237,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "sugar",
+      "name": {
+        "en": "White sugar",
+        "fil": "Puting asukal"
+      },
+      "per100g": {
+        "kcal": 387,
+        "protein": 0.0,
+        "carbs": 99.98,
+        "fat": 0.0
+      },
+      "category": "pantry",
+      "tags": [],
+      "units": [
+        {
+          "id": "sugar-quarter-kg",
+          "name": {
+            "en": "1/4 kilo",
+            "fil": "1/4 kilo"
+          },
+          "grams": 250
+        },
+        {
+          "id": "sugar-kg",
+          "name": {
+            "en": "1 kilo",
+            "fil": "1 kilo"
+          },
+          "grams": 1000
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 169655,
+        "retrieved": "2026-12-21"
+      }
+    },
+    {
+      "id": "cooking-oil",
+      "name": {
+        "en": "Cooking oil (palm)",
+        "fil": "Mantika (palm)"
+      },
+      "per100g": {
+        "kcal": 884,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 100.0
+      },
+      "category": "condiments",
+      "tags": [],
+      "units": [
+        {
+          "id": "cooking-oil-bottle-1l",
+          "name": {
+            "en": "1 liter bottle",
+            "fil": "1 litrong bote"
+          },
+          "grams": 910
+        }
+      ],
+      "nutritionSource": {
+        "name": "USDA FoodData Central, SR Legacy",
+        "fdcId": 171015,
+        "retrieved": "2026-12-21"
+      }
+    }
+  ]
+}
