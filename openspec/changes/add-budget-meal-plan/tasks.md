@@ -15,7 +15,7 @@ Group 1 comes first. Groups 2, 3 and 4 depend only on group 1 and can be built i
 - [x] 2.2 Write `content/ph/ingredients.json`: about 60 ingredients with English and Filipino names, nutrition from the 1.2 source, categories, diet tags and purchasable units. Verify `pnpm validate:content` passes.
 - [x] 2.3 Write `content/ph/recipes.json`: at least 8 breakfasts and 22 main dishes with English and Filipino names and steps, servings and credits. Verify that `pnpm validate:content` passes, including the coverage rule for each single exclusion.
 - [x] 2.4 Write `content/ph/prices.json` from the 1.1 source, with observed dates and source ids, and update `manifest.json` sources and `lastUpdated`. Verify every unit has a price and validation passes.
-- [ ] 2.5 Load the catalog as a lazy import from the Meals, Plan and onboarding routes and make sure it's precached. Verify `pnpm build` keeps the catalog chunk under the 60 KB gzip budget, and that a Playwright test loads it offline after one online visit.
+- [x] 2.5 Load the catalog as a lazy import from the Meals, Plan and onboarding routes and make sure it's precached. Verify `pnpm build` keeps the catalog chunk under the 60 KB gzip budget, and that a Playwright test loads it offline after one online visit.
 - [ ] 2.6 Get a native-speaker review of the Filipino recipe and ingredient text, using `docs/translation.md`. Verify review notes are recorded in the pull request and the fixes are applied.
 
 ## 3. Engine
@@ -37,37 +37,37 @@ Group 1 comes first. Groups 2, 3 and 4 depend only on group 1 and can be built i
 
 ## 5. Onboarding and profile
 
-- [ ] 5.1 Build the `/onboarding/:step` flow with a Zustand draft store: goal, body (with the unit system), activity, eligibility, budget and household, exclusions with the allergy disclaimer, review. The profile is saved only on confirm. Verify component tests for the validation ranges and for the "leaving part-way" scenario.
-- [ ] 5.2 Add the ineligible path: no targets or plan, a recommendation to consult a professional, and the rest of the app still usable. Verify with a component test and the "Changing the answer later" scenario.
-- [ ] 5.3 On confirm, compute targets, generate the first plan with a fresh seed and today's date, and store the plan snapshot. Verify with an integration test (fake-indexeddb) that onboarding leaves a profile and a plan whose snapshot contains every recipe it uses.
-- [ ] 5.4 Add the `/settings/profile` editor, which asks to regenerate after a plan-affecting change, plus the "made with earlier settings" note when the user declines. Verify component tests for both "Editing the profile" scenarios.
-- [ ] 5.5 Add `en` and `fil` strings for onboarding, the profile and the target reasons. Verify `pnpm check:i18n` passes.
+- [x] 5.1 Build the `/onboarding/:step` flow with a Zustand draft store: goal, body (with the unit system), activity, eligibility, budget and household, exclusions with the allergy disclaimer, review. The profile is saved only on confirm. Verify component tests for the validation ranges and for the "leaving part-way" scenario.
+- [x] 5.2 Add the ineligible path: no targets or plan, a recommendation to consult a professional, and the rest of the app still usable. Verify with a component test and the "Changing the answer later" scenario.
+- [x] 5.3 On confirm, compute targets, generate the first plan with a fresh seed and today's date, and store the plan snapshot. Verify with an integration test (fake-indexeddb) that onboarding leaves a profile and a plan whose snapshot contains every recipe it uses.
+- [x] 5.4 Add the `/settings/profile` editor, which asks to regenerate after a plan-affecting change, plus the "made with earlier settings" note when the user declines. Verify component tests for both "Editing the profile" scenarios.
+- [x] 5.5 Add `en` and `fil` strings for onboarding, the profile and the target reasons. Verify `pnpm check:i18n` passes.
 
 ## 6. Plan in Today, Meals and Plan
 
-- [ ] 6.1 Today: the start-onboarding empty state, today's three meals with rice portions, energy and protein against the targets, and the "plan the next week" state after the plan ends. Verify component tests for each `meal-planning` and `user-profile` scenario about Today.
-- [ ] 6.2 Meals: the week's recipe list and the `/meals/:id` detail with ingredients, steps, servings and nutrition per person, all rendered as plain text. Verify component tests, including the "Markup in a step" scenario.
-- [ ] 6.3 Plan: the 7-day view, cost against budget, shortfall and cheapest-plan cards, the over-budget note after a price change, the stale-data and earlier-settings notes, and regenerate with confirmation. Verify component tests for each related scenario.
-- [ ] 6.4 Add the "Why this?" sheet for meals and targets, rendering reason codes through i18n. Verify that every reason code has `en` and `fil` messages (the parity check) and that a component test shows a specific reason.
-- [ ] 6.5 Add `en` and `fil` strings for Today, Meals and Plan. Verify `pnpm check:i18n` passes and axe reports no serious or critical issues on these routes in both themes.
+- [x] 6.1 Today: the start-onboarding empty state, today's three meals with rice portions, energy and protein against the targets, and the "plan the next week" state after the plan ends. Verify component tests for each `meal-planning` and `user-profile` scenario about Today.
+- [x] 6.2 Meals: the week's recipe list and the `/meals/:id` detail with ingredients, steps, servings and nutrition per person, all rendered as plain text. Verify component tests, including the "Markup in a step" scenario.
+- [x] 6.3 Plan: the 7-day view, cost against budget, shortfall and cheapest-plan cards, the over-budget note after a price change, the stale-data and earlier-settings notes, and regenerate with confirmation. Verify component tests for each related scenario.
+- [x] 6.4 Add the "Why this?" sheet for meals and targets, rendering reason codes through i18n. Verify that every reason code has `en` and `fil` messages (the parity check) and that a component test shows a specific reason.
+- [x] 6.5 Add `en` and `fil` strings for Today, Meals and Plan. Verify `pnpm check:i18n` passes and axe reports no serious or critical issues on these routes in both themes.
 
 ## 7. Grocery list and prices
 
-- [ ] 7.1 Build `/plan/groceries`: grouped lines with the needed amount against the amount bought, leftover notes, the estimated total, the price date, the user-priced count and the stale notice. Verify component tests for the `grocery-list` total scenario and the `food-prices` stale scenario.
-- [ ] 7.2 Add check-off saved per plan, cleared for a new plan. Verify component tests for both "Checking off items" scenarios.
-- [ ] 7.3 Add the price-entry sheet on each line, plus `/settings/prices` to view, change and clear overrides. Verify component tests for the "Entering a price", "Override applies" and "Clearing an override" scenarios.
-- [ ] 7.4 Add plain-text sharing through the Web Share API with clipboard as the fallback. Verify a unit test that the text contains only names, quantities and prices, and a Playwright test of the clipboard fallback.
+- [x] 7.1 Build `/plan/groceries`: grouped lines with the needed amount against the amount bought, leftover notes, the estimated total, the price date, the user-priced count and the stale notice. Verify component tests for the `grocery-list` total scenario and the `food-prices` stale scenario.
+- [x] 7.2 Add check-off saved per plan, cleared for a new plan. Verify component tests for both "Checking off items" scenarios.
+- [x] 7.3 Add the price-entry sheet on each line, plus `/settings/prices` to view, change and clear overrides. Verify component tests for the "Entering a price", "Override applies" and "Clearing an override" scenarios.
+- [x] 7.4 Add plain-text sharing through the Web Share API with clipboard as the fallback. Verify a unit test that the text contains only names, quantities and prices, and a Playwright test of the clipboard fallback.
 
 ## 8. Settings additions
 
-- [ ] 8.1 Add `/settings/about-data`, listing the collection's sources with retrieval dates and the CC BY-SA 4.0 license. Verify a component test for the "Viewing credits" scenario.
-- [ ] 8.2 Link profile, prices and about-data from the settings screen, with `en` and `fil` strings. Verify `pnpm check:i18n` and axe on the settings routes.
+- [x] 8.1 Add `/settings/about-data`, listing the collection's sources with retrieval dates and the CC BY-SA 4.0 license. Verify a component test for the "Viewing credits" scenario.
+- [x] 8.2 Link profile, prices and about-data from the settings screen, with `en` and `fil` strings. Verify `pnpm check:i18n` and axe on the settings routes.
 
 ## 9. Integration
 
-- [ ] 9.1 Write a Playwright journey in `en` and `fil`, on a 360x780 viewport in Chromium and WebKit: welcome, onboarding, plan, recipe, grocery list, price override, then going offline and regenerating, with the plan still present after a reload. Verify it passes in CI.
-- [ ] 9.2 Verify the bundle gate passes (initial JS at most 200 KB gzip, each lazy chunk at most 60 KB gzip) and that the performance test still meets the 4 s slow-4G budget with the catalog loaded.
-- [ ] 9.3 Run `openspec validate add-budget-meal-plan --strict` and map every spec scenario to at least one test, listing the mapping in the pull request.
+- [x] 9.1 Write a Playwright journey in `en` and `fil`, on a 360x780 viewport in Chromium and WebKit: welcome, onboarding, plan, recipe, grocery list, price override, then going offline and regenerating, with the plan still present after a reload. Verify it passes in CI.
+- [x] 9.2 Verify the bundle gate passes (initial JS at most 200 KB gzip, each lazy chunk at most 60 KB gzip) and that the performance test still meets the 4 s slow-4G budget with the catalog loaded.
+- [x] 9.3 Run `openspec validate add-budget-meal-plan --strict` and map every spec scenario to at least one test, listing the mapping in the pull request.
 
 ## Workflow follow-up
 

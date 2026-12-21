@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
 import { Share2 } from 'lucide-react';
@@ -20,6 +21,8 @@ export function GroceryScreen() {
   const { settings } = useSettings();
   const toast = useToast();
   const view = useMealPlan();
+  // Show a tap at once; the stored value takes over when the write is read back.
+  const [pending, setPending] = useState<Record<string, boolean>>({});
 
   const heading = <ScreenHeading>{t('groceries.title')}</ScreenHeading>;
   if (view.status !== 'ready') {
@@ -106,10 +109,11 @@ export function GroceryScreen() {
                         <Checkbox
                           label={name}
                           description={buyText}
-                          checked={checks[line.ingredientId] ?? false}
-                          onCheckedChange={(checked) =>
-                            void setGroceryCheck(record.id, line.ingredientId, checked)
-                          }
+                          checked={pending[line.ingredientId] ?? checks[line.ingredientId] ?? false}
+                          onCheckedChange={(checked) => {
+                            setPending((current) => ({ ...current, [line.ingredientId]: checked }));
+                            void setGroceryCheck(record.id, line.ingredientId, checked);
+                          }}
                         />
                         <span className="shrink-0 pt-2 font-semibold">
                           {formatPesos(line.centavos, language)}

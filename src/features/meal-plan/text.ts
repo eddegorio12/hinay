@@ -30,7 +30,9 @@ export function useReasonText(record: PlanRecord | null) {
       case 'energy-estimate':
         return t('energy-estimate', { kcal: num(reason.params.restingKcal) });
       case 'activity-level':
-        return t('activity-level', { factor: num(reason.params.factor) });
+        return t('activity-level', {
+          factor: formatNumber(reason.params.factor, language, { maximumFractionDigits: 3 }),
+        });
       case 'goal-adjustment': {
         const pct = reason.params.percent;
         return t('goal-adjustment', { percent: `${pct > 0 ? '+' : ''}${num(pct)}` });

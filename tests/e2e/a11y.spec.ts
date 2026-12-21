@@ -1,12 +1,16 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { completeWelcome, openSettings } from './helpers';
+import { completeOnboarding, completeWelcome, openSettings } from './helpers';
 
 const ROUTES = ['/', '/train', '/meals', '/plan', '/progress', '/settings', '/not-a-page'];
 
 async function seriousViolations(page: Page) {
   // Check the settled screen, not a frame of an opening animation.
   await page.waitForFunction(() => document.getAnimations().every((a) => a.playState !== 'running'));
+  // Section changes fade in with a JavaScript animation, which getAnimations() does not report.
+  await page.waitForFunction(() =>
+    [...document.querySelectorAll('main > *')].every((el) => getComputedStyle(el).opacity === '1'),
+  );
   const results = await new AxeBuilder({ page })
     .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
     .analyze();
@@ -44,6 +48,42 @@ test.describe('automated accessibility checks', () => {
         }
       });
     }
+  }
+
+  for (const scheme of ['dark', 'light'] as const) {
+    test(`meal-plan screens with a plan, ${scheme} theme`, async ({ page }) => {
+      test.slow(); // Onboarding plus ten scans.
+      await page.emulateMedia({ colorScheme: scheme });
+      await completeWelcome(page);
+      await page.goto('/onboarding/goal');
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+      expect(await seriousViolations(page), `/onboarding/goal (${scheme})`).toEqual([]);
+      await completeOnboarding(page);
+      for (const route of [
+        '/',
+        '/meals',
+        '/plan',
+        '/plan/groceries',
+        '/settings/profile',
+        '/settings/prices',
+        '/settings/about-data',
+      ]) {
+        await page.goto(route);
+        await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+        expect(await seriousViolations(page), `${route} (${scheme})`).toEqual([]);
+      }
+      await page.goto('/meals');
+      await page
+        .getByRole('link', { name: /days? this week/ })
+        .first()
+        .click();
+      await expect(page.getByRole('heading', { level: 2, name: 'Ingredients' })).toBeVisible();
+      expect(await seriousViolations(page), `recipe (${scheme})`).toEqual([]);
+      await page.goto('/');
+      await page.getByTestId('meal-dinner').getByRole('button', { name: 'Why this?' }).click();
+      await expect(page.getByRole('dialog')).toBeVisible();
+      expect(await seriousViolations(page), `why sheet (${scheme})`).toEqual([]);
+    });
   }
 
   test('backup and delete dialogs', async ({ page }) => {
