@@ -26,7 +26,7 @@ Group 1 comes first. Groups 2, 3 and 4 depend only on group 1 and can be built i
 - [x] 3.4 Implement `planWeek`: the scored greedy pass with marginal basket cost, exclusions, the 2-day variety limit with the low-variety fallback, leftovers, rice portions, the repair pass and reasons. Verify unit tests for every `meal-planning` scenario that doesn't involve the UI.
 - [x] 3.5 Add the cheapest-possible plan and the estimated-budget search to `planWeek` results (shortfall, cheapest cost, estimated budget needed). Verify unit tests for the "Budget too low for protein" and "Budget below the cheapest plan" scenarios.
 - [x] 3.6 Implement `buildGroceryList`: merge ingredients, count leftovers once, group by category, compute the estimated total, the oldest price date and the count of user-priced lines. Verify unit tests for the shared-ingredient, leftovers and total scenarios.
-- [ ] 3.7 Add the property test over the fixture grid (goals x sexes x budgets x single exclusions) from design decision 9. Verify the invariants hold, and that planning one week takes under 100 ms in the test environment (the budget search included).
+- [x] 3.7 Add the property test over the fixture grid (goals x sexes x budgets x single exclusions) from design decision 9. Verify the invariants hold, and that planning one week takes under 100 ms in the test environment (the budget search included).
 
 ## 4. Storage
 
