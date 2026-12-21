@@ -1,21 +1,21 @@
-# Forma
+# Hinay
 
 **Your goals. Your lifestyle. Your pace.**
 
-Forma is a free, open-source fitness, nutrition and lifestyle planner that adapts to real life: your schedule, your budget, your kitchen and the food you actually eat. It is launching first in the Philippines, in English and Filipino.
+Hinay is a free, open-source fitness, nutrition and lifestyle planner that adapts to real life: your schedule, your budget, your kitchen and the food you actually eat. It is launching first in the Philippines, in English and Filipino.
 
-> Forma is a working name, pending availability checks. The project is at an early stage: this release is the application foundation, and planning features come next.
+> _Hinay-hinay_ is Filipino for "slowly, step by step, at your own pace". The name still needs a Philippine (IPOPHL) trademark search before public launch. The project is at an early stage: this release is the application foundation, and planning features come next.
 
 ## Promises
 
 - **Free.** No subscription, no paid tier, no advertisements.
 - **Private.** Your data stays on your device. There is no account, no analytics and no tracking. Nothing about you is sent to a server.
 - **Yours.** You can export an encrypted backup, restore it on another device, or delete everything at any time.
-- **Offline.** After your first visit, Forma works without an internet connection.
+- **Offline.** After your first visit, Hinay works without an internet connection.
 - **Inclusive.** Built to meet WCAG 2.2 AA, with dark and light themes, large-text support and reduced motion.
 - **Open.** Code is licensed under AGPL-3.0 and community content under CC BY-SA 4.0.
 
-Forma is intended for adults aged 18 and over, and it does not replace professional medical advice.
+Hinay is intended for adults aged 18 and over, and it does not replace professional medical advice.
 
 ## Use it
 

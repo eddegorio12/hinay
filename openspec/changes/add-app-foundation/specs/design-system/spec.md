@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Defines Forma's visual language and the accessibility guarantees every screen must meet, so the application looks consistent and premium in both themes and remains usable for people with low vision, motion sensitivity or limited dexterity.
+Defines Hinay's visual language and the accessibility guarantees every screen must meet, so the application looks consistent and premium in both themes and remains usable for people with low vision, motion sensitivity or limited dexterity.
 
 ## ADDED Requirements
 

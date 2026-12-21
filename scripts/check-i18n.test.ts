@@ -25,7 +25,7 @@ function locale(language: string, namespace: string, messages: unknown) {
 }
 
 beforeEach(() => {
-  dir = mkdtempSync(join(tmpdir(), 'forma-locales-'));
+  dir = mkdtempSync(join(tmpdir(), 'hinay-locales-'));
 });
 afterEach(() => rmSync(dir, { recursive: true, force: true }));
 

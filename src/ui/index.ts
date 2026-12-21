@@ -1,4 +1,4 @@
-// Forma design system: tokens, theming, motion and base components.
+// Hinay design system: tokens, theming, motion and base components.
 export { cn } from './cn';
 export { contrastRatio, relativeLuminance } from './contrast';
 export * from './tokens';

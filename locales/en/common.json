@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "Forma",
+    "name": "Hinay",
     "tagline": "Plan your workouts and meals, all on your device."
   },
   "a11y": {
@@ -30,10 +30,10 @@
     "settings": "Settings"
   },
   "welcome": {
-    "title": "Welcome to Forma",
+    "title": "Welcome to Hinay",
     "intro": "Plan workouts and meals that fit your goals, your budget and your schedule.",
     "languageLabel": "Language",
-    "notice": "Forma is for adults aged 18 and over and does not replace professional medical advice.",
+    "notice": "Hinay is for adults aged 18 and over and does not replace professional medical advice.",
     "continue": "Continue"
   },
   "sections": {
@@ -84,10 +84,10 @@
     "storage": {
       "label": "Storage",
       "granted": "Your data is protected from automatic clearing on this device.",
-      "notGranted": "Your browser may clear Forma's data when the device runs low on space. Install Forma and make regular backups to keep your data safe."
+      "notGranted": "Your browser may clear Hinay's data when the device runs low on space. Install Hinay and make regular backups to keep your data safe."
     },
     "install": {
-      "label": "Install Forma"
+      "label": "Install Hinay"
     },
     "backup": {
       "label": "Backup and restore"
@@ -112,12 +112,12 @@
       "tooShort_one": "The passphrase must be at least {{count}} character long.",
       "tooShort_other": "The passphrase must be at least {{count}} characters long.",
       "mismatch": "The two passphrases don't match.",
-      "warning": "Forma can't recover this passphrase. If you forget it, this backup can't be opened."
+      "warning": "Hinay can't recover this passphrase. If you forget it, this backup can't be opened."
     },
     "restoreFlow": {
       "chooseFile": "Choose a backup file",
       "replaceTitle": "Replace your data?",
-      "replaceBody": "Restoring replaces all Forma data on this device with the data in this backup from {{date}}. This can't be undone.",
+      "replaceBody": "Restoring replaces all Hinay data on this device with the data in this backup from {{date}}. This can't be undone.",
       "replaceConfirm": "Replace my data",
       "enterPassphrase": "Enter the passphrase for this backup",
       "restoring": "Restoring…",
@@ -125,44 +125,44 @@
     },
     "errors": {
       "wrongPassphrase": "The passphrase is incorrect or the file is damaged. Your current data hasn't changed.",
-      "notFormaBackup": "This file isn't a Forma backup. Nothing was changed.",
+      "notHinayBackup": "This file isn't a Hinay backup. Nothing was changed.",
       "incomplete": "The restore didn't complete. Your current data hasn't changed.",
-      "newerVersion": "This backup was made by a newer version of Forma. Update Forma to restore it."
+      "newerVersion": "This backup was made by a newer version of Hinay. Update Hinay to restore it."
     }
   },
   "deleteData": {
     "title": "Delete all data?",
-    "body": "This permanently deletes all your Forma data on this device, including your settings, plans and progress. It can't be undone.",
+    "body": "This permanently deletes all your Hinay data on this device, including your settings, plans and progress. It can't be undone.",
     "offerBackup": "Back up first",
     "confirm": "Delete everything"
   },
   "notices": {
-    "storageUnavailable": "Forma can't save data in this browser mode, so your changes won't be kept. Use a normal browser window to save your data.",
+    "storageUnavailable": "Hinay can't save data in this browser mode, so your changes won't be kept. Use a normal browser window to save your data.",
     "dataNeedsUpdate": {
-      "title": "Update Forma",
-      "body": "Your data was saved by a newer version of Forma. Update the app to keep using it. Your data hasn't been changed.",
+      "title": "Update Hinay",
+      "body": "Your data was saved by a newer version of Hinay. Update the app to keep using it. Your data hasn't been changed.",
       "action": "Reload"
     },
     "upgradeFailed": {
       "title": "Your data couldn't be upgraded",
-      "body": "Forma couldn't update your saved data to work with this version. Your data hasn't been changed. Export a backup to keep a copy.",
+      "body": "Hinay couldn't update your saved data to work with this version. Your data hasn't been changed. Export a backup to keep a copy.",
       "action": "Export backup"
     }
   },
   "pwa": {
-    "offline": "You're offline. Forma still works, and your changes are saved on this device.",
+    "offline": "You're offline. Hinay still works, and your changes are saved on this device.",
     "updateAvailable": "An update is available.",
     "updateNow": "Update now",
     "later": "Later",
     "install": {
-      "title": "Install Forma",
-      "why": "Installing Forma helps protect your data on this device and lets you open it like any other app.",
+      "title": "Install Hinay",
+      "why": "Installing Hinay helps protect your data on this device and lets you open it like any other app.",
       "action": "Install",
       "notNow": "Not now",
-      "android": "Tap Install to add Forma to your home screen or desktop.",
+      "android": "Tap Install to add Hinay to your home screen or desktop.",
       "ios": "In Safari, tap Share, then Add to Home Screen.",
-      "snoozed_one": "We won't suggest this again for {{count}} day. You can install Forma anytime from Settings.",
-      "snoozed_other": "We won't suggest this again for {{count}} days. You can install Forma anytime from Settings."
+      "snoozed_one": "We won't suggest this again for {{count}} day. You can install Hinay anytime from Settings.",
+      "snoozed_other": "We won't suggest this again for {{count}} days. You can install Hinay anytime from Settings."
     }
   },
   "notFound": {

@@ -8,10 +8,10 @@ import { resetDataLayer } from './test-helpers';
 beforeEach(resetDataLayer);
 
 describe('database creation (task 4.1)', () => {
-  it('creates `forma` at schema version 1 with meta and settings tables', async () => {
+  it('creates `hinay` at schema version 1 with meta and settings tables', async () => {
     expect(await openDatabase()).toEqual({ status: 'ready', storedVersion: 1 });
     const db = getActiveDexie();
-    expect(db?.name).toBe('forma');
+    expect(db?.name).toBe('hinay');
     expect(db?.verno).toBe(1);
     expect(db?.tables.map((table) => table.name).sort()).toEqual(['meta', 'settings']);
     expect(await getMeta('appSchemaVersion')).toBe(1);

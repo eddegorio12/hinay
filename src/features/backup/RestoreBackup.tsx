@@ -69,7 +69,7 @@ export function RestoreBackup() {
       <input
         ref={input}
         type="file"
-        accept=".forma,text/plain,application/octet-stream"
+        accept=".hinay,text/plain,application/octet-stream"
         className="sr-only"
         tabIndex={-1}
         aria-hidden="true"
@@ -136,7 +136,7 @@ export function RestoreBackup() {
 
 function errorMessage(error: unknown, t: ReturnType<typeof useTranslation>['t']): string {
   if (error instanceof BackupError) {
-    if (error.code === 'not-forma-backup') return t('backup.errors.notFormaBackup');
+    if (error.code === 'not-hinay-backup') return t('backup.errors.notHinayBackup');
     if (error.code === 'unsupported-version') return t('backup.errors.newerVersion');
     return t('backup.errors.wrongPassphrase');
   }

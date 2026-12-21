@@ -30,7 +30,7 @@ Groups 2, 3 and 4 depend only on group 1 and can be built in parallel. Group 5 n
 
 ## 4. Local data layer
 
-- [x] 4.1 Create the Dexie database `forma` at schema version 1 with `meta` and `settings` tables and Zod Mini schemas, exposed only through repository functions in `src/data/`. Verify with unit tests that settings persist across database reopen and that a malformed settings row falls back to defaults while other data is kept.
+- [x] 4.1 Create the Dexie database `hinay` at schema version 1 with `meta` and `settings` tables and Zod Mini schemas, exposed only through repository functions in `src/data/`. Verify with unit tests that settings persist across database reopen and that a malformed settings row falls back to defaults while other data is kept.
 - [x] 4.2 Build the migration harness (forward-only `upgrade` steps and fixture-based migration tests) and add a sample v1->v2 migration in tests only. Verify a migration test transforms the old fixture correctly, and that a throwing migration leaves the original data unchanged.
 - [x] 4.3 Handle the "newer data, older app" case (`VersionError`) and "storage unavailable" (in-memory fallback plus banner state). Verify with unit tests simulating both conditions so the app never writes to newer-version data.
 - [x] 4.4 Implement the persistent-storage request after welcome completion, storing the result in `meta`. Verify with unit tests for the granted, denied and unsupported cases.
@@ -47,10 +47,10 @@ Groups 2, 3 and 4 depend only on group 1 and can be built in parallel. Group 5 n
 
 ## 6. Backup, restore and delete all data
 
-- [x] 6.1 Implement the backup format and crypto per design decision 6 (header as AAD, PBKDF2-SHA-256 at 600k iterations, AES-GCM-256, optional gzip). Verify with unit tests: export/import round trip, a wrong passphrase fails, a tampered header fails, a non-Forma file is rejected, and the ciphertext contains no plaintext setting values.
+- [x] 6.1 Implement the backup format and crypto per design decision 6 (header as AAD, PBKDF2-SHA-256 at 600k iterations, AES-GCM-256, optional gzip). Verify with unit tests: export/import round trip, a wrong passphrase fails, a tampered header fails, a non-Hinay file is rejected, and the ciphertext contains no plaintext setting values.
 - [x] 6.2 Build the export flow (passphrase at least 8 characters entered twice, unrecoverable-passphrase warning, progress indicator, Web Share with download fallback, `lastBackupAt` recorded). Verify with Playwright: mismatch and too-short errors, and a successful download with "last backup" updated in settings.
 - [x] 6.3 Build the restore flow (file pick, replacement confirmation, passphrase, in-memory migration, single-transaction write). Verify with Playwright and unit tests: a successful restore, unchanged data after a wrong passphrase, and unchanged data after injecting a failing record mid-restore.
-- [x] 6.4 Build delete-all-data (offer backup first, confirmation naming the consequence, close and delete the DB, clear the theme mirror and user caches, reload to welcome). Verify with Playwright that after deletion the welcome screen appears and IndexedDB holds no `forma` database, and that cancelling changes nothing.
+- [x] 6.4 Build delete-all-data (offer backup first, confirmation naming the consequence, close and delete the DB, clear the theme mirror and user caches, reload to welcome). Verify with Playwright that after deletion the welcome screen appears and IndexedDB holds no `hinay` database, and that cancelling changes nothing.
 - [x] 6.5 Measure PBKDF2 duration under Playwright 4x CPU throttling and record the result in `docs/backup-format.md` along with the file format spec. Verify the documented format matches a real exported file's header.
 
 ## 7. Offline PWA

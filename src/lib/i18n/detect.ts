@@ -18,7 +18,7 @@ export function matchLanguage(tag: string): Language | null {
  * Chooses the interface language.
  *
  * An explicit choice stored in Settings always wins. Otherwise the first entry of the
- * device's preferred languages that Forma supports decides: Filipino when "fil" or "tl"
+ * device's preferred languages that Hinay supports decides: Filipino when "fil" or "tl"
  * (with any region) comes before any "en*", English when English comes first. If no
  * supported language is listed, English is used.
  */

@@ -2,7 +2,7 @@
 
 ## Why
 
-Forma is a free, open-source, offline-first fitness, nutrition and grocery planner, launching first in the Philippines in English and Filipino. Before any planning features exist, the project needs a foundation that already guarantees the product's non-negotiables: it works offline, keeps personal data on the device, can be backed up and erased, is accessible, is translated, and stays fast on low-end Android phones on prepaid data. Building these guarantees in first means later feature work (starting with the vertical-slice change that follows) inherits them instead of retrofitting them.
+Hinay is a free, open-source, offline-first fitness, nutrition and grocery planner, launching first in the Philippines in English and Filipino. Before any planning features exist, the project needs a foundation that already guarantees the product's non-negotiables: it works offline, keeps personal data on the device, can be backed up and erased, is accessible, is translated, and stays fast on low-end Android phones on prepaid data. Building these guarantees in first means later feature work (starting with the vertical-slice change that follows) inherits them instead of retrofitting them.
 
 ## What Changes
 

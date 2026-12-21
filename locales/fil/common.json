@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "Forma",
+    "name": "Hinay",
     "tagline": "Planuhin ang workout at pagkain mo, lahat sa device mo."
   },
   "a11y": {
@@ -30,10 +30,10 @@
     "settings": "Settings"
   },
   "welcome": {
-    "title": "Maligayang pagdating sa Forma",
+    "title": "Maligayang pagdating sa Hinay",
     "intro": "Magplano ng workout at pagkain na swak sa goals, budget at schedule mo.",
     "languageLabel": "Wika",
-    "notice": "Ang Forma ay para sa mga edad 18 pataas, at hindi nito pinapalitan ang payo ng doktor o ng iba pang propesyonal sa kalusugan.",
+    "notice": "Ang Hinay ay para sa mga edad 18 pataas, at hindi nito pinapalitan ang payo ng doktor o ng iba pang propesyonal sa kalusugan.",
     "continue": "Magpatuloy"
   },
   "sections": {
@@ -84,10 +84,10 @@
     "storage": {
       "label": "Storage",
       "granted": "Protektado ang data mo laban sa awtomatikong pagbura sa device na ito.",
-      "notGranted": "Puwedeng burahin ng browser ang data ng Forma kapag nauubusan na ng espasyo ang device. Para manatiling ligtas ang data mo, i-install ang Forma at mag-backup nang regular."
+      "notGranted": "Puwedeng burahin ng browser ang data ng Hinay kapag nauubusan na ng espasyo ang device. Para manatiling ligtas ang data mo, i-install ang Hinay at mag-backup nang regular."
     },
     "install": {
-      "label": "I-install ang Forma"
+      "label": "I-install ang Hinay"
     },
     "backup": {
       "label": "Backup at restore"
@@ -112,12 +112,12 @@
       "tooShort_one": "Dapat hindi bababa sa {{count}} character ang passphrase.",
       "tooShort_other": "Dapat hindi bababa sa {{count}} character ang passphrase.",
       "mismatch": "Hindi magkatugma ang dalawang passphrase.",
-      "warning": "Hindi mababawi ng Forma ang passphrase na ito. Kapag nakalimutan mo ito, hindi na mabubuksan ang backup."
+      "warning": "Hindi mababawi ng Hinay ang passphrase na ito. Kapag nakalimutan mo ito, hindi na mabubuksan ang backup."
     },
     "restoreFlow": {
       "chooseFile": "Pumili ng backup file",
       "replaceTitle": "Palitan ang data mo?",
-      "replaceBody": "Papalitan ng pag-restore ang lahat ng data ng Forma sa device na ito ng laman ng backup na ginawa noong {{date}}. Hindi na ito maibabalik.",
+      "replaceBody": "Papalitan ng pag-restore ang lahat ng data ng Hinay sa device na ito ng laman ng backup na ginawa noong {{date}}. Hindi na ito maibabalik.",
       "replaceConfirm": "Palitan ang data ko",
       "enterPassphrase": "Ilagay ang passphrase ng backup na ito",
       "restoring": "Nire-restore…",
@@ -125,44 +125,44 @@
     },
     "errors": {
       "wrongPassphrase": "Mali ang passphrase o sira ang file. Walang nabago sa kasalukuyang data mo.",
-      "notFormaBackup": "Hindi Forma backup ang file na ito. Walang binago.",
+      "notHinayBackup": "Hindi Hinay backup ang file na ito. Walang binago.",
       "incomplete": "Hindi natapos ang pag-restore. Walang nabago sa kasalukuyang data mo.",
-      "newerVersion": "Ginawa ang backup na ito ng mas bagong bersyon ng Forma. I-update ang Forma para ma-restore ito."
+      "newerVersion": "Ginawa ang backup na ito ng mas bagong bersyon ng Hinay. I-update ang Hinay para ma-restore ito."
     }
   },
   "deleteData": {
     "title": "Burahin ang lahat ng data?",
-    "body": "Permanenteng mabubura ang lahat ng data mo sa Forma sa device na ito, kasama ang settings, mga plano at progreso mo. Hindi na ito maibabalik.",
+    "body": "Permanenteng mabubura ang lahat ng data mo sa Hinay sa device na ito, kasama ang settings, mga plano at progreso mo. Hindi na ito maibabalik.",
     "offerBackup": "Mag-backup muna",
     "confirm": "Burahin lahat"
   },
   "notices": {
-    "storageUnavailable": "Hindi makapag-save ng data ang Forma sa mode na ito ng browser, kaya hindi maitatabi ang mga pagbabago mo. Gumamit ng karaniwang browser window para ma-save ang data mo.",
+    "storageUnavailable": "Hindi makapag-save ng data ang Hinay sa mode na ito ng browser, kaya hindi maitatabi ang mga pagbabago mo. Gumamit ng karaniwang browser window para ma-save ang data mo.",
     "dataNeedsUpdate": {
-      "title": "I-update ang Forma",
-      "body": "Na-save ang data mo ng mas bagong bersyon ng Forma. I-update ang app para patuloy mo itong magamit. Walang binago sa data mo.",
+      "title": "I-update ang Hinay",
+      "body": "Na-save ang data mo ng mas bagong bersyon ng Hinay. I-update ang app para patuloy mo itong magamit. Walang binago sa data mo.",
       "action": "I-reload"
     },
     "upgradeFailed": {
       "title": "Hindi ma-upgrade ang data mo",
-      "body": "Hindi ma-update ng Forma ang naka-save mong data para gumana sa bersyong ito. Walang binago sa data mo. Mag-export ng backup para may kopya ka.",
+      "body": "Hindi ma-update ng Hinay ang naka-save mong data para gumana sa bersyong ito. Walang binago sa data mo. Mag-export ng backup para may kopya ka.",
       "action": "Mag-export ng backup"
     }
   },
   "pwa": {
-    "offline": "Offline ka. Gumagana pa rin ang Forma, at naka-save sa device na ito ang mga pagbabago mo.",
+    "offline": "Offline ka. Gumagana pa rin ang Hinay, at naka-save sa device na ito ang mga pagbabago mo.",
     "updateAvailable": "May bagong update.",
     "updateNow": "I-update ngayon",
     "later": "Mamaya na",
     "install": {
-      "title": "I-install ang Forma",
+      "title": "I-install ang Hinay",
       "why": "Nakakatulong ang pag-install para maprotektahan ang data mo sa device na ito, at mabubuksan mo ito na parang ibang app.",
       "action": "I-install",
       "notNow": "Hindi muna",
-      "android": "I-tap ang I-install para idagdag ang Forma sa home screen o desktop mo.",
+      "android": "I-tap ang I-install para idagdag ang Hinay sa home screen o desktop mo.",
       "ios": "Sa Safari, i-tap ang Share, tapos ang Add to Home Screen.",
-      "snoozed_one": "Hindi na namin ito imumungkahi ulit sa loob ng {{count}} araw. Puwede mong i-install ang Forma anumang oras mula sa Settings.",
-      "snoozed_other": "Hindi na namin ito imumungkahi ulit sa loob ng {{count}} araw. Puwede mong i-install ang Forma anumang oras mula sa Settings."
+      "snoozed_one": "Hindi na namin ito imumungkahi ulit sa loob ng {{count}} araw. Puwede mong i-install ang Hinay anumang oras mula sa Settings.",
+      "snoozed_other": "Hindi na namin ito imumungkahi ulit sa loob ng {{count}} araw. Puwede mong i-install ang Hinay anumang oras mula sa Settings."
     }
   },
   "notFound": {

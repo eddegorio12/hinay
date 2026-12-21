@@ -47,4 +47,4 @@ export const DEFAULT_SETTINGS: Readonly<Settings> = Object.freeze({
  * of truth; delete-all-data must clear this key too.
  * Value: JSON of { theme: ThemePreference, accent: Accent }.
  */
-export const THEME_MIRROR_KEY = 'forma.theme';
+export const THEME_MIRROR_KEY = 'hinay.theme';

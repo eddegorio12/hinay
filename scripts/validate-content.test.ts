@@ -22,7 +22,7 @@ function collection(name: string, manifest: unknown) {
 }
 
 beforeEach(() => {
-  dir = mkdtempSync(join(tmpdir(), 'forma-content-'));
+  dir = mkdtempSync(join(tmpdir(), 'hinay-content-'));
 });
 afterEach(() => rmSync(dir, { recursive: true, force: true }));
 

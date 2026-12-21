@@ -22,7 +22,7 @@ const THEME_COLOR = '#0B0D10';
 function spaFallback(): Plugin {
   let outDir = 'dist';
   return {
-    name: 'forma:spa-404-fallback',
+    name: 'hinay:spa-404-fallback',
     apply: 'build',
     configResolved(config) {
       outDir = config.build.outDir;
@@ -43,7 +43,7 @@ function spaFallback(): Plugin {
  */
 function contentSecurityPolicy(): Plugin {
   return {
-    name: 'forma:csp',
+    name: 'hinay:csp',
     apply: 'build',
     transformIndexHtml: {
       order: 'post',
@@ -90,8 +90,8 @@ export default defineConfig({
       injectRegister: false,
       manifest: {
         id: base,
-        name: 'Forma',
-        short_name: 'Forma',
+        name: 'Hinay',
+        short_name: 'Hinay',
         description:
           'Your goals. Your lifestyle. Your pace. A free, offline-first fitness, nutrition and lifestyle planner.',
         lang: 'en',

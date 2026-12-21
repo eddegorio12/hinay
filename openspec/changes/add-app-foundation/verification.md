@@ -77,7 +77,7 @@ Last full run, 2026-12-21: `pnpm test` 507 passed; `pnpm e2e` 160 passed, 5 skip
 | Exporting a backup | `backup.spec.ts` › export saves an encrypted file |
 | Contents are protected | `src/lib/backup/format.test.ts`; `backup.spec.ts` |
 | Mismatched passphrase / Too short | `backup.spec.ts` › export validates the passphrase |
-| Non-Forma file selected for restore | `backup.spec.ts`; `format.test.ts` |
+| Non-Hinay file selected for restore | `backup.spec.ts`; `format.test.ts` |
 | Successful restore | `backup.spec.ts` › restore replaces current data after confirmation |
 | Wrong passphrase | `backup.spec.ts` › a wrong passphrase leaves data unchanged |
 | Backup from an older version | `src/data/backup.test.ts` / `migrations.test.ts` (`migrateSnapshot`) |

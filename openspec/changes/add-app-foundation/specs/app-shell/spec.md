@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Gives every user a simple, consistent way to reach Forma's five primary sections, and defines how the application behaves on first launch and before any plan exists.
+Gives every user a simple, consistent way to reach Hinay's five primary sections, and defines how the application behaves on first launch and before any plan exists.
 
 ## ADDED Requirements
 
@@ -55,10 +55,10 @@ The primary navigation SHALL be exposed to assistive technology as navigation, e
 - **THEN** the corresponding section opens and focus moves to that section's main heading
 
 ### Requirement: First-launch welcome
-On first launch, before any section is shown, the application SHALL present a welcome screen that lets the user choose a language and states that Forma is intended for adults aged 18 and over and does not replace professional medical advice.
+On first launch, before any section is shown, the application SHALL present a welcome screen that lets the user choose a language and states that Hinay is intended for adults aged 18 and over and does not replace professional medical advice.
 
 #### Scenario: First launch
-- **WHEN** the application is opened on a device with no stored Forma data
+- **WHEN** the application is opened on a device with no stored Hinay data
 - **THEN** the welcome screen is shown with a language choice, the adult-audience notice and one primary action to continue
 
 #### Scenario: Welcome is not repeated

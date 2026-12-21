@@ -25,7 +25,7 @@ export function recordDiagnostic(code: string, message: string): void {
   entries.push({ at: new Date().toISOString(), code, message });
   if (entries.length > MAX_ENTRIES) entries.shift();
   if (import.meta.env.DEV && import.meta.env.MODE !== 'test') {
-    console.warn(`[forma/data] ${code}: ${message}`);
+    console.warn(`[hinay/data] ${code}: ${message}`);
   }
 }
 

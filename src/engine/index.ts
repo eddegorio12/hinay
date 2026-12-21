@@ -1,5 +1,5 @@
 /**
- * Forma planning engine.
+ * Hinay planning engine.
  *
  * This module is intentionally PURE TypeScript:
  * - no React, no Dexie, no i18next, no DOM or browser globals;

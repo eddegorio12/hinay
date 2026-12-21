@@ -60,7 +60,7 @@ async function smallTargets(page: Page) {
 
 test('every interactive element in the gallery is at least 44 x 44 CSS px', async ({ page }) => {
   await page.goto('/design-system');
-  await expect(page.getByRole('heading', { name: 'Forma', level: 1 })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Hinay', level: 1 })).toBeVisible();
 
   const main = await smallTargets(page);
   expect(main.count).toBeGreaterThan(15);
@@ -112,7 +112,7 @@ test.describe('text scaling', () => {
 
   test('no horizontal scrolling at 320 px wide with 200% text', async ({ page }) => {
     await page.goto('/design-system');
-    await expect(page.getByRole('heading', { name: 'Forma', level: 1 })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Hinay', level: 1 })).toBeVisible();
     await page.evaluate(() => (document.documentElement.style.fontSize = '200%'));
     const overflow = await page.evaluate(() => {
       const root = document.scrollingElement ?? document.documentElement;

@@ -1,5 +1,5 @@
 /*
- * Forma design tokens and global styles.
+ * Hinay design tokens and global styles.
  * Token values are mirrored in src/ui/tokens.ts (checked by src/ui/tokens.test.ts)
  * and documented in docs/design-system.md. Change all three together.
  */
@@ -29,7 +29,7 @@
 }
 
 /*
- * Theme tokens. Tailwind's defaults are cleared (--*: initial) so only Forma tokens
+ * Theme tokens. Tailwind's defaults are cleared (--*: initial) so only Hinay tokens
  * exist as utilities. Color defaults below are the dark theme with the lime accent.
  */
 @theme static {

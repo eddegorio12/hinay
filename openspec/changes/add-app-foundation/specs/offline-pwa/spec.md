@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Makes Forma installable on Android, iPhone and desktop and fully usable without a network connection, which is essential for users with prepaid mobile data, unreliable connectivity or power interruptions.
+Makes Hinay installable on Android, iPhone and desktop and fully usable without a network connection, which is essential for users with prepaid mobile data, unreliable connectivity or power interruptions.
 
 ## ADDED Requirements
 
@@ -11,11 +11,11 @@ The application SHALL meet the installability criteria of current Chromium-based
 
 #### Scenario: Install on Android
 - **WHEN** a user visits the application in Chrome on Android
-- **THEN** the browser offers to install it, and the installed application opens in its own window with the Forma name and icon
+- **THEN** the browser offers to install it, and the installed application opens in its own window with the Hinay name and icon
 
 #### Scenario: Add to home screen on iPhone
 - **WHEN** a user adds the application to the home screen from Safari on iOS
-- **THEN** it launches full-screen with the Forma icon and name
+- **THEN** it launches full-screen with the Hinay icon and name
 
 ### Requirement: Install guidance
 The application SHALL offer installation guidance at a non-intrusive moment and from settings, explaining that installing helps protect on-device data. It SHALL not show the prompt again for at least 30 days after the user dismisses it.

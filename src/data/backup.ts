@@ -130,8 +130,8 @@ function validateTables(tables: TableData): TableRecords {
 }
 
 /**
- * Permanently deletes all Forma data on this device: closes the connection,
- * deletes the `forma` database, removes the localStorage theme mirror and any
+ * Permanently deletes all Hinay data on this device: closes the connection,
+ * deletes the `hinay` database, removes the localStorage theme mirror and any
  * user-file caches. The caller then reloads to the welcome route.
  */
 export async function deleteAllData(): Promise<void> {

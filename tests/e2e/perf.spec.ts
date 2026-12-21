@@ -21,7 +21,7 @@ test('the app meets Chromium installability criteria', async ({ page }) => {
     expect(installabilityErrors.map((e) => e.errorId)).toEqual([]);
 
     const manifest = await (await page.request.get(`${server.url}/manifest.webmanifest`)).json();
-    expect(manifest).toMatchObject({ name: 'Forma', display: 'standalone', start_url: '/', scope: '/' });
+    expect(manifest).toMatchObject({ name: 'Hinay', display: 'standalone', start_url: '/', scope: '/' });
     expect(manifest.icons.some((i: { purpose: string }) => i.purpose === 'maskable')).toBe(true);
   } finally {
     await server.close();

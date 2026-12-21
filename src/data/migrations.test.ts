@@ -87,7 +87,7 @@ describe('on-disk migration (task 4.2)', () => {
     // The unmigrated data can still be read (for the recovery export), untouched.
     const raw = await readRawDatabase();
     expect(raw).toEqual({ version: 1, tables: V1_FIXTURE });
-    expect(await indexedDB.databases()).toEqual([{ name: 'forma', version: 10 }]);
+    expect(await indexedDB.databases()).toEqual([{ name: 'hinay', version: 10 }]);
   });
 });
 

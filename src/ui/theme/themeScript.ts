@@ -9,7 +9,7 @@
  *
  * This file must stay free of browser APIs: Node-side tests import it.
  */
-export const THEME_SCRIPT_CSP_HASH = 'sha256-9or5aDLD2MRcygppWFdBxueorGSM+bNReUBEfofcLSs=';
+export const THEME_SCRIPT_CSP_HASH = 'sha256-9wtktMDmGJH6dcMri9nkh9K0ki6V1x7FJpne8OpDQN8=';
 
 /** Contents of every inline (no src attribute) <script> element in an HTML document. */
 export function inlineScripts(html: string): string[] {

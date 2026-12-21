@@ -154,11 +154,11 @@ describe('replaceAllTables (restore)', () => {
 });
 
 describe('deleteAllData', () => {
-  it('deletes the forma database and the theme mirror', async () => {
+  it('deletes the hinay database and the theme mirror', async () => {
     await seedCurrentData();
     localStorage.setItem(THEME_MIRROR_KEY, JSON.stringify({ theme: 'light', accent: 'lavender' }));
     localStorage.setItem('unrelated', 'kept');
-    expect(await indexedDB.databases()).toEqual([{ name: 'forma', version: 10 }]);
+    expect(await indexedDB.databases()).toEqual([{ name: 'hinay', version: 10 }]);
 
     await deleteAllData();
 

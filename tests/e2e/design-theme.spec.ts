@@ -19,7 +19,7 @@ test.describe('theme follows the device by default', () => {
     test.use({ colorScheme: 'light' });
     test('shows the light theme', async ({ page }) => {
       await page.goto('/design-system');
-      await expect(page.getByRole('heading', { name: 'Forma', level: 1 })).toBeVisible();
+      await expect(page.getByRole('heading', { name: 'Hinay', level: 1 })).toBeVisible();
       await expect(html(page)).toHaveAttribute('data-theme', 'light');
       expect(await bodyBackground(page)).toBe(SOFT_WHITE_BG);
     });
@@ -29,7 +29,7 @@ test.describe('theme follows the device by default', () => {
     test.use({ colorScheme: 'dark' });
     test('shows the dark theme', async ({ page }) => {
       await page.goto('/design-system');
-      await expect(page.getByRole('heading', { name: 'Forma', level: 1 })).toBeVisible();
+      await expect(page.getByRole('heading', { name: 'Hinay', level: 1 })).toBeVisible();
       await expect(html(page)).toHaveAttribute('data-theme', 'dark');
       expect(await bodyBackground(page)).toBe(MIDNIGHT);
     });
@@ -38,7 +38,7 @@ test.describe('theme follows the device by default', () => {
   test('switches live when the device scheme changes, without a reload', async ({ page }) => {
     await page.emulateMedia({ colorScheme: 'light' });
     await page.goto('/design-system');
-    await expect(page.getByRole('heading', { name: 'Forma', level: 1 })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Hinay', level: 1 })).toBeVisible();
     await expect(html(page)).toHaveAttribute('data-theme', 'light');
     await page.evaluate(() => ((window as unknown as { marker: string }).marker = 'same-document'));
 
@@ -66,7 +66,7 @@ test.describe('stored choice', () => {
     await expect(page.getByRole('radio', { name: 'Dark' })).toBeChecked();
     await expect(html(page)).toHaveAttribute('data-theme', 'dark');
     await expect
-      .poll(() => page.evaluate(() => localStorage.getItem('forma.theme')))
+      .poll(() => page.evaluate(() => localStorage.getItem('hinay.theme')))
       .toBe('{"theme":"dark","accent":"lime"}');
 
     // Without the app bundle, only the inline script can have set the theme.
@@ -96,7 +96,7 @@ test.describe('stored choice', () => {
   test('light choice on a dark device is applied by the inline script', async ({ page }) => {
     await page.emulateMedia({ colorScheme: 'dark' });
     await page.addInitScript(() =>
-      localStorage.setItem('forma.theme', JSON.stringify({ theme: 'light', accent: 'lavender' })),
+      localStorage.setItem('hinay.theme', JSON.stringify({ theme: 'light', accent: 'lavender' })),
     );
     await blockAppScripts(page);
     await page.goto('/design-system');
@@ -106,7 +106,7 @@ test.describe('stored choice', () => {
   });
 
   test('garbage in the mirror falls back to the device scheme', async ({ page }) => {
-    await page.addInitScript(() => localStorage.setItem('forma.theme', '{oops'));
+    await page.addInitScript(() => localStorage.setItem('hinay.theme', '{oops'));
     await blockAppScripts(page);
     await page.goto('/design-system');
     await expect(html(page)).toHaveAttribute('data-theme', 'light');
@@ -124,7 +124,7 @@ test.describe('palette', () => {
     expect(await bodyBackground(page)).toBe(MIDNIGHT);
     const card = primary.locator('xpath=ancestor::*[contains(@class,"bg-surface")][1]');
     await expect(card).toHaveCSS('background-color', 'rgb(23, 26, 32)');
-    await expect(page.getByRole('heading', { name: 'Forma', level: 1 })).toHaveCSS(
+    await expect(page.getByRole('heading', { name: 'Hinay', level: 1 })).toHaveCSS(
       'color',
       'rgb(245, 247, 250)',
     );

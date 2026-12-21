@@ -3,7 +3,7 @@ import { expect, type Page } from '@playwright/test';
 /** Completes the first-launch welcome screen in English and waits for Today. */
 export async function completeWelcome(page: Page, path = '/'): Promise<void> {
   await page.goto(path);
-  await expect(page.getByRole('heading', { level: 1, name: 'Welcome to Forma' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: 'Welcome to Hinay' })).toBeVisible();
   await page.getByRole('radio', { name: 'English' }).click();
   await page.getByRole('button', { name: 'Continue' }).click();
   await expect(page.getByRole('heading', { level: 1, name: 'Today' })).toBeVisible();

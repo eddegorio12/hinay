@@ -1,5 +1,5 @@
 /**
- * Forma backup file format, version 1 (design.md, decision 6).
+ * Hinay backup file format, version 1 (design.md, decision 6).
  *
  *   line 1: JSON header in plain text. Identifies the file and its crypto
  *           parameters. Contains no user data.
@@ -11,13 +11,13 @@
  * Only the platform WebCrypto and Compression Streams APIs are used.
  */
 
-export const BACKUP_FORMAT = 'forma-backup';
+export const BACKUP_FORMAT = 'hinay-backup';
 export const BACKUP_FORMAT_VERSION = 1;
 /** Current OWASP guidance for PBKDF2-HMAC-SHA-256. */
 export const DEFAULT_PBKDF2_ITERATIONS = 600_000;
 const MAX_PBKDF2_ITERATIONS = 10_000_000;
 export const MIN_PASSPHRASE_LENGTH = 8;
-export const BACKUP_FILE_EXTENSION = '.forma';
+export const BACKUP_FILE_EXTENSION = '.hinay';
 
 export interface BackupHeader {
   format: typeof BACKUP_FORMAT;
@@ -29,7 +29,7 @@ export interface BackupHeader {
 }
 
 export type BackupErrorCode =
-  'not-forma-backup' | 'unsupported-version' | 'wrong-passphrase-or-damaged' | 'passphrase-too-short';
+  'not-hinay-backup' | 'unsupported-version' | 'wrong-passphrase-or-damaged' | 'passphrase-too-short';
 
 export class BackupError extends Error {
   readonly code: BackupErrorCode;
@@ -98,13 +98,13 @@ export function readBackupHeader(fileText: string): {
   try {
     parsed = JSON.parse(headerLine);
   } catch {
-    throw new BackupError('not-forma-backup', 'The file is not a Forma backup');
+    throw new BackupError('not-hinay-backup', 'The file is not a Hinay backup');
   }
   if (!isObject(parsed) || parsed.format !== BACKUP_FORMAT) {
-    throw new BackupError('not-forma-backup', 'The file is not a Forma backup');
+    throw new BackupError('not-hinay-backup', 'The file is not a Hinay backup');
   }
   if (parsed.version !== BACKUP_FORMAT_VERSION) {
-    throw new BackupError('unsupported-version', 'This backup was made by a newer version of Forma');
+    throw new BackupError('unsupported-version', 'This backup was made by a newer version of Hinay');
   }
   if (!isValidHeader(parsed) || body.length === 0) {
     throw new BackupError('wrong-passphrase-or-damaged', 'The backup file is damaged');
@@ -149,7 +149,7 @@ export function backupFileName(date: Date): string {
   const y = date.getFullYear();
   const m = String(date.getMonth() + 1).padStart(2, '0');
   const d = String(date.getDate()).padStart(2, '0');
-  return `forma-backup-${y}-${m}-${d}${BACKUP_FILE_EXTENSION}`;
+  return `hinay-backup-${y}-${m}-${d}${BACKUP_FILE_EXTENSION}`;
 }
 
 // ---------------------------------------------------------------- internals

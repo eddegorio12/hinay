@@ -1,5 +1,5 @@
 /**
- * Opening the `forma` IndexedDB database and tracking the data layer's status.
+ * Opening the `hinay` IndexedDB database and tracking the data layer's status.
  *
  * openDatabase() never throws. It resolves to one of:
  * - 'ready': IndexedDB is open at the current schema version.
@@ -15,7 +15,7 @@ import { createDexieBackend, createMemoryBackend, type StorageBackend } from './
 import { recordDiagnostic } from './diagnostics';
 import { SCHEMA_VERSIONS, assertVersionList, latestVersion, type SchemaVersion } from './migrations';
 
-export const DB_NAME = 'forma';
+export const DB_NAME = 'hinay';
 
 export type StorageStatus = 'ready' | 'needs-update' | 'migration-failed' | 'unavailable';
 

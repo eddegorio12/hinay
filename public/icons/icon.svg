@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Forma">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Hinay">
   <!-- Full-bleed background so the icon also works as a maskable icon. -->
   <rect width="512" height="512" fill="#0B0D10"/>
-  <!-- Italic "F" mark; every point stays inside the 80% maskable safe zone. -->
+  <!-- Italic "H" mark; every point stays inside the 80% maskable safe zone. -->
   <g fill="#C4F56A" transform="translate(256 256) skewX(-12) translate(-256 -256)">
-    <rect x="178" y="150" width="60" height="212" rx="12"/>
-    <rect x="178" y="150" width="178" height="58" rx="12"/>
-    <rect x="178" y="236" width="138" height="52" rx="12"/>
+    <rect x="160" y="150" width="60" height="212" rx="12"/>
+    <rect x="292" y="150" width="60" height="212" rx="12"/>
+    <rect x="160" y="228" width="192" height="56" rx="12"/>
   </g>
 </svg>

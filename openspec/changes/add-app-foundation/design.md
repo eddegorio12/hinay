@@ -73,7 +73,7 @@ ESLint `no-restricted-imports` in `src/engine/**` forbids `react`, `react-dom`, 
 
 ### 5. Local data layer: Dexie with Zod at the boundary
 
-- One IndexedDB database, `forma`, accessed only through `src/data/`. Foundation tables:
+- One IndexedDB database, `hinay`, accessed only through `src/data/`. Foundation tables:
   - `meta`: key/value, including `appSchemaVersion`, `createdAt`, `lastBackupAt`, `welcomeCompletedAt`
   - `settings`: a single row holding language, theme, accent, units and installPromptDismissedAt
 - **Migrations:** Dexie `version(n).stores(...).upgrade(tx => ...)` with forward-only steps. Each migration has a fixture-based unit test (old shape in, new shape out). Dexie runs upgrades in one transaction, so a failure leaves the data untouched, which satisfies the failed-migration scenario. On failure the app shows a recovery screen offering a raw encrypted export of the unmigrated data.
@@ -93,7 +93,7 @@ Only the native WebCrypto API is used, with no crypto dependency.
 ```
 +-------------------------------------------------------------+
 | line 1: JSON header (plain text, no user data)              |
-|   { "format": "forma-backup", "version": 1,                 |
+|   { "format": "hinay-backup", "version": 1,                 |
 |     "createdAt": "2026-12-21T09:00:00Z",                    |
 |     "kdf": { "name": "PBKDF2", "hash": "SHA-256",           |
 |              "iterations": 600000, "salt": "<b64 16B>" },   |
@@ -105,7 +105,7 @@ payload = { appSchemaVersion, exportedAt, tables: { meta, settings, ... } }
 
 - **Key derivation:** PBKDF2-SHA-256 with 600,000 iterations (current OWASP guidance for PBKDF2-SHA-256) and a random 16-byte salt per backup. **Encryption:** AES-GCM-256 with a random 96-bit IV, and the header serialized as additional authenticated data, so header tampering is detected.
 - **Compression:** `CompressionStream('gzip')` where available, recorded in the header (`"compression": "gzip"|"none"`).
-- **File name:** `forma-backup-YYYY-MM-DD.forma`. Export uses the Web Share API with files where supported (the best path on mobile), falling back to a download link.
+- **File name:** `hinay-backup-YYYY-MM-DD.hinay`. Export uses the Web Share API with files where supported (the best path on mobile), falling back to a download link.
 - **Restore:** parse the header, check the format and version, derive the key, decrypt, gunzip, validate with Zod, run schema migrations in memory, then write all tables in one Dexie transaction (`db.transaction('rw', allTables, ...)`, clear then bulkPut). Any failure aborts the transaction, so the restore is all-or-nothing.
 - **Wrong passphrase:** AES-GCM authentication fails. This is reported as "incorrect passphrase or damaged file". The two cases can't be told apart, and the message says so honestly.
 - **Encrypted only:** there's no unencrypted export option in this change. A plain JSON export for data portability can be added later as a separate requirement.
@@ -114,7 +114,7 @@ payload = { appSchemaVersion, exportedAt, tables: { meta, settings, ... } }
 
 ### 7. Delete all data
 
-The sequence: close the database, call `Dexie.delete('forma')`, clear the `localStorage` theme mirror, remove any runtime caches holding user files (none yet, but the code path exists for later progress photos), then navigate to the welcome route with a full reload. The precached application shell is kept, since it holds no user data, so the app still works offline afterwards.
+The sequence: close the database, call `Dexie.delete('hinay')`, clear the `localStorage` theme mirror, remove any runtime caches holding user files (none yet, but the code path exists for later progress photos), then navigate to the welcome route with a full reload. The precached application shell is kept, since it holds no user data, so the app still works offline afterwards.
 
 ### 8. Localization
 
@@ -177,5 +177,5 @@ This is the project's first release, so there's no existing data or users. Deplo
 ## Open Questions
 
 - **Final typeface.** Any OFL variable sans with Latin Extended-A coverage fits the design. The choice can be made during implementation without affecting the specs.
-- **Final product name and domain.** "Forma" is a working name pending trademark checks. Only the manifest, metadata and README text depend on it.
+- **Final product name and domain.** "Hinay" replaced the working name "Forma" (which conflicted with Autodesk Forma) before any release. It still needs an IPOPHL trademark search and domain registration. Stored identifiers (database name, backup format, theme key) use the name, so it must be settled before public launch.
 - **Who reviews the Filipino translation before the first public release.**

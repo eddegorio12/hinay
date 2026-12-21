@@ -1,6 +1,6 @@
-# Contributing to Forma
+# Contributing to Hinay
 
-Thank you for helping make Forma better. This guide explains how the project is organized, how contributions are licensed and what every change must pass.
+Thank you for helping make Hinay better. This guide explains how the project is organized, how contributions are licensed and what every change must pass.
 
 By participating, you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
@@ -15,7 +15,7 @@ By submitting a contribution, you agree that it is licensed under the license of
 
 ## Developer Certificate of Origin
 
-Forma uses the [Developer Certificate of Origin](https://developercertificate.org/) instead of a contributor license agreement. Sign off every commit to confirm that you have the right to submit it:
+Hinay uses the [Developer Certificate of Origin](https://developercertificate.org/) instead of a contributor license agreement. Sign off every commit to confirm that you have the right to submit it:
 
 ```sh
 git commit -s -m "Add Ilocano translation of the settings screen"
@@ -44,9 +44,9 @@ Content changes are reviewed by at least one maintainer familiar with the countr
 4. Add or update tests for the behavior you change.
 5. Every user-visible string goes into the translation files in `locales/`, never directly into components.
 
-### Rules that keep Forma private, fast and accessible
+### Rules that keep Hinay private, fast and accessible
 
-- **No network calls with user data, no analytics and no third-party scripts, fonts or images.** Everything is served from Forma's own origin.
+- **No network calls with user data, no analytics and no third-party scripts, fonts or images.** Everything is served from Hinay's own origin.
 - **The planning engine (`src/engine/`) stays pure:** no React, storage, i18n or browser APIs, no `Date.now()` and no `Math.random()`. Pass time and seeded randomness in as arguments. ESLint enforces this.
 - **Never render raw HTML** (`dangerouslySetInnerHTML`). Content is rendered as text.
 - **Accessibility is not optional:** at least 4.5:1 text contrast, 44 × 44 px touch targets, full keyboard operation, visible focus and reduced-motion support.

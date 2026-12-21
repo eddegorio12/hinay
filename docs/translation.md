@@ -1,6 +1,6 @@
-# Translating Forma
+# Translating Hinay
 
-Forma's interface is available in English (`en`) and Filipino (`fil`). All interface text lives in plain
+Hinay's interface is available in English (`en`) and Filipino (`fil`). All interface text lives in plain
 JSON files under `locales/`, one folder per language. You can correct a string, or add a whole new
 language, by editing those files and nothing else.
 
@@ -60,7 +60,7 @@ forms are normally the same sentence. Write both anyway.
 ### Register and tone
 
 - **Conversational and warm**, like a friendly coach or a helpful kaibigan, not a government form. Address
-  the user with **"mo / ka / iyo"**, not "ninyo / kayo / po". Forma is personal and used daily; "po" in
+  the user with **"mo / ka / iyo"**, not "ninyo / kayo / po". Hinay is personal and used daily; "po" in
   every line feels stiff on a phone screen.
 - **Short and direct.** Prefer everyday words over deep or formal Tagalog: "Puwede", not "Maaari" in casual
   lines (either is fine in warnings); "Subukan ulit", not "Muling subukan".
@@ -83,7 +83,7 @@ na-save, nire-restore**.
 | grocery list                                             | "Idinagdag sa grocery list mo."                |
 | backup, i-restore                                        | "Gumawa ng backup", "I-restore mula sa backup" |
 | passphrase                                               | "Ilagay ulit ang passphrase"                   |
-| app, device, browser, storage, settings, offline, update | "Offline ka.", "I-update ang Forma"            |
+| app, device, browser, storage, settings, offline, update | "Offline ka.", "I-update ang Hinay"            |
 | goals, budget, schedule                                  | "...swak sa goals, budget at schedule mo."     |
 
 ### Glossary
@@ -115,7 +115,7 @@ na-save, nire-restore**.
 
 ### Things not to translate
 
-- The app name **Forma**.
+- The app name **Hinay**.
 - Language names in the language picker are shown in their own language: "English", "Filipino".
 - Labels of other apps' buttons that the user must find on screen. iPhone and iPad do not offer a Filipino
   system language, so the Safari buttons are always "Share" and "Add to Home Screen": keep them in English.
@@ -149,7 +149,7 @@ and add the language's own name under `languages` in every `common.json` (for ex
 
 ### Choosing the initial language
 
-On first launch Forma uses the first language in the device's preferred-language list that it supports
+On first launch Hinay uses the first language in the device's preferred-language list that it supports
 (`tl` counts as Filipino), and English if none match. Once the user picks a language in the welcome screen
 or Settings, that choice always wins.
 

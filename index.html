@@ -5,23 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta
       name="description"
-      content="Forma — your goals, your lifestyle, your pace. A free, offline-first fitness, nutrition and lifestyle planner."
+      content="Hinay — your goals, your lifestyle, your pace. A free, offline-first fitness, nutrition and lifestyle planner."
     />
     <meta name="theme-color" content="#0B0D10" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-title" content="Forma" />
+    <meta name="apple-mobile-web-app-title" content="Hinay" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
-    <title>Forma</title>
+    <title>Hinay</title>
     <!-- Applies the stored theme before first paint. Its CSP hash is in src/ui/theme/themeScript.ts; see docs/design-system.md. -->
     <script>
       (function () {
         var theme = 'system';
         var accent = 'lime';
         try {
-          var stored = JSON.parse(localStorage.getItem('forma.theme') || 'null');
+          var stored = JSON.parse(localStorage.getItem('hinay.theme') || 'null');
           if (stored && typeof stored.theme === 'string' && /^(system|dark|light)$/.test(stored.theme)) {
             theme = stored.theme;
           }

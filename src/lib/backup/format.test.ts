@@ -46,7 +46,7 @@ describe('backup format', () => {
     });
     const { header } = readBackupHeader(file);
     expect(header).toMatchObject({
-      format: 'forma-backup',
+      format: 'hinay-backup',
       version: 1,
       createdAt: '2026-12-21T09:00:00.000Z',
     });
@@ -84,10 +84,10 @@ describe('backup format', () => {
     await expectBackupError(decodeBackup(damaged, PASSPHRASE), 'wrong-passphrase-or-damaged');
   });
 
-  it('rejects files that are not Forma backups', async () => {
-    await expectBackupError(decodeBackup('hello world', PASSPHRASE), 'not-forma-backup');
-    await expectBackupError(decodeBackup('{"format":"other"}\nabc', PASSPHRASE), 'not-forma-backup');
-    await expectBackupError(decodeBackup('', PASSPHRASE), 'not-forma-backup');
+  it('rejects files that are not Hinay backups', async () => {
+    await expectBackupError(decodeBackup('hello world', PASSPHRASE), 'not-hinay-backup');
+    await expectBackupError(decodeBackup('{"format":"other"}\nabc', PASSPHRASE), 'not-hinay-backup');
+    await expectBackupError(decodeBackup('', PASSPHRASE), 'not-hinay-backup');
   });
 
   it('rejects backups from a newer format version', async () => {
@@ -119,6 +119,6 @@ describe('backup format', () => {
   });
 
   it('names files by local date', () => {
-    expect(backupFileName(new Date(2026, 11, 21))).toBe('forma-backup-2026-12-21.forma');
+    expect(backupFileName(new Date(2026, 11, 21))).toBe('hinay-backup-2026-12-21.hinay');
   });
 });

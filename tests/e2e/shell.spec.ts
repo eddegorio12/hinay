@@ -21,7 +21,7 @@ test.describe('first launch', () => {
     test('preselects Filipino', async ({ page }) => {
       await page.goto('/');
       await expect(
-        page.getByRole('heading', { level: 1, name: 'Maligayang pagdating sa Forma' }),
+        page.getByRole('heading', { level: 1, name: 'Maligayang pagdating sa Hinay' }),
       ).toBeVisible();
       await expect(page.getByRole('radio', { name: 'Filipino' })).toBeChecked();
       await expect(page.locator('html')).toHaveAttribute('lang', 'fil');

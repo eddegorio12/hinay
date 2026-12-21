@@ -47,7 +47,7 @@ describe('newer data, older app (task 4.3)', () => {
     ).rejects.toBeInstanceOf(StorageBlockedError);
 
     expect(await readRawDatabase()).toEqual(before);
-    expect(await indexedDB.databases()).toEqual([{ name: 'forma', version: 50 }]);
+    expect(await indexedDB.databases()).toEqual([{ name: 'hinay', version: 50 }]);
   });
 
   it('also handles a VersionError raised by Dexie', async () => {
@@ -60,7 +60,7 @@ describe('newer data, older app (task 4.3)', () => {
 
   it('stops writing when another tab upgrades the database', async () => {
     await updateSettings({ theme: 'dark' });
-    const newer = new Dexie('forma');
+    const newer = new Dexie('hinay');
     newer.version(2).stores({ meta: 'key', settings: 'id', plans: '++id' });
     await newer.open();
     newer.close();

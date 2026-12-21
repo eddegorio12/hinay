@@ -1,13 +1,13 @@
-# Forma backup file format
+# Hinay backup file format
 
-Forma backups let people move their data between devices and recover from a cleared browser, with no account and no server. This document specifies the file format so that it can be reviewed, tested and implemented independently. The reference implementation is [`src/lib/backup/format.ts`](../src/lib/backup/format.ts).
+Hinay backups let people move their data between devices and recover from a cleared browser, with no account and no server. This document specifies the file format so that it can be reviewed, tested and implemented independently. The reference implementation is [`src/lib/backup/format.ts`](../src/lib/backup/format.ts).
 
 ## Overview
 
-A backup is a UTF-8 text file named `forma-backup-YYYY-MM-DD.forma`, with exactly two lines:
+A backup is a UTF-8 text file named `hinay-backup-YYYY-MM-DD.hinay`, with exactly two lines:
 
 ```
-{"format":"forma-backup","version":1,"createdAt":"2026-12-21T09:00:00.000Z","kdf":{...},"cipher":{...},"compression":"gzip"}
+{"format":"hinay-backup","version":1,"createdAt":"2026-12-21T09:00:00.000Z","kdf":{...},"cipher":{...},"compression":"gzip"}
 <base64 ciphertext>
 ```
 
@@ -20,8 +20,8 @@ A backup is a UTF-8 text file named `forma-backup-YYYY-MM-DD.forma`, with exactl
 
 | Field                   | Type                     | Meaning                                                                               |
 | ----------------------- | ------------------------ | ------------------------------------------------------------------------------------- |
-| `format`                | `"forma-backup"`         | Identifies the file. Anything else is rejected as "not a Forma backup".               |
-| `version`               | `1`                      | Format version. Newer versions are rejected with "made by a newer version of Forma".  |
+| `format`                | `"hinay-backup"`         | Identifies the file. Anything else is rejected as "not a Hinay backup".               |
+| `version`               | `1`                      | Format version. Newer versions are rejected with "made by a newer version of Hinay".  |
 | `createdAt`             | ISO 8601 string          | When the backup was made. Shown before restore.                                       |
 | `kdf.name` / `kdf.hash` | `"PBKDF2"` / `"SHA-256"` | Key derivation function.                                                              |
 | `kdf.iterations`        | integer, 1 to 10,000,000 | 600,000 for new backups. The upper cap stops a crafted file from freezing the device. |
@@ -60,7 +60,7 @@ The payload is a full snapshot of the on-device database. Later releases add tab
 
 ## Restore
 
-1. Read the header. Reject files that are not Forma backups or that come from a newer format version, without asking for a passphrase.
+1. Read the header. Reject files that are not Hinay backups or that come from a newer format version, without asking for a passphrase.
 2. Ask the user to confirm that restoring **replaces** all current data, then ask for the passphrase.
 3. Derive the key, decrypt and decompress. If AES-GCM authentication fails, report "the passphrase is incorrect or the file is damaged". The two cases cannot be told apart.
 4. Validate every record, then migrate the snapshot to the current schema in memory.
@@ -70,8 +70,8 @@ The payload is a full snapshot of the on-device database. Later releases add tab
 
 | Code                          | When                                                                       | Message to the user                                                           |
 | ----------------------------- | -------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| `not-forma-backup`            | Header missing, not JSON, or wrong `format`                                | This file is not a Forma backup.                                              |
-| `unsupported-version`         | `version` is newer than supported                                          | This backup was made by a newer version of Forma. Update Forma and try again. |
+| `not-hinay-backup`            | Header missing, not JSON, or wrong `format`                                | This file is not a Hinay backup.                                              |
+| `unsupported-version`         | `version` is newer than supported                                          | This backup was made by a newer version of Hinay. Update Hinay and try again. |
 | `wrong-passphrase-or-damaged` | Authentication failed, malformed header fields, or out-of-range iterations | The passphrase is incorrect or the file is damaged.                           |
 | `passphrase-too-short`        | Export with fewer than 8 characters                                        | Use at least 8 characters.                                                    |
 

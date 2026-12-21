@@ -1,4 +1,4 @@
-# Forma design system
+# Hinay design system
 
 The design system lives in `src/ui/`. It gives every screen the same look in dark and light themes and builds in the accessibility rules from the design-system spec (`openspec/changes/add-app-foundation/specs/design-system/spec.md`).
 
@@ -115,7 +115,7 @@ Other exports from `src/ui/theme/theme.ts`:
 
 - `applyTheme(preference, accent)` sets the attributes once and returns the resolved theme.
 - `resolveTheme(preference)` and `systemTheme()` turn `system` into `dark` or `light`. Light is assumed when the browser can't report a preference, because that is the browser default.
-- `readThemeMirror()`, `writeThemeMirror(preference, accent)` and `clearThemeMirror()` manage the localStorage mirror at `THEME_MIRROR_KEY` (`forma.theme`, JSON `{ "theme": ..., "accent": ... }`). The database stays the source of truth. Delete-all-data must call `clearThemeMirror()`.
+- `readThemeMirror()`, `writeThemeMirror(preference, accent)` and `clearThemeMirror()` manage the localStorage mirror at `THEME_MIRROR_KEY` (`hinay.theme`, JSON `{ "theme": ..., "accent": ... }`). The database stays the source of truth. Delete-all-data must call `clearThemeMirror()`.
 
 ### No flash of the wrong theme
 

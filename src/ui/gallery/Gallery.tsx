@@ -74,7 +74,7 @@ function GalleryContent() {
     <main className="mx-auto flex w-full max-w-(--container-2xl) min-w-0 flex-col gap-8 px-4 py-6">
       <header className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <h1 className="text-3xl font-extrabold">Forma</h1>
+          <h1 className="text-3xl font-extrabold">Hinay</h1>
           <p className="text-text-muted">Design system gallery</p>
         </div>
         <IconButton label="Settings" icon={Settings} variant="secondary" />
@@ -165,7 +165,7 @@ function GalleryContent() {
             <DialogTrigger asChild>
               <Button>Open dialog</Button>
             </DialogTrigger>
-            <DialogContent title="About this plan" description="Why Forma suggests it." closeLabel="Close">
+            <DialogContent title="About this plan" description="Why Hinay suggests it." closeLabel="Close">
               <p>Plans adapt to your goals, schedule and budget.</p>
             </DialogContent>
           </Dialog>

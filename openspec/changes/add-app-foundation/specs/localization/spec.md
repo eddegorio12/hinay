@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Lets people use Forma in English or Filipino and see money, numbers, dates and measurements in the conventions of their locale, starting with the Philippines and structured so community translators can add languages without code changes.
+Lets people use Hinay in English or Filipino and see money, numbers, dates and measurements in the conventions of their locale, starting with the Philippines and structured so community translators can add languages without code changes.
 
 ## ADDED Requirements
 
