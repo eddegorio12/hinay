@@ -121,6 +121,8 @@ export interface PlannedMeal {
   leftovers: boolean;
   /** This dinner is cooked in double quantity so the next lunch can be leftovers. */
   cookDouble: boolean;
+  /** Servings of the recipe per person (1 = one serving as written). */
+  portion: number;
   /** Cups of cooked rice per person. */
   riceCups: number;
   /** Nutrition per person, rice included. */
@@ -155,6 +157,12 @@ export interface PlanInput {
   startDate: string;
   /** 32-bit unsigned seed; the same inputs and seed give the same plan. */
   seed: number;
+  /**
+   * Meals of the plan being regenerated. The planner avoids putting the same
+   * recipe in the same day and slot again, so regeneration changes the week
+   * whenever alternatives exist.
+   */
+  avoid?: readonly Pick<PlannedMeal, 'day' | 'slot' | 'recipeId'>[];
 }
 
 export interface Plan {
