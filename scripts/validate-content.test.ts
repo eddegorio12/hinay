@@ -11,7 +11,7 @@ const valid = {
   locales: ['en', 'fil'],
   currency: 'PHP',
   license: 'CC-BY-SA-4.0',
-  sources: [{ name: 'Test source', retrieved: '2026-12-21' }],
+  sources: [{ id: 'test-source', name: 'Test source', retrieved: '2026-12-21' }],
   lastUpdated: '2026-12-21',
 };
 

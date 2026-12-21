@@ -6,7 +6,7 @@ Group 1 comes first. Groups 2, 3 and 4 depend only on group 1 and can be built i
 
 - [ ] 1.1 Spike the public Philippine retail price sources: record their format, update frequency, regional coverage and terms of reuse in `docs/content-sources.md`. Then choose the reference price source, or the community-observation fallback from design.md Risks. Verify the doc names the chosen source and quotes the terms that allow CC BY-SA redistribution, or states why the fallback was chosen.
 - [x] 1.2 Choose the food composition source for ingredient nutrition and record its citation and terms in `docs/content-sources.md`. Verify the doc lists the source, version and retrieval date.
-- [ ] 1.3 Add Zod schemas `content/schema/ingredient.ts`, `recipe.ts` and `price.ts`, and extend the manifest per design decision 1 and the `food-catalog` spec. Verify with valid and invalid fixture tests, including a missing Filipino name, an unknown ingredient reference and a price without a source.
+- [x] 1.3 Add Zod schemas `content/schema/ingredient.ts`, `recipe.ts` and `price.ts`, and extend the manifest per design decision 1 and the `food-catalog` spec. Verify with valid and invalid fixture tests, including a missing Filipino name, an unknown ingredient reference and a price without a source.
 - [ ] 1.4 Extend `scripts/validate-content.ts` with cross-file checks: references resolve, every unit has a price, and the coverage counts from the `food-catalog` spec hold. Verify with fixture tests that each check fails with a message naming the entry, and that `pnpm validate:content` runs in CI.
 
 ## 2. Philippines collection and catalog module
