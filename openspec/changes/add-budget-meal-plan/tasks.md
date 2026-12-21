@@ -30,10 +30,10 @@ Group 1 comes first. Groups 2, 3 and 4 depend only on group 1 and can be built i
 
 ## 4. Storage
 
-- [ ] 4.1 Add Zod Mini schemas and validators for `profile`, `plans`, `groceryChecks` and `priceOverrides` to `src/data/schemas.ts` and `recordValidators`. Verify invalid records fall back and log a diagnostic, using the existing test pattern.
-- [ ] 4.2 Append schema version 2 to `SCHEMA_VERSIONS`. Verify with a fixture test that a version-1 database and a version-1 backup both upgrade to version 2 with settings intact and the new tables empty.
-- [ ] 4.3 Add repositories and `liveQuery` hooks for the profile, the current plan (per design decision 6), grocery checks and price overrides. Verify repository unit tests, including selecting the current plan across date boundaries.
-- [ ] 4.4 Verify that backup, restore and delete-all cover the new tables, by extending the backup round-trip and delete-all tests with a profile, a plan, checks and overrides.
+- [x] 4.1 Add Zod Mini schemas and validators for `profile`, `plans`, `groceryChecks` and `priceOverrides` to `src/data/schemas.ts` and `recordValidators`. Verify invalid records fall back and log a diagnostic, using the existing test pattern.
+- [x] 4.2 Append schema version 2 to `SCHEMA_VERSIONS`. Verify with a fixture test that a version-1 database and a version-1 backup both upgrade to version 2 with settings intact and the new tables empty.
+- [x] 4.3 Add repositories and `liveQuery` hooks for the profile, the current plan (per design decision 6), grocery checks and price overrides. Verify repository unit tests, including selecting the current plan across date boundaries.
+- [x] 4.4 Verify that backup, restore and delete-all cover the new tables, by extending the backup round-trip and delete-all tests with a profile, a plan, checks and overrides.
 
 ## 5. Onboarding and profile
 

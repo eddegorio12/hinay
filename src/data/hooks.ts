@@ -18,8 +18,17 @@ import {
   type DataLayerSnapshot,
   type StorageStatus,
 } from './db';
-import { readMetaFrom, readSettingsFrom } from './repositories';
-import type { MetaKey, MetaValues } from './schemas';
+import type { Profile } from '@/lib/profile';
+import {
+  readGroceryChecksFrom,
+  readMetaFrom,
+  readPlansFrom,
+  readPriceOverridesFrom,
+  readProfileFrom,
+  readSettingsFrom,
+  selectCurrentPlan,
+} from './repositories';
+import type { MetaKey, MetaValues, PlanRecord, PriceOverrideRecord } from './schemas';
 
 function useDataLayer(): DataLayerSnapshot {
   const snapshot = useSyncExternalStore(subscribeDataLayer, getDataLayerSnapshot, getDataLayerSnapshot);
@@ -71,4 +80,53 @@ export function useMeta<K extends MetaKey>(key: K): MetaState<K> {
   }, [key, status, revision]);
   if (loaded) return { value: loaded.value, isLoading: false };
   return { value: undefined, isLoading: isUsable(status) };
+}
+
+export interface LoadedState<T> {
+  /** The stored value, or the empty value until loaded (or if storage is unusable). */
+  value: T;
+  isLoading: boolean;
+}
+
+/** Shared shape of the read hooks: a live query over the open backend with an empty value until loaded. */
+function useStored<T>(
+  read: (backend: NonNullable<ReturnType<typeof getOpenBackend>>) => Promise<T>,
+  empty: T,
+  deps: unknown[],
+): LoadedState<T> {
+  const { status, revision } = useDataLayer();
+  const loaded = useLiveQuery(async () => {
+    const backend = getOpenBackend();
+    return backend ? { value: await read(backend) } : undefined;
+  }, [status, revision, ...deps]);
+  if (loaded) return { value: loaded.value, isLoading: false };
+  return { value: empty, isLoading: isUsable(status) };
+}
+
+/** The planning profile, or null if onboarding has not been completed. */
+export function useProfile(): LoadedState<Profile | null> {
+  return useStored(readProfileFrom, null, []);
+}
+
+/** The plan to show for `today` (an ISO date), or null if there is none. */
+export function useCurrentPlan(today: string): LoadedState<PlanRecord | null> {
+  return useStored(async (backend) => selectCurrentPlan(await readPlansFrom(backend), today), null, [today]);
+}
+
+const NO_CHECKS: Record<string, boolean> = {};
+
+/** Checked state per ingredient id for a plan's grocery list. */
+export function useGroceryChecks(planId: string | undefined): LoadedState<Record<string, boolean>> {
+  return useStored(
+    async (backend) => (planId ? readGroceryChecksFrom(backend, planId) : NO_CHECKS),
+    NO_CHECKS,
+    [planId],
+  );
+}
+
+const NO_OVERRIDES: PriceOverrideRecord[] = [];
+
+/** The user's own prices, sorted by unit id. */
+export function usePriceOverrides(): LoadedState<PriceOverrideRecord[]> {
+  return useStored(readPriceOverridesFrom, NO_OVERRIDES, []);
 }

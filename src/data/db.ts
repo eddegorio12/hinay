@@ -145,6 +145,25 @@ async function open(versions: readonly SchemaVersion[]): Promise<OpenOutcome> {
   }
   if (!idb) return withSeededMemory(memoryFallback(new Error('indexedDB is undefined')), target);
 
+  // Check the on-disk version BEFORE Dexie opens. Dexie 4 opens a database whose
+  // version is higher than the declared one, and when this build declares tables
+  // the newer database lacks, it adds them by bumping the version: a write to a
+  // newer app's data. Reading the native version first means we never touch it.
+  let nativeVersion: number | null;
+  try {
+    nativeVersion = await readNativeVersion(idb);
+  } catch (error) {
+    return withSeededMemory(memoryFallback(error), target);
+  }
+  if (nativeVersion !== null && nativeVersion / 10 > target) {
+    const storedVersion = nativeVersion / 10;
+    recordDiagnostic(
+      'needs-update',
+      `Stored data is at version ${storedVersion}; this app supports ${target}.`,
+    );
+    return { result: { status: 'needs-update', storedVersion }, dexie: null, backend: null };
+  }
+
   const failure: { version?: number; error?: unknown } = {};
   const db = createDexie(versions, (version, error) => {
     failure.version = version;
@@ -237,6 +256,35 @@ async function stampMeta(backend: StorageBackend, version: number): Promise<void
   if ((await backend.get('meta', 'createdAt')) === undefined) {
     await backend.put('meta', { key: 'createdAt', value: new Date().toISOString() });
   }
+}
+
+/**
+ * The native IndexedDB version of the Hinay database, or null if it does not
+ * exist. Never creates or changes the database: if it is missing, the version
+ * change the open request would start is aborted.
+ */
+function readNativeVersion(idb: IDBFactory): Promise<number | null> {
+  return new Promise((resolve, reject) => {
+    let missing = false;
+    const request = idb.open(DB_NAME);
+    request.onupgradeneeded = () => {
+      missing = true;
+      request.transaction?.abort();
+    };
+    request.onsuccess = () => {
+      const version = request.result.version;
+      request.result.close();
+      resolve(version);
+    };
+    request.onerror = (event) => {
+      if (missing) {
+        event.preventDefault();
+        resolve(null);
+      } else {
+        reject(request.error ?? new Error('IndexedDB open failed'));
+      }
+    };
+  });
 }
 
 async function withSeededMemory(outcome: OpenOutcome, version: number): Promise<OpenOutcome> {

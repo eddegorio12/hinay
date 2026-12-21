@@ -10,9 +10,9 @@ import { recordDiagnostic } from './diagnostics';
 import { CURRENT_SCHEMA_VERSION, migrateSnapshot, type TableData } from './migrations';
 import {
   TABLE_NAMES,
+  emptyTables,
   recordValidators,
   type MetaRecord,
-  type SettingsRecord,
   type TableName,
   type TableRecords,
 } from './schemas';
@@ -56,7 +56,7 @@ export const USER_FILE_CACHE_NAMES: readonly string[] = [];
  */
 export async function readAllTables(): Promise<DataSnapshot> {
   const backend = await requireBackend();
-  const tables = { meta: [], settings: [] } as Record<TableName, unknown[]>;
+  const tables = emptyTables() as Record<TableName, unknown[]>;
   for (const name of TABLE_NAMES) {
     const rows = await backend.toArray(name);
     rows.forEach((row, index) => {
@@ -101,7 +101,9 @@ export async function replaceAllTables(input: UnvalidatedSnapshot): Promise<void
     { key: 'appSchemaVersion', value: CURRENT_SCHEMA_VERSION },
   ];
 
-  await backend.replaceTables({ meta, settings: validated.settings });
+  // Every table is replaced, so data the backup does not contain (for example
+  // plans made on this device after the backup) does not survive the restore.
+  await backend.replaceTables({ ...validated, meta });
 }
 
 function validateTables(tables: TableData): TableRecords {
@@ -112,7 +114,7 @@ function validateTables(tables: TableData): TableRecords {
       throw new RestoreValidationError(name, null, 'unknown table');
     }
   }
-  const out = { meta: [], settings: [] } as Record<TableName, unknown[]>;
+  const out = emptyTables() as Record<TableName, unknown[]>;
   for (const name of TABLE_NAMES) {
     const rows = tables[name] ?? [];
     if (!Array.isArray(rows)) throw new RestoreValidationError(name, null, 'not a list');
@@ -125,8 +127,10 @@ function validateTables(tables: TableData): TableRecords {
   const metaKeys = (out.meta as MetaRecord[]).map((record) => record.key);
   if (new Set(metaKeys).size !== metaKeys.length)
     throw new RestoreValidationError('meta', null, 'duplicate keys');
-  if (out.settings.length > 1) throw new RestoreValidationError('settings', null, 'more than one row');
-  return { meta: out.meta as MetaRecord[], settings: out.settings as SettingsRecord[] };
+  for (const single of ['settings', 'profile'] as const) {
+    if (out[single].length > 1) throw new RestoreValidationError(single, null, 'more than one row');
+  }
+  return out as unknown as TableRecords;
 }
 
 /**

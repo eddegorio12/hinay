@@ -4,7 +4,7 @@
  * current session (the UI shows a "changes won't be saved" banner).
  */
 import type Dexie from 'dexie';
-import type { TableName } from './schemas';
+import { PRIMARY_KEYS, TABLE_NAMES, type TableName } from './schemas';
 
 export type TableKey = string;
 
@@ -12,13 +12,11 @@ export interface StorageBackend {
   readonly kind: 'indexeddb' | 'memory';
   get(table: TableName, key: TableKey): Promise<unknown>;
   put(table: TableName, record: object): Promise<void>;
+  delete(table: TableName, key: TableKey): Promise<void>;
   toArray(table: TableName): Promise<unknown[]>;
   /** Replaces the contents of the given tables, all or nothing. */
   replaceTables(tables: Partial<Record<TableName, readonly object[]>>): Promise<void>;
 }
-
-/** Primary-key property of each table (matches the Dexie store definitions). */
-const PRIMARY_KEYS: Record<TableName, string> = { meta: 'key', settings: 'id' };
 
 export function createDexieBackend(db: Dexie): StorageBackend {
   return {
@@ -27,6 +25,9 @@ export function createDexieBackend(db: Dexie): StorageBackend {
     get: (table, key) => db.table(table).get(key),
     put: async (table, record) => {
       await db.table(table).put(record);
+    },
+    delete: async (table, key) => {
+      await db.table(table).delete(key);
     },
     toArray: (table) => db.table(table).toArray(),
     replaceTables: async (tables) => {
@@ -53,7 +54,10 @@ export interface MemoryBackend extends StorageBackend {
  * so hooks can re-query (liveQuery cannot observe this backend).
  */
 export function createMemoryBackend(onChange: () => void): MemoryBackend {
-  const tables: Record<TableName, Map<TableKey, object>> = { meta: new Map(), settings: new Map() };
+  const tables = Object.fromEntries(TABLE_NAMES.map((name) => [name, new Map<TableKey, object>()])) as Record<
+    TableName,
+    Map<TableKey, object>
+  >;
 
   const keyOf = (table: TableName, record: object): TableKey => {
     const key = (record as Record<string, unknown>)[PRIMARY_KEYS[table]];
@@ -69,6 +73,10 @@ export function createMemoryBackend(onChange: () => void): MemoryBackend {
     },
     put: async (table, record) => {
       tables[table].set(keyOf(table, record), structuredClone(record));
+      onChange();
+    },
+    delete: async (table, key) => {
+      tables[table].delete(key);
       onChange();
     },
     toArray: async (table) => [...tables[table].values()].map((record) => structuredClone(record)),

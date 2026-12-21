@@ -37,13 +37,13 @@ describe('readAllTables', () => {
     await seedCurrentData();
     const snapshot = await readAllTables();
 
-    expect(snapshot.appSchemaVersion).toBe(1);
+    expect(snapshot.appSchemaVersion).toBe(2);
     expect(snapshot.tables.settings).toEqual([
       { id: 'settings', ...DEFAULT_SETTINGS, theme: 'light', accent: 'lavender', language: 'en' },
     ]);
     expect(snapshot.tables.meta).toEqual(
       expect.arrayContaining([
-        { key: 'appSchemaVersion', value: 1 },
+        { key: 'appSchemaVersion', value: 2 },
         { key: 'welcomeCompletedAt', value: '2026-12-01T10:00:00.000Z' },
         { key: 'lastBackupAt', value: '2026-12-10T10:00:00.000Z' },
       ]),
@@ -131,7 +131,7 @@ describe('replaceAllTables (restore)', () => {
   it('rejects a backup from a newer app version without changing data', async () => {
     await seedCurrentData();
     const before = await readAllTables();
-    await expect(replaceAllTables({ ...BACKUP, appSchemaVersion: 2 })).rejects.toBeInstanceOf(
+    await expect(replaceAllTables({ ...BACKUP, appSchemaVersion: 3 })).rejects.toBeInstanceOf(
       SnapshotVersionError,
     );
     expect(await readAllTables()).toEqual(before);
@@ -158,7 +158,7 @@ describe('deleteAllData', () => {
     await seedCurrentData();
     localStorage.setItem(THEME_MIRROR_KEY, JSON.stringify({ theme: 'light', accent: 'lavender' }));
     localStorage.setItem('unrelated', 'kept');
-    expect(await indexedDB.databases()).toEqual([{ name: 'hinay', version: 10 }]);
+    expect(await indexedDB.databases()).toEqual([{ name: 'hinay', version: 20 }]);
 
     await deleteAllData();
 

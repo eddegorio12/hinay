@@ -11,7 +11,23 @@ export {
   type OpenResult,
   type StorageStatus,
 } from './db';
-export { getSettings, updateSettings, getMeta, setMeta, InvalidDataError } from './repositories';
+export {
+  getSettings,
+  updateSettings,
+  getMeta,
+  setMeta,
+  InvalidDataError,
+  getProfile,
+  saveProfile,
+  getCurrentPlan,
+  savePlan,
+  selectCurrentPlan,
+  getGroceryChecks,
+  setGroceryCheck,
+  getPriceOverrides,
+  setPriceOverride,
+  clearPriceOverride,
+} from './repositories';
 export { requestPersistentStorage, getStoragePersistence } from './persistence';
 export {
   RestoreValidationError,
@@ -31,5 +47,23 @@ export {
   type TableData,
 } from './migrations';
 export { getDiagnostics, clearDiagnostics, type DataDiagnostic } from './diagnostics';
-export type { MetaKey, MetaValues, StoragePersistence } from './schemas';
-export { useSettings, useMeta, useStorageStatus, type SettingsState, type MetaState } from './hooks';
+export type {
+  MetaKey,
+  MetaValues,
+  StoragePersistence,
+  PlanRecord,
+  PriceOverrideRecord,
+  GroceryCheckRecord,
+} from './schemas';
+export {
+  useSettings,
+  useMeta,
+  useStorageStatus,
+  useProfile,
+  useCurrentPlan,
+  useGroceryChecks,
+  usePriceOverrides,
+  type SettingsState,
+  type MetaState,
+  type LoadedState,
+} from './hooks';

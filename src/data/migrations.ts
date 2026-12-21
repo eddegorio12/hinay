@@ -32,6 +32,19 @@ export const SCHEMA_VERSIONS: readonly SchemaVersion[] = [
       settings: 'id',
     },
   },
+  {
+    // Budget meal plan: profile, plans, grocery check-offs and price overrides.
+    // Adds tables only, so no record transform is needed.
+    version: 2,
+    stores: {
+      meta: 'key',
+      settings: 'id',
+      profile: 'id',
+      plans: 'id, startDate',
+      groceryChecks: 'id, planId',
+      priceOverrides: 'unit',
+    },
+  },
 ];
 
 export function latestVersion(versions: readonly SchemaVersion[]): number {

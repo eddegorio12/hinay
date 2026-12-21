@@ -8,13 +8,20 @@ import { resetDataLayer } from './test-helpers';
 beforeEach(resetDataLayer);
 
 describe('database creation (task 4.1)', () => {
-  it('creates `hinay` at schema version 1 with meta and settings tables', async () => {
-    expect(await openDatabase()).toEqual({ status: 'ready', storedVersion: 1 });
+  it('creates `hinay` at the current schema version with every table', async () => {
+    expect(await openDatabase()).toEqual({ status: 'ready', storedVersion: 2 });
     const db = getActiveDexie();
     expect(db?.name).toBe('hinay');
-    expect(db?.verno).toBe(1);
-    expect(db?.tables.map((table) => table.name).sort()).toEqual(['meta', 'settings']);
-    expect(await getMeta('appSchemaVersion')).toBe(1);
+    expect(db?.verno).toBe(2);
+    expect(db?.tables.map((table) => table.name).sort()).toEqual([
+      'groceryChecks',
+      'meta',
+      'plans',
+      'priceOverrides',
+      'profile',
+      'settings',
+    ]);
+    expect(await getMeta('appSchemaVersion')).toBe(2);
     expect(await getMeta('createdAt')).toMatch(/^\d{4}-\d{2}-\d{2}T/);
   });
 

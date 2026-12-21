@@ -107,10 +107,10 @@ The **grocery list is derived**, not stored. It's computed from the plan snapsho
 
 | Table | Key | Contents |
 |---|---|---|
-| `profile` | `id` (single row `'profile'`) | goal, sex, ageYears, heightCm, weightKg, activity, budgetPhp, householdSize, exclusions[], eligibility, completedAt |
+| `profile` | `id` (single row `'profile'`) | goal, sex, ageYears, heightCm, weightKg, activity, budgetPhp, householdSize, exclusions[], eligibility, completedAt, updatedAt |
 | `plans` | `id`, index `startDate` | snapshot from decision 5 |
-| `groceryChecks` | `[planId+ingredientId]` | checked, checkedAt |
-| `priceOverrides` | `unitId` | php, updatedAt |
+| `groceryChecks` | `id` (`planId:ingredientId`), index `planId` | planId, ingredientId, checked, updatedAt |
+| `priceOverrides` | `unit` | centavos, updatedAt |
 
 - Append `{ version: 2, stores: { profile, plans, groceryChecks, priceOverrides } }` to `SCHEMA_VERSIONS`. The migration from 1 to 2 only adds tables. Its fixture test checks that a version-1 backup restores into version 2 with empty new tables.
 - Each table gets a Zod Mini validator in `recordValidators`, so reads and restores validate it automatically. The existing backup and delete-all code iterate over `TABLE_NAMES`, so they need no changes beyond the new entries.

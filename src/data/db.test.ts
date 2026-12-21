@@ -12,6 +12,7 @@ import {
 } from './db';
 import { getDiagnostics } from './diagnostics';
 import { getMeta, getSettings, setMeta, updateSettings } from './repositories';
+import { SCHEMA_VERSIONS } from './migrations';
 import { V1_FIXTURE, resetDataLayer, seedRawDatabase } from './test-helpers';
 
 beforeEach(resetDataLayer);
@@ -61,7 +62,7 @@ describe('newer data, older app (task 4.3)', () => {
   it('stops writing when another tab upgrades the database', async () => {
     await updateSettings({ theme: 'dark' });
     const newer = new Dexie('hinay');
-    newer.version(2).stores({ meta: 'key', settings: 'id', plans: '++id' });
+    newer.version(3).stores({ ...SCHEMA_VERSIONS.at(-1)!.stores, journal: '++id' });
     await newer.open();
     newer.close();
 
@@ -83,7 +84,7 @@ describe('storage unavailable (task 4.3)', () => {
     await setMeta('welcomeCompletedAt', '2026-12-21T09:00:00.000Z');
     expect((await getSettings()).theme).toBe('light');
     expect(await getMeta('welcomeCompletedAt')).toBe('2026-12-21T09:00:00.000Z');
-    expect(await getMeta('appSchemaVersion')).toBe(1);
+    expect(await getMeta('appSchemaVersion')).toBe(2);
   }
 
   it('falls back to memory when indexedDB is undefined', async () => {
