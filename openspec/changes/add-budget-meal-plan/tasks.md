@@ -20,8 +20,8 @@ Group 1 comes first. Groups 2, 3 and 4 depend only on group 1 and can be built i
 
 ## 3. Engine
 
-- [ ] 3.1 Add `src/engine/types.ts`, `random.ts` (seeded PRNG) and reason codes, and set `ENGINE_VERSION = 1`. Verify with a unit test that the same seed yields the same sequence, and that `pnpm lint` still enforces the engine boundary.
-- [ ] 3.2 Implement `computeTargets` per the `nutrition-targets` spec: Mifflin-St Jeor, activity factors, goal adjustment, the "prefer not to say" midpoint, floors, protein, rounding and reasons. Verify every numbered spec scenario as a unit test, plus a test that identical input gives an identical result.
+- [x] 3.1 Add `src/engine/types.ts`, `random.ts` (seeded PRNG) and reason codes, and set `ENGINE_VERSION = 1`. Verify with a unit test that the same seed yields the same sequence, and that `pnpm lint` still enforces the engine boundary.
+- [x] 3.2 Implement `computeTargets` per the `nutrition-targets` spec: Mifflin-St Jeor, activity factors, goal adjustment, the "prefer not to say" midpoint, floors, protein, rounding and reasons. Verify every numbered spec scenario as a unit test, plus a test that identical input gives an identical result.
 - [ ] 3.3 Implement `effectivePrices` and `cheapestUnits` with integer centavos. Verify unit tests for override precedence, clearing an override, the eggs piece-versus-tray scenario and the cabbage leftover scenario.
 - [ ] 3.4 Implement `planWeek`: the scored greedy pass with marginal basket cost, exclusions, the 2-day variety limit with the low-variety fallback, leftovers, rice portions, the repair pass and reasons. Verify unit tests for every `meal-planning` scenario that doesn't involve the UI.
 - [ ] 3.5 Add the cheapest-possible plan and the estimated-budget search to `planWeek` results (shortfall, cheapest cost, estimated budget needed). Verify unit tests for the "Budget too low for protein" and "Budget below the cheapest plan" scenarios.

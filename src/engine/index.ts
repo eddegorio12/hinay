@@ -6,7 +6,13 @@
  * - plain data in, plain data out;
  * - deterministic: randomness must be seeded, and the current time is passed in.
  *
- * ESLint enforces these rules (see eslint.config.js). The planning engine
- * itself arrives with the vertical-slice change.
+ * ESLint enforces these rules (see eslint.config.js).
  */
-export const ENGINE_VERSION = 0;
+export { ENGINE_VERSION } from './version.ts';
+export * from './categories.ts';
+export * from './dates.ts';
+export * from './exclusions.ts';
+export * from './random.ts';
+export * from './reasons.ts';
+export * from './targets.ts';
+export type * from './types.ts';

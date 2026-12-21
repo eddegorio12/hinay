@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { allowedUnder, EXCLUSIONS } from './rules.ts';
+import { allowedUnder, EXCLUSIONS } from './exclusions.ts';
 
 describe('allowedUnder', () => {
   it('blocks only the tags an exclusion names', () => {

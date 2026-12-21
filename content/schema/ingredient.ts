@@ -1,20 +1,10 @@
 import { z } from 'zod';
+import { SHOPPING_CATEGORIES } from '../../src/engine/categories.ts';
+import { DIET_TAGS } from '../../src/engine/exclusions.ts';
 import { contentId, isoDate, localizedText, note } from './common.ts';
 
-/** Tags used by dietary exclusions. "meat" is any meat other than pork and beef (for example chicken). */
-export const DIET_TAGS = ['pork', 'beef', 'meat', 'seafood'] as const;
-export type DietTag = (typeof DIET_TAGS)[number];
-
-/** Grocery-list groups, in shopping order. */
-export const SHOPPING_CATEGORIES = [
-  'produce',
-  'meat-seafood',
-  'eggs-dairy',
-  'rice-grains',
-  'pantry',
-  'condiments',
-] as const;
-export type ShoppingCategory = (typeof SHOPPING_CATEGORIES)[number];
+export { DIET_TAGS, type DietTag } from '../../src/engine/exclusions.ts';
+export { SHOPPING_CATEGORIES, type ShoppingCategory } from '../../src/engine/categories.ts';
 
 /** Something a shopper can actually buy: a tray of eggs, a bundle of kangkong, a kilogram of rice. */
 export const purchaseUnit = z.strictObject({
