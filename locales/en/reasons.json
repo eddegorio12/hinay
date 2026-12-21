@@ -1,0 +1,17 @@
+{
+  "energy-estimate": "Your resting energy use is estimated at about {{kcal}} kcal a day from your age, height, weight and sex.",
+  "activity-level": "Your activity level raises that by a factor of {{factor}}.",
+  "goal-adjustment": "Your goal changes it by {{percent}}%.",
+  "midpoint-estimate": "You chose not to say your sex, so a midpoint estimate is used.",
+  "raised-to-floor": "It was raised to {{kcal}} kcal, the lowest Hinay will plan for.",
+  "protein-per-kg": "{{grams}} g of protein for each kg of your weight ({{weight}}).",
+  "estimate-not-advice": "These are estimates, not medical advice.",
+  "protein-fit": "A good source of protein: about {{grams}} g per serving.",
+  "energy-fit": "Fits the energy you need for this meal: about {{kcal}} kcal per serving.",
+  "low-cost": "Low cost: adds about {{amount}} per meal to your groceries.",
+  "shares-ingredient": "Uses the {{ingredient}} already on your list.",
+  "cooked-for-leftovers": "Cooked in a bigger batch, so tomorrow's lunch is ready.",
+  "leftovers": "Leftovers from dinner on {{day}}.",
+  "limited-variety": "Repeated because your food choices leave few recipes.",
+  "budget-swap": "Swapped in to keep your week within budget."
+}

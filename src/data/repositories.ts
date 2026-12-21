@@ -16,11 +16,7 @@ import {
   groceryCheckId,
   metaValueSchemas,
   settingsSchema,
-  validateGroceryCheckRecord,
   validateMetaRecord,
-  validatePlanRecord,
-  validatePriceOverrideRecord,
-  validateProfileRecord,
   validateSettingsRecord,
   type MetaKey,
   type MetaValues,
@@ -103,9 +99,13 @@ export async function setMeta<K extends MetaKey>(key: K, value: MetaValues[K]): 
 
 const nowIso = () => new Date().toISOString();
 
+/** The meal-plan validators, loaded on first use (kept out of the app shell's download). */
+const mealPlanSchemas = () => import('./meal-plan-schemas');
+
 export async function readProfileFrom(backend: StorageBackend): Promise<Profile | null> {
   const raw = await backend.get('profile', PROFILE_ROW_ID);
   if (raw === undefined) return null;
+  const { validateProfileRecord } = await mealPlanSchemas();
   const result = validateProfileRecord(raw);
   if (!result.ok) {
     recordDiagnostic('invalid-profile', `Stored profile is malformed (${result.problem}); ignoring it.`);
@@ -121,6 +121,7 @@ export async function getProfile(): Promise<Profile | null> {
 
 /** Saves the profile. Throws InvalidDataError (and writes nothing) if it is invalid. */
 export async function saveProfile(profile: Profile): Promise<Profile> {
+  const { validateProfileRecord } = await mealPlanSchemas();
   const result = validateProfileRecord({ id: PROFILE_ROW_ID, ...profile });
   if (!result.ok) throw new InvalidDataError(`Profile is invalid: ${result.problem}`);
   await (await requireBackend()).put('profile', result.value);
@@ -130,6 +131,7 @@ export async function saveProfile(profile: Profile): Promise<Profile> {
 
 /** All valid stored plans; malformed ones are skipped and reported in diagnostics. */
 export async function readPlansFrom(backend: StorageBackend): Promise<PlanRecord[]> {
+  const { validatePlanRecord } = await mealPlanSchemas();
   const rows = await backend.toArray('plans');
   const plans: PlanRecord[] = [];
   rows.forEach((row, index) => {
@@ -161,6 +163,7 @@ export async function getCurrentPlan(today: string): Promise<PlanRecord | null> 
 
 /** Saves a plan. Throws InvalidDataError (and writes nothing) if it is invalid. */
 export async function savePlan(record: PlanRecord): Promise<PlanRecord> {
+  const { validatePlanRecord } = await mealPlanSchemas();
   const result = validatePlanRecord(record);
   if (!result.ok) throw new InvalidDataError(`Plan is invalid: ${result.problem}`);
   await (await requireBackend()).put('plans', result.value);
@@ -172,6 +175,7 @@ export async function readGroceryChecksFrom(
   backend: StorageBackend,
   planId: string,
 ): Promise<Record<string, boolean>> {
+  const { validateGroceryCheckRecord } = await mealPlanSchemas();
   const checks: Record<string, boolean> = {};
   for (const row of await backend.toArray('groceryChecks')) {
     const result = validateGroceryCheckRecord(row);
@@ -198,12 +202,14 @@ export async function setGroceryCheck(
   updatedAt: string = nowIso(),
 ): Promise<void> {
   const record = { id: groceryCheckId(planId, ingredientId), planId, ingredientId, checked, updatedAt };
+  const { validateGroceryCheckRecord } = await mealPlanSchemas();
   const result = validateGroceryCheckRecord(record);
   if (!result.ok) throw new InvalidDataError(`Grocery check is invalid: ${result.problem}`);
   await (await requireBackend()).put('groceryChecks', result.value);
 }
 
 export async function readPriceOverridesFrom(backend: StorageBackend): Promise<PriceOverrideRecord[]> {
+  const { validatePriceOverrideRecord } = await mealPlanSchemas();
   const overrides: PriceOverrideRecord[] = [];
   for (const row of await backend.toArray('priceOverrides')) {
     const result = validatePriceOverrideRecord(row);
@@ -223,6 +229,7 @@ export async function setPriceOverride(
   centavos: number,
   updatedAt: string = nowIso(),
 ): Promise<void> {
+  const { validatePriceOverrideRecord } = await mealPlanSchemas();
   const result = validatePriceOverrideRecord({ unit, centavos, updatedAt });
   if (!result.ok) throw new InvalidDataError(`Price is invalid: ${result.problem}`);
   await (await requireBackend()).put('priceOverrides', result.value);

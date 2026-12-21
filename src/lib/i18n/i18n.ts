@@ -6,6 +6,7 @@ import {
   DEFAULT_NAMESPACE,
   bundledResources,
   loadLanguageResources,
+  loadNamespace,
   namespaces,
 } from './resources';
 
@@ -84,6 +85,25 @@ export async function initI18n(language: Language): Promise<I18n> {
     console.error(`[i18n] Could not load language "${language}"; using English.`, error);
   }
   return i18n;
+}
+
+/**
+ * Makes feature namespaces (for example `plan`) available in English (the fallback)
+ * and the current language. Screens that need them await this in their route loader,
+ * so their text is ready before they render. Cached after the first load.
+ */
+export async function loadNamespaces(names: readonly string[]): Promise<void> {
+  ensureInitialized();
+  const languages = [...new Set([BASE_LANGUAGE, i18n.language])];
+  await Promise.all(
+    languages.flatMap((language) =>
+      names.map(async (namespace) => {
+        if (i18n.hasResourceBundle(language, namespace)) return;
+        const messages = await loadNamespace(language, namespace);
+        if (messages) i18n.addResourceBundle(language, namespace, messages, true, true);
+      }),
+    ),
+  );
 }
 
 /** Narrows an i18next language code to a supported Language (English if unknown). */

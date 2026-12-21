@@ -11,8 +11,10 @@ import { CURRENT_SCHEMA_VERSION, migrateSnapshot, type TableData } from './migra
 import {
   TABLE_NAMES,
   emptyTables,
-  recordValidators,
+  loadRecordValidators,
+  validateMetaRecord,
   type MetaRecord,
+  type RecordValidators,
   type TableName,
   type TableRecords,
 } from './schemas';
@@ -56,11 +58,12 @@ export const USER_FILE_CACHE_NAMES: readonly string[] = [];
  */
 export async function readAllTables(): Promise<DataSnapshot> {
   const backend = await requireBackend();
+  const validators = await loadRecordValidators();
   const tables = emptyTables() as Record<TableName, unknown[]>;
   for (const name of TABLE_NAMES) {
     const rows = await backend.toArray(name);
     rows.forEach((row, index) => {
-      const result = recordValidators[name](row);
+      const result = validators[name](row);
       if (result.ok) tables[name].push(result.value);
       else
         recordDiagnostic(
@@ -83,14 +86,14 @@ export async function readAllTables(): Promise<DataSnapshot> {
  */
 export async function replaceAllTables(input: UnvalidatedSnapshot): Promise<void> {
   const snapshot = migrateSnapshot(input);
-  const validated = validateTables(snapshot.tables);
+  const validated = validateTables(snapshot.tables, await loadRecordValidators());
   const backend = await requireBackend();
 
   // Keep device-specific meta from this device, and stamp the current version.
   const keptDeviceMeta: MetaRecord[] = [];
   for (const key of DEVICE_META_KEYS) {
     const existing = await backend.get('meta', key);
-    const result = recordValidators.meta(existing);
+    const result = validateMetaRecord(existing);
     if (existing !== undefined && result.ok) keptDeviceMeta.push(result.value);
   }
   const meta: MetaRecord[] = [
@@ -106,11 +109,11 @@ export async function replaceAllTables(input: UnvalidatedSnapshot): Promise<void
   await backend.replaceTables({ ...validated, meta });
 }
 
-function validateTables(tables: TableData): TableRecords {
+function validateTables(tables: TableData, validators: RecordValidators): TableRecords {
   if (typeof tables !== 'object' || tables === null)
     throw new RestoreValidationError('(tables)', null, 'missing');
   for (const name of Object.keys(tables)) {
-    if (!(TABLE_NAMES as string[]).includes(name)) {
+    if (!(TABLE_NAMES as readonly string[]).includes(name)) {
       throw new RestoreValidationError(name, null, 'unknown table');
     }
   }
@@ -119,7 +122,7 @@ function validateTables(tables: TableData): TableRecords {
     const rows = tables[name] ?? [];
     if (!Array.isArray(rows)) throw new RestoreValidationError(name, null, 'not a list');
     rows.forEach((row, index) => {
-      const result = recordValidators[name](row);
+      const result = validators[name](row);
       if (!result.ok) throw new RestoreValidationError(name, index, result.problem);
       out[name].push(result.value);
     });

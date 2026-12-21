@@ -52,6 +52,7 @@ export type {
   MetaValues,
   StoragePersistence,
   PlanRecord,
+  PlanText,
   PriceOverrideRecord,
   GroceryCheckRecord,
 } from './schemas';

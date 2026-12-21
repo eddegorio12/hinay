@@ -1,0 +1,17 @@
+{
+  "energy-estimate": "Tantyang {{kcal}} kcal kada araw ang ginagamit ng katawan mo habang nagpapahinga, batay sa edad, taas, timbang at kasarian mo.",
+  "activity-level": "Pinapataas ito ng activity level mo nang {{factor}} beses.",
+  "goal-adjustment": "Binabago ito ng goal mo nang {{percent}}%.",
+  "midpoint-estimate": "Pinili mong hindi sabihin ang kasarian mo, kaya gitnang tantya ang ginamit.",
+  "raised-to-floor": "Itinaas ito sa {{kcal}} kcal, ang pinakamababang iplaplano ng Hinay.",
+  "protein-per-kg": "{{grams}} g na protein sa bawat kg ng timbang mo ({{weight}}).",
+  "estimate-not-advice": "Tantya lang ang mga ito, hindi payong medikal.",
+  "protein-fit": "Magandang source ng protein: mga {{grams}} g bawat serving.",
+  "energy-fit": "Tugma sa energy na kailangan mo sa kainang ito: mga {{kcal}} kcal bawat serving.",
+  "low-cost": "Mura: dagdag na mga {{amount}} kada kain sa grocery mo.",
+  "shares-ingredient": "Ginagamit ang {{ingredient}} na nasa listahan mo na.",
+  "cooked-for-leftovers": "Niluto nang mas marami para handa na ang tanghalian bukas.",
+  "leftovers": "Tira mula sa hapunan noong {{day}}.",
+  "limited-variety": "Inulit dahil kaunti lang ang recipe na tugma sa pinili mong pagkain.",
+  "budget-swap": "Ipinalit para manatili sa budget ang linggo mo."
+}

@@ -1,4 +1,5 @@
-import { createBrowserRouter, type RouteObject } from 'react-router';
+import { createBrowserRouter, Navigate, type RouteObject } from 'react-router';
+import { loadNamespaces } from '@/lib/i18n';
 import type { SectionKey } from './sections';
 import { Layout } from './Layout';
 import { NotFound } from './NotFound';
@@ -10,6 +11,26 @@ function section(key: SectionKey): Pick<RouteObject, 'lazy'> {
     lazy: async () => {
       const { SectionPage } = await import('@/features/sections/SectionPage');
       return { Component: () => <SectionPage section={key} /> };
+    },
+  };
+}
+
+/** All meal-plan screens come from one module, through this single import call. */
+const mealPlanScreens = () => import('@/features/meal-plan/screens');
+
+/** Translation namespaces the meal-plan screens use, loaded with them. */
+const MEAL_PLAN_NAMESPACES = ['plan', 'reasons'];
+
+/** A lazily loaded screen: the module, the name of its component and the namespaces it needs. */
+function screen(
+  load: () => Promise<Record<string, unknown>>,
+  name: string,
+  namespaces: readonly string[] = MEAL_PLAN_NAMESPACES,
+): Pick<RouteObject, 'lazy'> {
+  return {
+    lazy: async () => {
+      const [module] = await Promise.all([load(), loadNamespaces(namespaces)]);
+      return { Component: module[name] as React.ComponentType };
     },
   };
 }
@@ -32,16 +53,36 @@ export const routes: RouteObject[] = [
     element: <Layout />,
     errorElement: <RouteError />,
     children: [
-      { index: true, ...section('today') },
+      { index: true, ...screen(mealPlanScreens, 'TodayScreen') },
       { path: 'train', ...section('train') },
-      { path: 'meals', ...section('meals') },
-      { path: 'plan', ...section('plan') },
+      { path: 'meals', ...screen(mealPlanScreens, 'MealsScreen') },
+      {
+        path: 'meals/:recipeId',
+        ...screen(mealPlanScreens, 'RecipeScreen'),
+      },
+      { path: 'plan', ...screen(mealPlanScreens, 'PlanScreen') },
+      {
+        path: 'plan/groceries',
+        ...screen(mealPlanScreens, 'GroceryScreen'),
+      },
       { path: 'progress', ...section('progress') },
+      { path: 'onboarding', element: <Navigate to="/onboarding/goal" replace /> },
+      {
+        path: 'onboarding/:step',
+        ...screen(mealPlanScreens, 'OnboardingScreen'),
+      },
+      {
+        path: 'settings/profile',
+        ...screen(mealPlanScreens, 'ProfileSettings'),
+      },
+      {
+        path: 'settings/prices',
+        ...screen(mealPlanScreens, 'PriceSettings'),
+      },
+      { path: 'settings/about-data', ...screen(mealPlanScreens, 'AboutData') },
       {
         path: 'settings',
-        lazy: async () => ({
-          Component: (await import('@/features/settings/SettingsScreen')).SettingsScreen,
-        }),
+        ...screen(() => import('@/features/settings/SettingsScreen'), 'SettingsScreen', ['plan']),
       },
       { path: '*', element: <NotFound /> },
     ],

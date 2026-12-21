@@ -1,10 +1,12 @@
 /**
  * Discovers translation files under locales/<language>/<namespace>.json.
  *
- * English is the base language: it is bundled with the app so the first screen never
- * waits for a download, and it is the fallback for any missing string. Every other
- * language folder is found by the glob below and code-split into its own chunk, loaded
- * only when that language is selected. Adding or correcting a language is therefore a
+ * English is the base language and the fallback for any missing string. Its `common`
+ * namespace is bundled with the app so the first screen never waits for a download.
+ * Every other file (other English namespaces, and every other language) is found by
+ * the glob below and code-split into its own chunk: a language is loaded when it is
+ * selected, and a feature namespace such as `plan` when a screen that needs it opens
+ * (see loadNamespaces in i18n.ts). Adding or correcting a language is therefore a
  * change to locales/ only; no list in code has to be updated for the files to load.
  */
 
@@ -19,8 +21,11 @@ export type LanguageResources = Record<string, Messages>;
 export const BASE_LANGUAGE = 'en';
 export const DEFAULT_NAMESPACE = 'common';
 
-const bundledModules = import.meta.glob<Messages>('/locales/en/*.json', { eager: true, import: 'default' });
-const lazyModules = import.meta.glob<Messages>(['/locales/*/*.json', '!/locales/en/*.json'], {
+const bundledModules = import.meta.glob<Messages>('/locales/en/common.json', {
+  eager: true,
+  import: 'default',
+});
+const lazyModules = import.meta.glob<Messages>(['/locales/*/*.json', '!/locales/en/common.json'], {
   import: 'default',
 });
 
@@ -61,8 +66,23 @@ function bundledLanguage(): LanguageResources {
 
 const base = bundledLanguage();
 
-/** Namespaces defined by the base language. */
-export const namespaces: readonly string[] = Object.keys(base).sort();
+/** Namespaces defined by the base language (bundled or lazy). */
+export const namespaces: readonly string[] = [
+  ...new Set([
+    ...Object.keys(base),
+    ...Object.keys(lazyModules)
+      .map(parseLocalePath)
+      .filter((parsed) => parsed?.language === BASE_LANGUAGE)
+      .map((parsed) => parsed!.namespace),
+  ]),
+].sort();
+
+/** Loads one namespace file of a language, or undefined if it does not exist. */
+export async function loadNamespace(language: string, namespace: string): Promise<Messages | undefined> {
+  if (language === BASE_LANGUAGE && namespace === DEFAULT_NAMESPACE) return base[namespace];
+  const load = lazyModules[`/locales/${language}/${namespace}.json`];
+  return load ? load() : undefined;
+}
 
 /** Resources available synchronously at startup: the base language only. */
 export function bundledResources(): Record<string, LanguageResources> {
@@ -74,12 +94,11 @@ export function bundledResources(): Record<string, LanguageResources> {
  * without files, so i18next falls back to English instead of failing.
  */
 export async function loadLanguageResources(language: string): Promise<LanguageResources> {
-  if (language === BASE_LANGUAGE) return base;
   const entries = Object.entries(lazyModules).filter(
     ([path]) => parseLocalePath(path)?.language === language,
   );
   const loaded = await Promise.all(
     entries.map(async ([path, load]) => [parseLocalePath(path)?.namespace ?? '', await load()] as const),
   );
-  return Object.fromEntries(loaded);
+  return language === BASE_LANGUAGE ? { ...Object.fromEntries(loaded), ...base } : Object.fromEntries(loaded);
 }

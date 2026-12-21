@@ -27,6 +27,8 @@ export {
 } from './components/AlertDialog';
 export { Sheet, SheetClose, SheetContent, SheetTrigger, type SheetContentProps } from './components/Sheet';
 export { Switch, type SwitchProps } from './components/Switch';
+export { NumberField, type NumberFieldProps } from './components/NumberField';
+export { Checkbox, type CheckboxProps } from './components/Checkbox';
 export { RadioGroup, type RadioGroupProps, type RadioOption } from './components/RadioGroup';
 export { Select, type SelectOption, type SelectProps } from './components/Select';
 export { ToastProvider } from './components/Toast';

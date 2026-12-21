@@ -55,7 +55,33 @@ function planRecord(id: string, startDate: string, createdAt = `${startDate}T08:
     startDate,
     seed: 99,
   });
-  return { id, createdAt, plan, targets, profileSnapshot: planningProfileOf(PROFILE), catalog };
+  const text = {
+    recipes: Object.fromEntries(
+      catalog.recipes.map((r) => [
+        r.id,
+        { name: { en: r.id, fil: r.id }, steps: { en: ['Cook.'], fil: ['Lutuin.'] }, credit: 'Test' },
+      ]),
+    ),
+    ingredients: Object.fromEntries(
+      Object.values(catalog.ingredients).map((i) => [
+        i.id,
+        {
+          name: { en: i.id, fil: i.id },
+          units: Object.fromEntries(i.units.map((u) => [u.id, { en: u.id, fil: u.id }])),
+        },
+      ]),
+    ),
+  };
+  return {
+    id,
+    createdAt,
+    plan,
+    targets,
+    profileSnapshot: planningProfileOf(PROFILE),
+    catalog,
+    text,
+    prices: fixturePrices(),
+  };
 }
 
 describe('profile repository', () => {

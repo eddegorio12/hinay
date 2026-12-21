@@ -3,22 +3,15 @@
  * restored backup record is validated against these before use.
  */
 import * as z from 'zod/mini';
-import { DIET_TAGS, EXCLUSIONS, SHOPPING_CATEGORIES, type Catalog, type Plan, type Targets } from '@/engine';
+import type { Catalog, Plan, PriceTable, Targets } from '@/engine';
+import type { IngredientText, RecipeText } from '@/lib/catalog-types';
 import { ACCENTS, LANGUAGES, THEME_PREFERENCES, UNIT_SYSTEMS, type Settings } from '@/lib/preferences';
-import {
-  ACTIVITIES,
-  ELIGIBILITY,
-  GOALS,
-  PROFILE_LIMITS,
-  SEXES,
-  type PlanningProfile,
-  type Profile,
-} from '@/lib/profile';
+import type { PlanningProfile, Profile } from '@/lib/profile';
 
 /** Primary key of the single settings row. */
 export const SETTINGS_ROW_ID = 'settings';
 
-const isoTimestamp = z.iso.datetime({ offset: true });
+export const isoTimestamp = z.iso.datetime({ offset: true });
 
 export const settingsSchema = z.object({
   language: z.nullable(z.enum(LANGUAGES)),
@@ -63,7 +56,7 @@ export function isMetaKey(key: unknown): key is MetaKey {
 
 export type ValidationResult<T> = { ok: true; value: T } | { ok: false; problem: string };
 
-function describeIssues(error: z.core.$ZodError): string {
+export function describeIssues(error: z.core.$ZodError): string {
   return error.issues
     .map((issue) => `${issue.path.length ? issue.path.join('.') : '(root)'}: ${issue.code}`)
     .join('; ');
@@ -87,188 +80,79 @@ export function validateMetaRecord(input: unknown): ValidationResult<MetaRecord>
 }
 
 // ---------------------------------------------------------------------------
-// Profile, plans, grocery checks and price overrides (schema version 2)
+// Meal-plan tables (schema version 2). Their schemas live in meal-plan-schemas.ts.
 // ---------------------------------------------------------------------------
 
 /** Primary key of the single profile row. */
 export const PROFILE_ROW_ID = 'profile';
 
-const isoDate = z.iso.date();
-const nonNegative = z.number().check(z.minimum(0));
-const positive = z.number().check(z.positive());
-const between = (limits: { min: number; max: number }) =>
-  z.number().check(z.minimum(limits.min), z.maximum(limits.max));
-const wholeBetween = (limits: { min: number; max: number }) =>
-  z.int().check(z.minimum(limits.min), z.maximum(limits.max));
-
-const planningProfileShape = {
-  goal: z.enum(GOALS),
-  sex: z.enum(SEXES),
-  ageYears: wholeBetween(PROFILE_LIMITS.ageYears),
-  heightCm: between(PROFILE_LIMITS.heightCm),
-  weightKg: between(PROFILE_LIMITS.weightKg),
-  activity: z.enum(ACTIVITIES),
-  budgetPhp: wholeBetween(PROFILE_LIMITS.budgetPhp),
-  householdSize: wholeBetween(PROFILE_LIMITS.householdSize),
-  exclusions: z.array(z.enum(EXCLUSIONS)),
-};
-
-export const planningProfileSchema = z.object(planningProfileShape);
-
-export const profileRecordSchema = z.object({
-  id: z.literal(PROFILE_ROW_ID),
-  ...planningProfileShape,
-  eligibility: z.enum(ELIGIBILITY),
-  completedAt: isoTimestamp,
-  updatedAt: isoTimestamp,
-});
-
 export type ProfileRecord = Profile & { id: typeof PROFILE_ROW_ID };
-
-const nutritionSchema = z.object({
-  kcal: nonNegative,
-  protein: nonNegative,
-  carbs: nonNegative,
-  fat: nonNegative,
-});
-const reasonSchema = z.object({ code: z.string(), params: z.record(z.string(), z.unknown()) });
-
-const targetsSchema = z.object({
-  kcal: positive,
-  protein: positive,
-  kcalReasons: z.array(reasonSchema),
-  proteinReasons: z.array(reasonSchema),
-});
-
-const mealSlot = z.enum(['breakfast', 'lunch', 'dinner']);
-
-const planSchema = z.object({
-  engineVersion: z.int().check(z.minimum(1)),
-  contentVersion: z.string().check(z.minLength(1)),
-  startDate: isoDate,
-  seed: z.int().check(z.minimum(0)),
-  householdSize: wholeBetween(PROFILE_LIMITS.householdSize),
-  budgetCentavos: z.int().check(z.positive()),
-  meals: z.array(
-    z.object({
-      day: z.int().check(z.minimum(0), z.maximum(6)),
-      date: isoDate,
-      slot: mealSlot,
-      recipeId: z.string(),
-      leftovers: z.boolean(),
-      cookDouble: z.boolean(),
-      portion: positive,
-      riceCups: nonNegative,
-      perPerson: nutritionSchema,
-      reasons: z.array(reasonSchema),
-    }),
-  ),
-  days: z.array(
-    z.object({ day: z.int(), date: isoDate, perPerson: nutritionSchema, meetsAims: z.boolean() }),
-  ),
-  costCentavos: z.int().check(z.minimum(0)),
-  aims: z.object({ met: z.boolean(), energyPct: z.number(), proteinPct: z.number() }),
-  budgetStatus: z.enum(['within-budget', 'below-cheapest']),
-  cheapestCostCentavos: z.optional(z.int()),
-  estimatedBudgetCentavos: z.optional(z.int()),
-  lowVariety: z.boolean(),
-});
-
-const catalogSchema = z.object({
-  contentVersion: z.string(),
-  ingredients: z.record(
-    z.string(),
-    z.object({
-      id: z.string(),
-      category: z.enum(SHOPPING_CATEGORIES),
-      tags: z.array(z.enum(DIET_TAGS)),
-      per100g: nutritionSchema,
-      units: z.array(z.object({ id: z.string(), grams: positive, pieces: z.optional(z.int()) })),
-    }),
-  ),
-  recipes: z.array(
-    z.object({
-      id: z.string(),
-      slot: z.enum(['breakfast', 'main']),
-      servings: z.int().check(z.positive()),
-      ingredients: z.array(z.object({ ingredient: z.string(), grams: positive })),
-      tags: z.array(z.enum(DIET_TAGS)),
-      perServing: nutritionSchema,
-    }),
-  ),
-  rice: z.object({ ingredient: z.string(), dryGramsPerCup: positive }),
-});
-
-export const planRecordSchema = z.object({
-  id: z.string().check(z.minLength(1)),
-  createdAt: isoTimestamp,
-  plan: planSchema,
-  targets: targetsSchema,
-  /** The planning profile the plan was made from, to detect later changes. */
-  profileSnapshot: planningProfileSchema,
-  /** The recipes and ingredients the plan uses, so content updates never change it. */
-  catalog: catalogSchema,
-});
 
 export interface PlanRecord {
   id: string;
   createdAt: string;
   plan: Plan;
   targets: Targets;
+  /** The planning profile the plan was made from, to detect later changes. */
   profileSnapshot: PlanningProfile;
+  /** The recipes and ingredients the plan uses, so content updates never change it. */
   catalog: Catalog;
+  /** Names, steps and credits of those recipes and ingredients, for the same reason. */
+  text: PlanText;
+  /** Prices of those ingredients' units when the plan was made. */
+  prices: PriceTable;
 }
 
-export const groceryCheckRecordSchema = z.object({
-  /** `${planId}:${ingredientId}` */
-  id: z.string(),
-  planId: z.string(),
-  ingredientId: z.string(),
-  checked: z.boolean(),
-  updatedAt: isoTimestamp,
-});
+export interface PlanText {
+  recipes: Record<string, RecipeText>;
+  ingredients: Record<string, IngredientText>;
+}
 
-export type GroceryCheckRecord = z.infer<typeof groceryCheckRecordSchema>;
+export interface GroceryCheckRecord {
+  /** `${planId}:${ingredientId}` */
+  id: string;
+  planId: string;
+  ingredientId: string;
+  checked: boolean;
+  updatedAt: string;
+}
 
 export const groceryCheckId = (planId: string, ingredientId: string) => `${planId}:${ingredientId}`;
 
-export const priceOverrideRecordSchema = z.object({
+export interface PriceOverrideRecord {
   /** Purchasable unit id from the content collection. */
-  unit: z.string().check(z.minLength(1)),
-  centavos: z.int().check(z.positive()),
-  updatedAt: isoTimestamp,
-});
-
-export type PriceOverrideRecord = z.infer<typeof priceOverrideRecordSchema>;
-
-function validateWith<T>(schema: z.ZodMiniType, input: unknown): ValidationResult<T> {
-  const result = schema.safeParse(input);
-  return result.success
-    ? { ok: true, value: result.data as T }
-    : { ok: false, problem: describeIssues(result.error) };
+  unit: string;
+  centavos: number;
+  updatedAt: string;
 }
 
-export const validateProfileRecord = (input: unknown) =>
-  validateWith<ProfileRecord>(profileRecordSchema, input);
-/** Plans are validated for shape; reason params are checked loosely and cast to the engine's types. */
-export const validatePlanRecord = (input: unknown) => validateWith<PlanRecord>(planRecordSchema, input);
-export const validateGroceryCheckRecord = (input: unknown) =>
-  validateWith<GroceryCheckRecord>(groceryCheckRecordSchema, input);
-export const validatePriceOverrideRecord = (input: unknown) =>
-  validateWith<PriceOverrideRecord>(priceOverrideRecordSchema, input);
+export const TABLE_NAMES = [
+  'meta',
+  'settings',
+  'profile',
+  'plans',
+  'groceryChecks',
+  'priceOverrides',
+] as const;
+export type TableName = (typeof TABLE_NAMES)[number];
 
 /** Validators for every table, keyed by table name. Used by reads and by restore. */
-export const recordValidators = {
-  meta: validateMetaRecord,
-  settings: validateSettingsRecord,
-  profile: validateProfileRecord,
-  plans: validatePlanRecord,
-  groceryChecks: validateGroceryCheckRecord,
-  priceOverrides: validatePriceOverrideRecord,
-} as const satisfies Record<string, (input: unknown) => ValidationResult<unknown>>;
+export type RecordValidators = {
+  [K in TableName]: (input: unknown) => ValidationResult<TableRecords[K][number]>;
+};
 
-export type TableName = keyof typeof recordValidators;
-export const TABLE_NAMES = Object.keys(recordValidators) as TableName[];
+/** Loads the validators for every table (the meal-plan ones on first use). */
+export async function loadRecordValidators(): Promise<RecordValidators> {
+  const mealPlan = await import('./meal-plan-schemas');
+  return {
+    meta: validateMetaRecord,
+    settings: validateSettingsRecord,
+    profile: mealPlan.validateProfileRecord,
+    plans: mealPlan.validatePlanRecord,
+    groceryChecks: mealPlan.validateGroceryCheckRecord,
+    priceOverrides: mealPlan.validatePriceOverrideRecord,
+  };
+}
 
 /** Primary-key property of each table (matches the Dexie store definitions). */
 export const PRIMARY_KEYS: Record<TableName, string> = {

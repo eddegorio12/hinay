@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
-import { ShieldAlert, ShieldCheck } from 'lucide-react';
+import { ChevronRight, ShieldAlert, ShieldCheck } from 'lucide-react';
+import { Link } from 'react-router';
 import { updateSettings, useMeta, useSettings } from '@/data';
 import { ScreenHeading } from '@/app/ScreenHeading';
 import { BackupSection } from '@/features/backup/BackupSection';
@@ -17,6 +18,29 @@ import {
 } from '@/lib/preferences';
 import { useLanguage } from '@/lib/i18n';
 import { Card, RadioGroup } from '@/ui';
+
+function MealPlanLinks() {
+  const { t } = useTranslation('plan');
+  const links = [
+    { to: '/settings/profile', label: t('settings.profileLink') },
+    { to: '/settings/prices', label: t('settings.pricesLink') },
+    { to: '/settings/about-data', label: t('settings.aboutLink') },
+  ];
+  return (
+    <Card as="section" aria-label={t('settings.profileLink')} className="flex flex-col p-2">
+      {links.map((link) => (
+        <Link
+          key={link.to}
+          to={link.to}
+          className="flex min-h-[var(--size-target)] items-center justify-between rounded-md px-3 font-semibold hover:bg-surface-2"
+        >
+          {link.label}
+          <ChevronRight aria-hidden="true" className="size-5 text-text-muted" />
+        </Link>
+      ))}
+    </Card>
+  );
+}
 
 export function SettingsScreen() {
   const { t } = useTranslation();
@@ -69,6 +93,8 @@ export function SettingsScreen() {
           <span>{protectedStorage ? t('settings.storage.granted') : t('settings.storage.notGranted')}</span>
         </p>
       </Card>
+
+      <MealPlanLinks />
 
       <Card>
         <InstallSection />
