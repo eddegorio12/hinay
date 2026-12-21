@@ -45,7 +45,32 @@ Status: **source chosen; one manual check and one legal follow-up open** (see "O
 
 ## Nutrition values (`ingredients.json`)
 
-Not yet chosen; task 1.2.
+Status: **source chosen**. Spike date: 2026-12-21.
+
+### Candidates
+
+| Source | Publisher | Filipino coverage | Access | Terms |
+|---|---|---|---|---|
+| **FoodData Central (SR Legacy, Foundation Foods)** | US Department of Agriculture, Agricultural Research Service | Most staples, under English names: swamp cabbage (kangkong), drumstick leaves (malunggay), milkfish (bangus), mung beans (monggo), tofu (tokwa), yardlong beans (sitaw), squash (kalabasa), rice, eggs, chicken, pork | Free, no login; full CSV and JSON downloads and an API | Listed as public domain / CC0 on data.gov; attribution requested |
+| Philippine Food Composition Tables (PhilFCT) | Food and Nutrition Research Institute (FNRI-DOST) | Best: about 1,500-1,600 foods eaten in the Philippines, including local fish and dishes | Online database; the host could not be reached during the spike, and a login page is listed | Not found; government work, so RA 8293 Section 176 applies as for DA prices |
+| ASEAN Food Composition Database | Institute of Nutrition, Mahidol University (INMU) | Philippine data compiled from PhilFCT 1997 | Online | Not found; last updated 2014 |
+
+### Decision
+
+1. **Primary: FoodData Central.** Prefer SR Legacy (stable, final release April 2018) and use Foundation Foods where it has the item. Each ingredient's `nutritionSource` records the FDC data type and FDC ID, for example `{ "name": "USDA FoodData Central, SR Legacy", "fdcId": <FDC ID of the entry used>, "retrieved": "2026-12-21" }`. Public domain data fits the CC BY-SA collection without extra conditions.
+2. **Gaps: closest equivalent, stated.** When FDC lacks a Filipino item (likely galunggong and some local vegetables), use the closest equivalent by species or food type, and say so in the ingredient's `note` (for example "values for a comparable scad species"). This keeps every number traceable.
+3. **Later: PhilFCT for local items.** Switch Filipino-specific items to PhilFCT once FNRI confirms its reuse terms (see Open items). PhilFCT is the better source for local foods. The only thing blocking it is the terms.
+
+### Rules for contributors
+
+- Use values for the **raw, edible portion per 100 g**. Recipes list raw ingredient weights, and recipe nutrition is computed from them (design decision 1), so cooked-dish values are never entered by hand.
+- Record energy (kcal), protein, carbohydrate and fat. Use FDC's "Energy" in kcal. Where only kJ is given, divide by 4.184.
+- Use the cooked-rice entry only for rice portions shown to users. The grocery list converts to dry rice with a single factor recorded in the rice ingredient's `note`.
+
+### Version and retrieval
+
+- FoodData Central SR Legacy, final release (April 2018), retrieved 2026-12-21 from https://fdc.nal.usda.gov/download-datasets.
+- Suggested citation: U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. fdc.nal.usda.gov.
 
 ## Open items
 
@@ -53,6 +78,8 @@ Not yet chosen; task 1.2.
 - [ ] Read the official text of RA 8293 Section 176 (IPOPHL or the Official Gazette) and quote it here verbatim.
 - [ ] Ask DA-AMAS, by email, for written acknowledgment that Hinay may reproduce weekly average price figures, with attribution, in an openly licensed (CC BY-SA 4.0) collection. Record the reply here. Until a reply arrives, add a notice to `content/ph/` that price figures are derived from DA data and that commercial reusers may need the agency's approval.
 - [ ] Find PSA's terms of use for OpenSTAT before using it as a shipped source.
+- [ ] Quote FoodData Central's license statement verbatim. The data.gov catalog lists it as public domain / CC0, but the FDC pages read during the spike (About, FAQ, Download) had no license sentence.
+- [ ] Email FNRI (philfct@fnri.dost.gov.ph) asking whether PhilFCT values may be reproduced, with attribution, in a CC BY-SA 4.0 collection. Record the reply here. If yes, move Filipino-specific ingredients to PhilFCT.
 
 ## Sources consulted
 
@@ -64,3 +91,9 @@ Not yet chosen; task 1.2.
 - DTI e-Presyo: https://dti.gov.ph/epresyo
 - Copyright law of the Philippines (summary of RA 8293 Section 176): https://en.wikipedia.org/wiki/Copyright_law_of_the_Philippines
 - WIPO Lex, Intellectual Property Code of the Philippines: https://www.wipo.int/wipolex/es/text/129342
+- USDA FoodData Central, Download Datasets: https://fdc.nal.usda.gov/download-datasets
+- data.gov catalog, FoodData Central: https://catalog.data.gov/dataset/fooddata-central
+- data.gov catalog, SR Legacy: https://catalog.data.gov/dataset/usda-national-nutrient-database-for-standard-reference-legacy-release-d1570
+- FNRI, PhilFCT library (unreachable during the spike): https://i.fnri.dost.gov.ph/fct/library
+- FAO INFOODS, Philippines tables: https://www.fao.org/infoods/infoods/tables-and-databases/phillipians/en
+- INMU, Electronic ASEAN Food Composition Database: https://inmu.mahidol.ac.th/aseanfoods/composition_data.html
