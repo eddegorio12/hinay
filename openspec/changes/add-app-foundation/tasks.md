@@ -7,7 +7,7 @@ Groups 2, 3 and 4 depend only on group 1 and can be built in parallel. Group 5 n
 - [x] 1.1 Scaffold Vite + React + TypeScript (strict) with pnpm and Node 22, using the folder layout from design.md decision 1. Verify `pnpm install && pnpm build` succeeds and `pnpm dev` serves a placeholder page.
 - [x] 1.2 Configure ESLint (TypeScript, React hooks, jsx-a11y), Prettier and the `src/engine/**` import restrictions from design decision 2, plus a ban on `dangerouslySetInnerHTML`. Verify with a deliberately violating fixture file that `pnpm lint` fails, then remove the fixture.
 - [x] 1.3 Set up Vitest with jsdom and fake-indexeddb, and Playwright with Chromium, WebKit and a 360x780 mobile project. Verify one trivial unit test and one trivial E2E test pass via `pnpm test` and `pnpm e2e`.
-- [ ] 1.4 Add the GitHub Actions workflow running typecheck, lint, unit and E2E on pull requests and pushes, with actions pinned to commit SHAs, plus Dependabot for npm and Actions and a `pnpm audit --audit-level high` step. Verify the workflow passes on a test branch.
+- [x] 1.4 Add the GitHub Actions workflow running typecheck, lint, unit and E2E on pull requests and pushes, with actions pinned to commit SHAs, plus Dependabot for npm and Actions and a `pnpm audit --audit-level high` step. Verify the workflow passes on a test branch.
 - [x] 1.5 Add `LICENSE` (AGPL-3.0-only), `content/LICENSE` (CC BY-SA 4.0), `README.md` (purpose, privacy promise, local setup), `CONTRIBUTING.md` (license per folder, DCO sign-off, content sourcing rules) and `CODE_OF_CONDUCT.md`. Verify the README setup commands work on a clean clone.
 - [x] 1.6 Add `content/schema/` with a Zod stub schema for a content-collection manifest (country, locale, currency, source, lastUpdated, license), a placeholder `content/ph/manifest.json`, and a `pnpm validate:content` script wired into CI. Verify the CI step fails on an intentionally invalid manifest and passes on the real one.
 
@@ -64,7 +64,7 @@ Groups 2, 3 and 4 depend only on group 1 and can be built in parallel. Group 5 n
 ## 8. Performance gates, deploy and integration
 
 - [x] 8.1 Add size-limit (initial JS 200 KB gzip or less, each route chunk 60 KB gzip or less) and Lighthouse CI (slow 4G, 4x CPU, Time to Interactive 4 s or less, PWA installable) to CI. Verify both gates pass, and fail when a large dependency is temporarily imported.
-- [ ] 8.2 Add the GitHub Pages deploy job on `main`, gated on all checks. Verify the deployed site loads at the Pages URL, deep links work, and offline reload works on the deployed build.
+- [x] 8.2 Add the GitHub Pages deploy job on `main`, gated on all checks. Verify the deployed site loads at the Pages URL, deep links work, and offline reload works on the deployed build.
 - [ ] 8.3 Run the full integration pass on a real budget Android phone and an iPhone (install, offline, language switch, theme, backup on one device and restore on the other, delete all). Record the results and any issues in the pull request.
 - [ ] 8.4 Run `openspec validate add-app-foundation --strict` and confirm every spec scenario is covered by at least one unit or E2E test, listing the mapping in the pull request.
 
