@@ -65,8 +65,8 @@ Groups 2, 3 and 4 depend only on group 1 and can be built in parallel. Group 5 n
 
 - [x] 8.1 Add size-limit (initial JS 200 KB gzip or less, each route chunk 60 KB gzip or less) and Lighthouse CI (slow 4G, 4x CPU, Time to Interactive 4 s or less, PWA installable) to CI. Verify both gates pass, and fail when a large dependency is temporarily imported.
 - [x] 8.2 Add the GitHub Pages deploy job on `main`, gated on all checks. Verify the deployed site loads at the Pages URL, deep links work, and offline reload works on the deployed build.
-- [ ] 8.3 Run the full integration pass on a real budget Android phone and an iPhone (install, offline, language switch, theme, backup on one device and restore on the other, delete all). Record the results and any issues in the pull request.
-- [ ] 8.4 Run `openspec validate add-app-foundation --strict` and confirm every spec scenario is covered by at least one unit or E2E test, listing the mapping in the pull request.
+- [x] 8.3 Run the full integration pass on a real budget Android phone and an iPhone (install, offline, language switch, theme, backup on one device and restore on the other, delete all). Record the results and any issues in the pull request.
+- [x] 8.4 Run `openspec validate add-app-foundation --strict` and confirm every spec scenario is covered by at least one unit or E2E test, listing the mapping in the pull request.
 
 ## Workflow follow-up
 

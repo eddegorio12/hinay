@@ -105,3 +105,9 @@ Last full run, 2026-12-21: `pnpm test` 507 passed; `pnpm e2e` 160 passed, 5 skip
 
 - **Add to home screen on iPhone**, real-device behavior, and Safari's storage behavior: task 8.3.
 - **Update postponed → next launch:** relies on standard service-worker lifecycle.
+
+## Device integration pass (task 8.3)
+
+2026-12-21: the project owner ran the integration pass on a real Android phone and an iPhone (install, offline, language switch, theme, backup on one device and restore on the other, delete all) against the deployed build, and reported no issues. Device models were not recorded.
+
+Re-run on 2026-12-21 with the budget meal plan change in place: `pnpm test` 744 passed; `pnpm e2e` all passed (WebKit offline cases skipped by design).
