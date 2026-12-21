@@ -11,7 +11,7 @@ Group 1 comes first. Groups 2, 3 and 4 depend only on group 1 and can be built i
 
 ## 2. Philippines collection and catalog module
 
-- [ ] 2.1 Add the `virtual:catalog` Vite plugin: it validates the content files, derives per-serving nutrition and rolled-up diet tags, computes `contentVersion` from a hash of the normalized files, and emits one module. Verify with unit tests that changing any content byte changes the version and that invalid content fails the build.
+- [x] 2.1 Add the `virtual:catalog` Vite plugin: it validates the content files, derives per-serving nutrition and rolled-up diet tags, computes `contentVersion` from a hash of the normalized files, and emits one module. Verify with unit tests that changing any content byte changes the version and that invalid content fails the build.
 - [ ] 2.2 Write `content/ph/ingredients.json`: about 60 ingredients with English and Filipino names, nutrition from the 1.2 source, categories, diet tags and purchasable units. Verify `pnpm validate:content` passes.
 - [ ] 2.3 Write `content/ph/recipes.json`: at least 8 breakfasts and 22 main dishes with English and Filipino names and steps, servings and credits. Verify that `pnpm validate:content` passes, including the coverage rule for each single exclusion.
 - [ ] 2.4 Write `content/ph/prices.json` from the 1.1 source, with observed dates and source ids, and update `manifest.json` sources and `lastUpdated`. Verify every unit has a price and validation passes.

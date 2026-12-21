@@ -116,6 +116,15 @@ export function crossCheck(dir: string, files: CollectionFiles): ValidationProbl
     }
   }
 
+  if (!manifest.rice) {
+    problems.push({ file: at('manifest.json'), message: 'rice: required once the collection has recipes' });
+  } else if (!ingredientById.has(manifest.rice.ingredient)) {
+    problems.push({
+      file: at('manifest.json'),
+      message: `rice: unknown ingredient "${manifest.rice.ingredient}"`,
+    });
+  }
+
   problems.push(...checkCoverage(at('recipes.json'), recipes, ingredientById));
   return problems;
 }

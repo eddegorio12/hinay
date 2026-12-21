@@ -7,6 +7,7 @@ import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import { catalogPlugin } from './scripts/catalog.ts';
 
 // GitHub Pages serves the site from /<repo>/ unless a custom domain is used.
 // CI sets BASE_PATH; local development uses the root.
@@ -84,6 +85,8 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
+    // Serves the Philippines content collection as the lazy `virtual:catalog` module.
+    catalogPlugin('content/ph'),
     VitePWA({
       registerType: 'prompt',
       // The app registers the service worker itself, so it can show the update prompt.

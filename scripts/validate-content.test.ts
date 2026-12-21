@@ -118,7 +118,7 @@ function populatedCollection() {
 }
 
 function populate(edit: (c: ReturnType<typeof populatedCollection>) => void = () => {}, skip: string[] = []) {
-  collection('ph', valid);
+  collection('ph', { ...valid, rice: { ingredient: 'egg', dryGramsPerCup: 60 } });
   const c = populatedCollection();
   edit(c);
   const files = {
@@ -194,6 +194,17 @@ describe('validateContentDir with populated collections', () => {
     expect(problemMessages()).toEqual([
       'coverage: 5 main recipes allowed under "vegetarian-leaning", at least 6 needed',
     ]);
+  });
+
+  it('requires a rice setting that names a known ingredient', () => {
+    populate();
+    writeFileSync(
+      join(dir, 'ph', 'manifest.json'),
+      JSON.stringify({ ...valid, rice: { ingredient: 'rice', dryGramsPerCup: 60 } }),
+    );
+    expect(problemMessages()).toEqual(['rice: unknown ingredient "rice"']);
+    writeFileSync(join(dir, 'ph', 'manifest.json'), JSON.stringify(valid));
+    expect(problemMessages()).toEqual(['rice: required once the collection has recipes']);
   });
 
   it('reports schema problems in data files with the file and field', () => {

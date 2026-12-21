@@ -31,6 +31,16 @@ export const collectionManifest = z
     license: z.literal('CC-BY-SA-4.0'),
     sources: z.array(contentSource).min(1),
     lastUpdated: isoDate,
+    /**
+     * Rice served with every meal: the dry-rice ingredient and how many dry grams
+     * make one cup of cooked rice. Required once the collection has recipes.
+     */
+    rice: z
+      .strictObject({
+        ingredient: contentId,
+        dryGramsPerCup: z.number().positive(),
+      })
+      .optional(),
   })
   .refine((m) => new Set(m.sources.map((s) => s.id)).size === m.sources.length, {
     message: 'Source ids must be unique',
